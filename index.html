@@ -1876,7 +1876,10 @@
       try {
         const response = await fetch(scriptUrl + "?tipo=obtener_chat", {
           method: 'GET',
-          mode: 'cors'
+          mode: 'cors',
+          headers: {
+            'Accept': 'application/json'
+          }
         });
         const resData = await response.json();
 
@@ -1902,9 +1905,7 @@
       }
     }
 
-    if (btnEnviarChat && !btnEnviarChat.dataset.listenerActive) {
-      btnEnviarChat.dataset.listenerActive = "true";
-      
+    if (btnEnviarChat) {
       btnEnviarChat.addEventListener('click', async function(e) {
         e.preventDefault();
         e.stopPropagation();
@@ -1920,24 +1921,25 @@
         btnEnviarChat.disabled = true;
         btnEnviarChat.textContent = "Enviando...";
 
-        const urlParams = new URLSearchParams();
-        urlParams.append('tipo', 'chat_mensaje');
-        urlParams.append('nombre', nombre);
-        urlParams.append('texto', texto);
+        const payload = {
+          tipo: 'chat_mensaje',
+          nombre: nombre,
+          texto: texto
+        };
 
         try {
+          // Usar POST con tipo text/plain evita que el navegador haga preflight OPTIONS y falle por CORS
           await fetch(scriptUrl, {
             method: "POST",
             mode: "no-cors",
             headers: {
-              'Content-Type': 'application/x-www-form-urlencoded'
-            Mode: 'cors'
+              'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: urlParams
+            body: JSON.stringify(payload)
           });
 
           document.getElementById('chat-user-msg').value = "";
-          setTimeout(cargarMensajes, 800);
+          setTimeout(cargarMensajes, 1200);
         } catch (err) {
           console.error("Error en envío:", err);
         } finally {
@@ -1948,10 +1950,7 @@
     }
 
     cargarMensajes();
-    if (!window.chatIntervalSet) {
-      window.chatIntervalSet = true;
-      setInterval(cargarMensajes, 6000);
-    }
+    setInterval(cargarMensajes, 8000);
   });
 })();
 </script>
@@ -2155,7 +2154,10 @@
       try {
         const response = await fetch(scriptUrl + "?tipo=obtener_chat", {
           method: 'GET',
-          mode: 'cors'
+          mode: 'cors',
+          headers: {
+            'Accept': 'application/json'
+          }
         });
         const resData = await response.json();
 
@@ -2181,9 +2183,7 @@
       }
     }
 
-    if (btnEnviarChat && !btnEnviarChat.dataset.listenerActive) {
-      btnEnviarChat.dataset.listenerActive = "true";
-      
+    if (btnEnviarChat) {
       btnEnviarChat.addEventListener('click', async function(e) {
         e.preventDefault();
         e.stopPropagation();
@@ -2199,24 +2199,25 @@
         btnEnviarChat.disabled = true;
         btnEnviarChat.textContent = "Enviando...";
 
-        const urlParams = new URLSearchParams();
-        urlParams.append('tipo', 'chat_mensaje');
-        urlParams.append('nombre', nombre);
-        urlParams.append('texto', texto);
+        const payload = {
+          tipo: 'chat_mensaje',
+          nombre: nombre,
+          texto: texto
+        };
 
         try {
+          // Usar POST con tipo text/plain evita que el navegador haga preflight OPTIONS y falle por CORS
           await fetch(scriptUrl, {
             method: "POST",
             mode: "no-cors",
             headers: {
-              'Content-Type': 'application/x-www-form-urlencoded'
-            Mode: 'cors'
+              'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: urlParams
+            body: JSON.stringify(payload)
           });
 
           document.getElementById('chat-user-msg').value = "";
-          setTimeout(cargarMensajes, 800);
+          setTimeout(cargarMensajes, 1200);
         } catch (err) {
           console.error("Error en envío:", err);
         } finally {
@@ -2227,10 +2228,7 @@
     }
 
     cargarMensajes();
-    if (!window.chatIntervalSet) {
-      window.chatIntervalSet = true;
-      setInterval(cargarMensajes, 6000);
-    }
+    setInterval(cargarMensajes, 8000);
   });
 })();
 </script>
