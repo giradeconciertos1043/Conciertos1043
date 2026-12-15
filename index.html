@@ -1892,89 +1892,99 @@
 
     if (!btnGrabar) return;
 
-    btnGrabar.addEventListener('click', async function() {
-      audioChunks = [];
-      try {
-        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-        mediaRecorder = new MediaRecorder(stream);
-        mediaRecorder.ondataavailable = e => audioChunks.push(e.data);
-        mediaRecorder.onstop = () => {
-          audioBlob = new Blob(audioChunks, { type: 'audio/mp3' });
-          reproductor.src = URL.createObjectURL(audioBlob);
-          reproductor.style.display = 'block';
-          btnSubir.style.display = 'block';
-          estado.style.color = "#10b981";
-          estado.textContent = "✅ Grabación lista para enviarse.";
-        };
-
-        mediaRecorder.start();
-        btnGrabar.style.display = 'none';
-        btnDetener.style.display = 'block';
-        estado.style.color = "#ef4444";
-        estado.textContent = "🎙️ Grabando audio en tiempo real...";
-      } catch (err) {
-        alert("Permiso de micrófono denegado o no disponible.");
-      }
-    });
-
-    btnDetener.addEventListener('click', function() {
-      if (mediaRecorder && mediaRecorder.state !== 'inactive') {
-        mediaRecorder.stop();
-        mediaRecorder.stream.getTracks().forEach(track => track.stop());
-        btnDetener.style.display = 'none';
-        btnGrabar.style.display = 'block';
-      }
-    });
-
-    btnSubir.addEventListener('click', function() {
-      const nombre = inputNombre.value.trim();
-      if (!nombre) {
-        alert("Por favor introduce tu nombre para el reporte.");
-        return;
-      }
-      if (!audioBlob) return;
-
-      btnSubir.disabled = true;
-      btnSubir.textContent = "Subiendo...";
-      estado.style.color = "#f59e0b";
-      estado.textContent = "⏳ Subiendo audio a la Cabina de Radio UdeG...";
-
-      const reader = new FileReader();
-      reader.readAsDataURL(audioBlob);
-      reader.onloadend = async function() {
-        const base64Data = reader.result;
-        const payload = {
-          tipo: "audio",
-          nombre: nombre,
-          audio_base64: base64Data
-        };
-
+    if (!btnGrabar.dataset.listenerActive) {
+      btnGrabar.dataset.listenerActive = "true";
+      btnGrabar.addEventListener('click', async function() {
+        audioChunks = [];
         try {
-          const response = await fetch(scriptUrl, {
-            redirect: "follow",
-            method: "POST",
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify(payload)
-          });
-          const resData = await response.json();
-          if (resData.status === "success") {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          mediaRecorder = new MediaRecorder(stream);
+          mediaRecorder.ondataavailable = e => audioChunks.push(e.data);
+          mediaRecorder.onstop = () => {
+            audioBlob = new Blob(audioChunks, { type: 'audio/mp3' });
+            reproductor.src = URL.createObjectURL(audioBlob);
+            reproductor.style.display = 'block';
+            btnSubir.style.display = 'block';
             estado.style.color = "#10b981";
-            estado.textContent = "🟢 ¡Reporte de audio subido a cabina.";
-            reproductor.style.display = 'none';
-            btnSubir.style.display = 'none';
-            inputNombre.value = "";
-          } else {
-            throw new Error(resData.message);
-          }
-        } catch(err) {
+            estado.textContent = "✅ Grabación lista para enviarse.";
+          };
+
+          mediaRecorder.start();
+          btnGrabar.style.display = 'none';
+          btnDetener.style.display = 'block';
           estado.style.color = "#ef4444";
-          estado.textContent = "❌ Error al guardar en Drive.";
-        } finally {
-          btnSubir.disabled = false;
-          btnSubir.textContent = "Enviar Reporte de Audio";
+          estado.textContent = "🎙️ Grabando audio en tiempo real...";
+        } catch (err) {
+          alert("Permiso de micrófono denegado o no disponible.");
         }
-      };
-    });
+      });
+    }
+
+    if (btnDetener && !btnDetener.dataset.listenerActive) {
+      btnDetener.dataset.listenerActive = "true";
+      btnDetener.addEventListener('click', function() {
+        if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+          mediaRecorder.stop();
+          mediaRecorder.stream.getTracks().forEach(track => track.stop());
+          btnDetener.style.display = 'none';
+          btnGrabar.style.display = 'block';
+        }
+      });
+    }
+
+    if (btnSubir && !btnSubir.dataset.listenerActive) {
+      btnSubir.dataset.listenerActive = "true";
+      btnSubir.addEventListener('click', function() {
+        const nombre = inputNombre.value.trim();
+        if (!nombre) {
+          alert("Por favor introduce tu nombre para el reporte.");
+          return;
+        }
+        if (!audioBlob) return;
+
+        btnSubir.disabled = true;
+        btnSubir.textContent = "Subiendo...";
+        estado.style.color = "#f59e0b";
+        estado.textContent = "⏳ Subiendo audio a la Cabina de Radio UdeG...";
+
+        const reader = new FileReader();
+        reader.readAsDataURL(audioBlob);
+        reader.onloadend = async function() {
+          const base64Data = reader.result;
+          const payload = {
+            tipo: "audio",
+            nombre: nombre,
+            audio_base64: base64Data
+          };
+
+          try {
+            const response = await fetch(scriptUrl, {
+              redirect: "follow",
+              method: "POST",
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(payload)
+            });
+            const resData = await response.json();
+            if (resData.status === "success") {
+              estado.style.color = "#10b981";
+              estado.textContent = "🟢 ¡Reporte de audio subido a cabina!";
+              reproductor.style.display = 'none';
+              btnSubir.style.display = 'none';
+              inputNombre.value = "";
+              audioBlob = null;
+            } else {
+              throw new Error(resData.message);
+            }
+          } catch(err) {
+            estado.style.color = "#ef4444";
+            estado.textContent = "❌ Error al guardar en Drive.";
+          } finally {
+            btnSubir.disabled = false;
+            btnSubir.textContent = "Enviar Reporte de Audio";
+          }
+        };
+      });
+    }
   });
 })();
 </script>
@@ -2060,12 +2070,14 @@
     const chatBox = document.getElementById('chat-mensajes-box');
     const scriptUrl = "https://script.google.com/macros/s/AKfycbxqEiz9ESI8vUuDceg53lw_E_fHcodtgMdkXoPwVqIhe_584L7FElXiI6m3ss3o_G1nWQ/exec";
 
-    // Función para obtener y listar mensajes en pantalla
     async function cargarMensajes() {
       try {
         const response = await fetch(scriptUrl + "?tipo=obtener_chat", {
           method: 'GET',
-          mode: 'cors'
+          mode: 'cors',
+          headers: {
+            'Accept': 'application/json'
+          }
         });
         const resData = await response.json();
 
@@ -2091,10 +2103,10 @@
       }
     }
 
-    // Envío seguro utilizando POST estándar de formulario
     if (btnEnviarChat) {
       btnEnviarChat.addEventListener('click', async function(e) {
         e.preventDefault();
+        e.stopPropagation();
 
         const nombre = document.getElementById('chat-user-name').value.trim();
         const texto = document.getElementById('chat-user-msg').value.trim();
@@ -2107,25 +2119,25 @@
         btnEnviarChat.disabled = true;
         btnEnviarChat.textContent = "Enviando...";
 
-        // Creamos parámetros de formulario tradicionales para asegurar compatibilidad CORS total
-        const urlParams = new URLSearchParams();
-        urlParams.append('tipo', 'chat_mensaje');
-        urlParams.append('nombre', nombre);
-        urlParams.append('texto', texto);
+        const payload = {
+          tipo: 'chat_mensaje',
+          nombre: nombre,
+          texto: texto
+        };
 
         try {
-          const response = await fetch(scriptUrl, {
+          // Usar POST con tipo text/plain evita que el navegador haga preflight OPTIONS y falle por CORS
+          await fetch(scriptUrl, {
             method: "POST",
-            mode: "no-cors", // Permite saltarse bloqueos pre-flight de navegadores
+            mode: "no-cors",
             headers: {
-              'Content-Type': 'application/x-www-form-urlencoded'
+              'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: urlParams
+            body: JSON.stringify(payload)
           });
 
-          // Al usar no-cors no podemos leer la respuesta directa, asumimos éxito inmediato y limpiamos el campo
           document.getElementById('chat-user-msg').value = "";
-          setTimeout(cargarMensajes, 800); // Pequeño retraso para dar tiempo a la escritura en Sheet
+          setTimeout(cargarMensajes, 1200);
         } catch (err) {
           console.error("Error en envío:", err);
         } finally {
@@ -2136,7 +2148,7 @@
     }
 
     cargarMensajes();
-    setInterval(cargarMensajes, 6000); // Recarga automatizada cada 6 segundos
+    setInterval(cargarMensajes, 8000);
   });
 })();
 </script>
@@ -2158,89 +2170,99 @@
 
     if (!btnGrabar) return;
 
-    btnGrabar.addEventListener('click', async function() {
-      audioChunks = [];
-      try {
-        const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-        mediaRecorder = new MediaRecorder(stream);
-        mediaRecorder.ondataavailable = e => audioChunks.push(e.data);
-        mediaRecorder.onstop = () => {
-          audioBlob = new Blob(audioChunks, { type: 'audio/mp3' });
-          reproductor.src = URL.createObjectURL(audioBlob);
-          reproductor.style.display = 'block';
-          btnSubir.style.display = 'block';
-          estado.style.color = "#10b981";
-          estado.textContent = "✅ Grabación lista para enviarse.";
-        };
-
-        mediaRecorder.start();
-        btnGrabar.style.display = 'none';
-        btnDetener.style.display = 'block';
-        estado.style.color = "#ef4444";
-        estado.textContent = "🎙️ Grabando audio en tiempo real...";
-      } catch (err) {
-        alert("Permiso de micrófono denegado o no disponible.");
-      }
-    });
-
-    btnDetener.addEventListener('click', function() {
-      if (mediaRecorder && mediaRecorder.state !== 'inactive') {
-        mediaRecorder.stop();
-        mediaRecorder.stream.getTracks().forEach(track => track.stop());
-        btnDetener.style.display = 'none';
-        btnGrabar.style.display = 'block';
-      }
-    });
-
-    btnSubir.addEventListener('click', function() {
-      const nombre = inputNombre.value.trim();
-      if (!nombre) {
-        alert("Por favor introduce tu nombre para el reporte.");
-        return;
-      }
-      if (!audioBlob) return;
-
-      btnSubir.disabled = true;
-      btnSubir.textContent = "Subiendo...";
-      estado.style.color = "#f59e0b";
-      estado.textContent = "⏳ Subiendo audio a la Cabina de Radio UdeG...";
-
-      const reader = new FileReader();
-      reader.readAsDataURL(audioBlob);
-      reader.onloadend = async function() {
-        const base64Data = reader.result;
-        const payload = {
-          tipo: "audio",
-          nombre: nombre,
-          audio_base64: base64Data
-        };
-
+    if (!btnGrabar.dataset.listenerActive) {
+      btnGrabar.dataset.listenerActive = "true";
+      btnGrabar.addEventListener('click', async function() {
+        audioChunks = [];
         try {
-          const response = await fetch(scriptUrl, {
-            redirect: "follow",
-            method: "POST",
-            headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-            body: JSON.stringify(payload)
-          });
-          const resData = await response.json();
-          if (resData.status === "success") {
+          const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+          mediaRecorder = new MediaRecorder(stream);
+          mediaRecorder.ondataavailable = e => audioChunks.push(e.data);
+          mediaRecorder.onstop = () => {
+            audioBlob = new Blob(audioChunks, { type: 'audio/mp3' });
+            reproductor.src = URL.createObjectURL(audioBlob);
+            reproductor.style.display = 'block';
+            btnSubir.style.display = 'block';
             estado.style.color = "#10b981";
-            estado.textContent = "🟢 ¡Reporte de audio subido a cabina.";
-            reproductor.style.display = 'none';
-            btnSubir.style.display = 'none';
-            inputNombre.value = "";
-          } else {
-            throw new Error(resData.message);
-          }
-        } catch(err) {
+            estado.textContent = "✅ Grabación lista para enviarse.";
+          };
+
+          mediaRecorder.start();
+          btnGrabar.style.display = 'none';
+          btnDetener.style.display = 'block';
           estado.style.color = "#ef4444";
-          estado.textContent = "❌ Error al guardar en Drive.";
-        } finally {
-          btnSubir.disabled = false;
-          btnSubir.textContent = "Enviar Reporte de Audio";
+          estado.textContent = "🎙️ Grabando audio en tiempo real...";
+        } catch (err) {
+          alert("Permiso de micrófono denegado o no disponible.");
         }
-      };
-    });
+      });
+    }
+
+    if (btnDetener && !btnDetener.dataset.listenerActive) {
+      btnDetener.dataset.listenerActive = "true";
+      btnDetener.addEventListener('click', function() {
+        if (mediaRecorder && mediaRecorder.state !== 'inactive') {
+          mediaRecorder.stop();
+          mediaRecorder.stream.getTracks().forEach(track => track.stop());
+          btnDetener.style.display = 'none';
+          btnGrabar.style.display = 'block';
+        }
+      });
+    }
+
+    if (btnSubir && !btnSubir.dataset.listenerActive) {
+      btnSubir.dataset.listenerActive = "true";
+      btnSubir.addEventListener('click', function() {
+        const nombre = inputNombre.value.trim();
+        if (!nombre) {
+          alert("Por favor introduce tu nombre para el reporte.");
+          return;
+        }
+        if (!audioBlob) return;
+
+        btnSubir.disabled = true;
+        btnSubir.textContent = "Subiendo...";
+        estado.style.color = "#f59e0b";
+        estado.textContent = "⏳ Subiendo audio a la Cabina de Radio UdeG...";
+
+        const reader = new FileReader();
+        reader.readAsDataURL(audioBlob);
+        reader.onloadend = async function() {
+          const base64Data = reader.result;
+          const payload = {
+            tipo: "audio",
+            nombre: nombre,
+            audio_base64: base64Data
+          };
+
+          try {
+            const response = await fetch(scriptUrl, {
+              redirect: "follow",
+              method: "POST",
+              headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+              body: JSON.stringify(payload)
+            });
+            const resData = await response.json();
+            if (resData.status === "success") {
+              estado.style.color = "#10b981";
+              estado.textContent = "🟢 ¡Reporte de audio subido a cabina!";
+              reproductor.style.display = 'none';
+              btnSubir.style.display = 'none';
+              inputNombre.value = "";
+              audioBlob = null;
+            } else {
+              throw new Error(resData.message);
+            }
+          } catch(err) {
+            estado.style.color = "#ef4444";
+            estado.textContent = "❌ Error al guardar en Drive.";
+          } finally {
+            btnSubir.disabled = false;
+            btnSubir.textContent = "Enviar Reporte de Audio";
+          }
+        };
+      });
+    }
   });
 })();
 </script>
@@ -2326,12 +2348,14 @@
     const chatBox = document.getElementById('chat-mensajes-box');
     const scriptUrl = "https://script.google.com/macros/s/AKfycbxqEiz9ESI8vUuDceg53lw_E_fHcodtgMdkXoPwVqIhe_584L7FElXiI6m3ss3o_G1nWQ/exec";
 
-    // Función para obtener y listar mensajes en pantalla
     async function cargarMensajes() {
       try {
         const response = await fetch(scriptUrl + "?tipo=obtener_chat", {
           method: 'GET',
-          mode: 'cors'
+          mode: 'cors',
+          headers: {
+            'Accept': 'application/json'
+          }
         });
         const resData = await response.json();
 
@@ -2357,10 +2381,10 @@
       }
     }
 
-    // Envío seguro utilizando POST estándar de formulario
     if (btnEnviarChat) {
       btnEnviarChat.addEventListener('click', async function(e) {
         e.preventDefault();
+        e.stopPropagation();
 
         const nombre = document.getElementById('chat-user-name').value.trim();
         const texto = document.getElementById('chat-user-msg').value.trim();
@@ -2373,25 +2397,25 @@
         btnEnviarChat.disabled = true;
         btnEnviarChat.textContent = "Enviando...";
 
-        // Creamos parámetros de formulario tradicionales para asegurar compatibilidad CORS total
-        const urlParams = new URLSearchParams();
-        urlParams.append('tipo', 'chat_mensaje');
-        urlParams.append('nombre', nombre);
-        urlParams.append('texto', texto);
+        const payload = {
+          tipo: 'chat_mensaje',
+          nombre: nombre,
+          texto: texto
+        };
 
         try {
-          const response = await fetch(scriptUrl, {
+          // Usar POST con tipo text/plain evita que el navegador haga preflight OPTIONS y falle por CORS
+          await fetch(scriptUrl, {
             method: "POST",
-            mode: "no-cors", // Permite saltarse bloqueos pre-flight de navegadores
+            mode: "no-cors",
             headers: {
-              'Content-Type': 'application/x-www-form-urlencoded'
+              'Content-Type': 'text/plain;charset=utf-8'
             },
-            body: urlParams
+            body: JSON.stringify(payload)
           });
 
-          // Al usar no-cors no podemos leer la respuesta directa, asumimos éxito inmediato y limpiamos el campo
           document.getElementById('chat-user-msg').value = "";
-          setTimeout(cargarMensajes, 800); // Pequeño retraso para dar tiempo a la escritura en Sheet
+          setTimeout(cargarMensajes, 1200);
         } catch (err) {
           console.error("Error en envío:", err);
         } finally {
@@ -2402,7 +2426,7 @@
     }
 
     cargarMensajes();
-    setInterval(cargarMensajes, 6000); // Recarga automatizada cada 6 segundos
+    setInterval(cargarMensajes, 8000);
   });
 })();
 </script>
