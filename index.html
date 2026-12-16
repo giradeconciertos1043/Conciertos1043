@@ -46,7 +46,7 @@
     background: #1e293b;
     border-radius: 8px;
     padding: 15px;
-    display: flex;
+    display: flex; 
     flex-direction: column;
     justify-content: center;
     align-items: center;
@@ -61,10 +61,10 @@
     display: flex;
     align-items: center;
     justify-content: flex-end;
-    gap: 8px;
+    gap: 12px;
   }
   .logo-radio {
-    height: 35px !important;
+    height: 48px !important;
     width: auto;
     border-radius: 4px;
     background-color: #ffffff;
@@ -73,7 +73,7 @@
     border: 1px solid #f59e0b;
   }
   .logo-programa {
-    height: 35px !important;
+    height: 48px !important;
     width: auto;
     border-radius: 4px;
     border: 1px solid #f59e0b;
@@ -81,7 +81,7 @@
     padding: 2px;
     object-fit: contain;
   }
-</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="" class="logo-radio" alt="UdeG Radio 104.3" crossorigin="anonymous" />  <img src="" class="logo-programa" alt="Gira de Conciertos" /></div></div>
+</style><script>function moverReloj() {  const ahora = new Date();  const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };  const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);  const elemento = document.getElementById('reloj-dinamico-gdl');  if(elemento) { elemento.textContent = horaFormateada; }}setInterval(moverReloj, 1000);setTimeout(moverReloj, 100);</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://static.wixstatic.com/media/a9d20c_d9b0151fb2df40d7a6411f56be9bfbd8~mv2.png" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="https://static.wixstatic.com/media/a9d20c_7df2cf43088a44ecad96615b3c535492~mv2.png" class="logo-programa" alt="Gira de Conciertos" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -321,1419 +321,1419 @@
       }
     </script>
     </div><div class="sede-bloque">  <div class="sede-header-flex">    <span style="font-size:1.5em;">📅</span>    <h3 class="sede-titulo">Próximos Conciertos (Siguientes 2 Meses)</h3>  </div>  <div class="grid-eventos">
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/doblecero-la-despedida-2026" class="evento-imagen" alt="Doblecero - La Despedida" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Anexo Independencia</span>
-                  <span class="fecha-tag">📅 16/12/2026 | 🕒 17:00</span>
-                  <h4 class="evento-nombre">Doblecero - La Despedida</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/31-minutos-calurosa-navidad-show-en-vivo-tributo" class="evento-imagen" alt="31 Minutos - Calurosa Navidad - Show en Vivo - Tributo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 16/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">31 Minutos - Calurosa Navidad - Show en Vivo - Tributo</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/deep-purple" class="evento-imagen" alt="Deep Purple" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Arena Guadalajara</span>
-                  <span class="fecha-tag">📅 16/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Deep Purple</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://www.ocesa.com.mx/todos-los-eventos/los-bukis-boletos-ae1699097" class="evento-imagen" alt="Los Bukis: ¡Tuyos Por Siempre!" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Coliseo GNP Seguros</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 18:00</span>
-                  <h4 class="evento-nombre">Los Bukis: ¡Tuyos Por Siempre!</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/concierto-tributo-a-las-reinas-de-la-balada" class="evento-imagen" alt="Concierto Tributo a las Reinas de la Balada" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cafetal 97</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Concierto Tributo a las Reinas de la Balada</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/earth-wind-and-fire-intimus-legacy-mexico-tour" class="evento-imagen" alt="EARTH, WIND AND FIRE - INTIMUS LEGACY MEXICO TOUR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">EARTH, WIND AND FIRE - INTIMUS LEGACY MEXICO TOUR</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/nata" class="evento-imagen" alt="Nata" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Nata</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/ricardo-ofarril-palabra-del-senor" class="evento-imagen" alt="Ricardo O´farril Palabra del Señor" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Ricardo O´farril Palabra del Señor</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/sesiones-estudio-diana-temporada-4-vermisst
-https://teatrodiana.com/evento/2395/SESIONES-ESTUDIO-DIANA-TEMPORADA-12-2026" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Vermisst" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Estudio Diana</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Sesiones Estudio Diana Temporada 4: Vermisst</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/ricardo-caballero" class="evento-imagen" alt="Ricardo Caballero" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Twin Lions Casino</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 22:00</span>
-                  <h4 class="evento-nombre">Ricardo Caballero</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://bit.ly/B_PLCCAND" class="evento-imagen" alt="Candlelight" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Candlelight</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://www.xticket.mx/comprar/el-cascanueces-sinfonico-zapopan" class="evento-imagen" alt="El cascanueces sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">El cascanueces sinfónico</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/rescatando-la-navidad" class="evento-imagen" alt="Rescatando la Navidad" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 18:00</span>
-                  <h4 class="evento-nombre">Rescatando la Navidad</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/alan-saldana" class="evento-imagen" alt="Alan Saldaña" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Alan Saldaña</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/charros-de-jalisco-vs-naranjeros-de-hermosillo" class="evento-imagen" alt="Charros de Jalisco vs. Naranjeros de Hermosillo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Estadio Panamericano</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 19:30</span>
-                  <h4 class="evento-nombre">Charros de Jalisco vs. Naranjeros de Hermosillo</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1518/Los-ninos-no-lloran-12-2026" class="evento-imagen" alt="Los niños no lloran" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 19:30</span>
-                  <h4 class="evento-nombre">Los niños no lloran</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/alfonso-andre-15-anos-de-cerro-del-aire" class="evento-imagen" alt="Alfonso André 15 años de CERRO DEL AIRE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Guadalajara</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Alfonso André 15 años de CERRO DEL AIRE</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/bengala-veinte-anos" class="evento-imagen" alt="Bengala – Veinte Años" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C3 Rooftop</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Bengala – Veinte Años</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/december-dismember-2" class="evento-imagen" alt="December Dismember 2" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Sala Independencia</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">December Dismember 2</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-cascanueces-ballet-y-orquesta-en-vivo
-https://teatrodiana.com/evento/2416/EL-CASCANUECES%2C-BALLET-Y-12-2026" class="evento-imagen" alt="El Cascanueces, Ballet y Orquesta en Vivo." onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">El Cascanueces, Ballet y Orquesta en Vivo.</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/juan-cirerol-grabando-disco-en-vivo" class="evento-imagen" alt="Juan Cirerol -Grabando Disco en Vivo-" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro Independencia</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Juan Cirerol -Grabando Disco en Vivo-</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/otaku-party-guadalajara" class="evento-imagen" alt="OTAKU PARTY (Guadalajara)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Babel Club</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">OTAKU PARTY (Guadalajara)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/a-bts-christmas-night-a-christmas-night-with-bts" class="evento-imagen" alt="A BTS CHRISTMAS NIGHT! A christmas night with BTS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Xico Antrx</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">A BTS CHRISTMAS NIGHT! A christmas night with BTS</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1333
-https://gdl.buzz/eventos/la-cotorrisa-tour-2026" class="evento-imagen" alt="LA COTORRISA" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">LA COTORRISA</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/los-bukis-la-despedida" class="evento-imagen" alt="Los Bukis, La Despedida" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Coliseo GNP</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Los Bukis, La Despedida</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/slaughter-to-prevail" class="evento-imagen" alt="Slaughter to Prevail" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Estudio Cavaret</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Slaughter to Prevail</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://bit.ly/B261219" class="evento-imagen" alt="Ballet of lights" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Ballet of lights</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://bit.ly/B_PLCCAND" class="evento-imagen" alt="Candlelight" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Candlelight</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/mi-pobre-angelito-sinfonico" class="evento-imagen" alt="Mi Pobre Angelito Sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 17:00</span>
-                  <h4 class="evento-nombre">Mi Pobre Angelito Sinfónico</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/sekta-core-guadalajara-2026" class="evento-imagen" alt="Sekta Core en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro Independencia</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Sekta Core en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/xibalba-fest" class="evento-imagen" alt="Xibalba Fest" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Anexo Independencia</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Xibalba Fest</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://www.gdl.buzz/eventos/gallo-armado-en-gdl
-https://gdl.buzz/eventos/gallo-armado-en-gdl" class="evento-imagen" alt="Gallo Armado en Gdl" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Centro Cultural Bretón</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Gallo Armado en Gdl</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/sayuri-sopholov-reboota-hallowen" class="evento-imagen" alt="Sayuri & Sopholov Reboota Hallowen" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Sayuri & Sopholov Reboota Hallowen</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/tributo-a-rammstein-y-ghost-en-guadalajara-con-zerstoren-y-genesis" class="evento-imagen" alt="Tributo a Rammstein y Ghost En Guadalajara con Zerstören y Genesis" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro 907</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Tributo a Rammstein y Ghost En Guadalajara con Zerstören y Genesis</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/juan-cirerol-en-tala-jalisco" class="evento-imagen" alt="Juan Cirerol en Tala, Jalisco" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Guadalajara</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Juan Cirerol en Tala, Jalisco</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1332" class="evento-imagen" alt="ENJAMBRE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">ENJAMBRE</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/myriam-montemayor-desamor-en-guadalajara" class="evento-imagen" alt="Myriam Montemayor - Desamor en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Charles Chaplin</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Myriam Montemayor - Desamor en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/ojitos-de-huevo-estas-viendo-y-no-ves" class="evento-imagen" alt="Ojitos de Huevo: ¡Estás viendo y no ves!" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Ojitos de Huevo: ¡Estás viendo y no ves!</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/plim-plim-en-vivo-energia-musical-especial-navidad" class="evento-imagen" alt="Plim Plim en vivo "Energía Musical" Especial Navidad" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 20/12/2026 | 🕒 16:00</span>
-                  <h4 class="evento-nombre">Plim Plim en vivo "Energía Musical" Especial Navidad</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-sonido-del-solsticio-2026" class="evento-imagen" alt=""El Sonido del Solsticio" 2026" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Hake Al Rey</span>
-                  <span class="fecha-tag">📅 20/12/2026 | 🕒 18:00</span>
-                  <h4 class="evento-nombre">"El Sonido del Solsticio" 2026</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/camila-adios-world-tour" class="evento-imagen" alt="Camila Adios...World Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Arena Guadalajara</span>
-                  <span class="fecha-tag">📅 20/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Camila Adios...World Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/charros-de-jalisco-vs-venados-de-mazatlan-2" class="evento-imagen" alt="Charros de Jalisco vs. Venados de Mazatlán" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Estadio Panamericano</span>
-                  <span class="fecha-tag">📅 21/12/2026 | 🕒 19:30</span>
-                  <h4 class="evento-nombre">Charros de Jalisco vs. Venados de Mazatlán</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/sleeping-with-sirens" class="evento-imagen" alt="Sleeping with Sirens" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Guadalajara</span>
-                  <span class="fecha-tag">📅 21/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Sleeping with Sirens</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/chaironman" class="evento-imagen" alt="Chaironman" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 26/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Chaironman</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/charros-de-jalisco-vs-aguilas-de-mexicali" class="evento-imagen" alt="Charros de Jalisco vs. Águilas de Mexicali" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Estadio Panamericano</span>
-                  <span class="fecha-tag">📅 28/12/2026 | 🕒 19:30</span>
-                  <h4 class="evento-nombre">Charros de Jalisco vs. Águilas de Mexicali</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/tributo-a-luis-miguel" class="evento-imagen" alt="Tributo a Luis Miguel" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cafetal 97</span>
-                  <span class="fecha-tag">📅 28/12/2026 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Tributo a Luis Miguel</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/concierto-tributo-a-mecano" class="evento-imagen" alt="Concierto tributo a Mecano" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cafetal 97</span>
-                  <span class="fecha-tag">📅 29/12/2026 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Concierto tributo a Mecano</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/concierto-tributo-a-caifanes-2" class="evento-imagen" alt="Concierto Tributo a Caifanes" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cafetal 97</span>
-                  <span class="fecha-tag">📅 30/12/2026 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Concierto Tributo a Caifanes</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/fiesta-de-ano-nuevo" class="evento-imagen" alt="Fiesta de año nuevo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cafetal 97</span>
-                  <span class="fecha-tag">📅 31/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Fiesta de año nuevo</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/rafa-ramirez-omar-alonso-fin-de-ano-guadalajara" class="evento-imagen" alt="Rafa Ramírez - Omar Alonso: Fin de Año Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Verde Madera)</span>
-                  <span class="fecha-tag">📅 31/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Rafa Ramírez - Omar Alonso: Fin de Año Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1525/Canticuenticos-01-2027
-https://gdl.buzz/eventos/canticuenticos" class="evento-imagen" alt="Canticuenticos" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 09/01/2027 | 🕒 13:00</span>
-                  <h4 class="evento-nombre">Canticuenticos</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-culichi" class="evento-imagen" alt="El Culichi" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 09/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">El Culichi</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://teatrodiana.com/evento/2387/LA-ESFINGE-01-2027" class="evento-imagen" alt="LA ESFINGE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">LA ESFINGE</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/la-esfinge-gira-2026" class="evento-imagen" alt="La Esfinge - Gira 2026" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">La Esfinge - Gira 2026</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1281
-https://gdl.buzz/eventos/dragon-ball-live-symphonic" class="evento-imagen" alt="DRAGON BALL - LIVE SYMPHONIC" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">DRAGON BALL - LIVE SYMPHONIC</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-regreso-de-phantom" class="evento-imagen" alt="El Regreso de Phantom" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Guadalajara</span>
-                  <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">El Regreso de Phantom</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/veintidos-veintidos-odin-dupeyron" class="evento-imagen" alt="Veintidós-Veintidós Odin Dupeyron" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Veintidós-Veintidós Odin Dupeyron</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/la-esfinge" class="evento-imagen" alt="La Esfinge" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 16/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">La Esfinge</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://bit.ly/B270117" class="evento-imagen" alt="Rebecca Armstrong Unspoken" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 17/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Rebecca Armstrong Unspoken</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/cinema-canta-musical-k-pop" class="evento-imagen" alt="Cinema Canta: Musical K-Pop" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 17/01/2027 | 🕒 17:00</span>
-                  <h4 class="evento-nombre">Cinema Canta: Musical K-Pop</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1320" class="evento-imagen" alt="HAYLEY WILLIAMS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">HAYLEY WILLIAMS</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/hayley-williams-live-latin-america-tour" class="evento-imagen" alt="Hayley Williams - Live Latin America Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Hayley Williams - Live Latin America Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/por-que-los-hombres-aman-a-las-cabronas" class="evento-imagen" alt="Por Qué los Hombres Aman a las Cabronas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 22/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Por Qué los Hombres Aman a las Cabronas</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/alan-saldana-para-el-cuarto-piso-2" class="evento-imagen" alt="Alan Saldaña: Para el Cuarto Piso" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 22/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Alan Saldaña: Para el Cuarto Piso</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/emo-party-guadalajara" class="evento-imagen" alt="EMO PARTY (Guadalajara)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Babel Club</span>
-                  <span class="fecha-tag">📅 22/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">EMO PARTY (Guadalajara)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1536/La-Fanciulla-del-West-de-Puccini-01-2027" class="evento-imagen" alt="La Fanciulla del West de Puccini" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 12:00</span>
-                  <h4 class="evento-nombre">La Fanciulla del West de Puccini</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" class="evento-imagen" alt="Iyari Kaitsa" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 17:00</span>
-                  <h4 class="evento-nombre">Iyari Kaitsa</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/pecado-by-moshpit" class="evento-imagen" alt="Pecado By Moshpit" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro Versso</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 18:00</span>
-                  <h4 class="evento-nombre">Pecado By Moshpit</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/costa-de-ambar" class="evento-imagen" alt="Costa de Ámbar" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Costa de Ámbar</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/por-que-los-hombres-aman-a-las-cabronas-2" class="evento-imagen" alt="Por Qué los Hombres Aman a las Cabronas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Por Qué los Hombres Aman a las Cabronas</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1543/Orquesta-de-Camara-Higinio-Ruvalcaba-01-2027" class="evento-imagen" alt="Orquesta de Cámara Higinio Ruvalcaba" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 19:30</span>
-                  <h4 class="evento-nombre">Orquesta de Cámara Higinio Ruvalcaba</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/gira-en-kasas-ximena-sarinana-guadalajara" class="evento-imagen" alt="Gira en KAsas Ximena Sariñana Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Guadalajara</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Gira en KAsas Ximena Sariñana Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/hoy-no-me-puedo-levantar-20-anos-despues" class="evento-imagen" alt="Hoy No Me Puedo Levantar: 20 años después" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Hoy No Me Puedo Levantar: 20 años después</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/alan-saldana-para-el-cuarto-piso" class="evento-imagen" alt="Alan Saldaña: Para el Cuarto Piso" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Zapopan)</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Alan Saldaña: Para el Cuarto Piso</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1340" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">HOY NO ME PUEDO LEVANTAR</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" class="evento-imagen" alt="Iyari Kaitsa" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 24/01/2027 | 🕒 13:00</span>
-                  <h4 class="evento-nombre">Iyari Kaitsa</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos?periodo=resto-del-ano" class="evento-imagen" alt="Eventos en Guadalajara: resto del año (Ya no quedan meses en 2026)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">gdl.buzz · Eventos</span>
-                  <span class="fecha-tag">📅 26/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Eventos en Guadalajara: resto del año (Ya no quedan meses en 2026)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos?periodo=proximo-ano" class="evento-imagen" alt="Eventos en Guadalajara: próximo año (2027)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">gdl.buzz · Eventos</span>
-                  <span class="fecha-tag">📅 27/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Eventos en Guadalajara: próximo año (2027)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos?periodo=proximo-mes" class="evento-imagen" alt="Eventos en Guadalajara: próximo mes (Enero 2027)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">gdl.buzz · Eventos</span>
-                  <span class="fecha-tag">📅 27/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Eventos en Guadalajara: próximo mes (Enero 2027)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1537/La-Piedra-Oscura-01-2027" class="evento-imagen" alt="La Piedra Oscura" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 28/01/2027 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">La Piedra Oscura</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-potro-cierre-de-gira-sacado-de-onda" class="evento-imagen" alt="El Potro – Cierre De Gira Sacado De Onda" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">El Potro – Cierre De Gira Sacado De Onda</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1349" class="evento-imagen" alt="LUCERO" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">LUCERO</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/lucero-siempre-contigo-tour" class="evento-imagen" alt="Lucero - Siempre Contigo Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Lucero - Siempre Contigo Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/sesiones-estudio-diana-temporada-4-timoti-la-motocasco
-https://teatrodiana.com/evento/2396/SESIONES-ESTUDIO-DIANA-TEMPORADA-01-2027" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Timoti la Motocasco" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Estudio Diana</span>
-                  <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Sesiones Estudio Diana Temporada 4: Timoti la Motocasco</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/las-heridas-del-viento-12" class="evento-imagen" alt="Las Heridas del Viento (+12)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 29/01/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Las Heridas del Viento (+12)</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://teatrodiana.com/evento/2391/CARLOS-SADNESS-01-2027" class="evento-imagen" alt="CARLOS SADNESS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 29/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">CARLOS SADNESS</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/carlos-sadness-la-noche-de-las-perseidas" class="evento-imagen" alt="Carlos Sadness - La Noche de las Perseidas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 29/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Carlos Sadness - La Noche de las Perseidas</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027
-https://gdl.buzz/eventos/asana-yoga-experience-2027" class="evento-imagen" alt="Asana Yoga Experience 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 30/01/2027 | 🕒 09:00</span>
-                  <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/catsu-fest-iv-2027" class="evento-imagen" alt="Catsu Fest IV" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro Independencia</span>
-                  <span class="fecha-tag">📅 30/01/2027 | 🕒 14:00</span>
-                  <h4 class="evento-nombre">Catsu Fest IV</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://teatrodiana.com/evento/2424/LOS-NERDS-DEBEN-MORIR-01-2027" class="evento-imagen" alt="LOS NERDS DEBEN MORIR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 30/01/2027 | 🕒 16:00</span>
-                  <h4 class="evento-nombre">LOS NERDS DEBEN MORIR</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/50-y-pico-el-nuevo-show-de-adrian-uribe" class="evento-imagen" alt="50 y Pico - El Nuevo Show de Adrián Uribe" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 30/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">50 y Pico - El Nuevo Show de Adrián Uribe</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027" class="evento-imagen" alt="Asana Yoga Experience 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
-                  <span class="fecha-tag">📅 31/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://boleterama.com/tamashifest-gdl-1pm" class="evento-imagen" alt="Tamashi fest Shojo sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 31/01/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Tamashi fest Shojo sinfónico</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/lorenzo-antonio" class="evento-imagen" alt="Lorenzo Antonio" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 04/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Lorenzo Antonio</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/azul-viena-laguna-mun-cat-vendetta-guadalajara" class="evento-imagen" alt="Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 05/02/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/santiago-cruz-sigo-en-pie-tour" class="evento-imagen" alt="Santiago Cruz - Sigo en Pie Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C4 Concert House</span>
-                  <span class="fecha-tag">📅 05/02/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Santiago Cruz - Sigo en Pie Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/ana-gabriel-claro-de-luna-tour" class="evento-imagen" alt="Ana Gabriel Claro de Luna Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Arena Guadalajara</span>
-                  <span class="fecha-tag">📅 05/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Ana Gabriel Claro de Luna Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/lucho-miranda-mexico-tour-2027" class="evento-imagen" alt="Lucho Miranda – Mexico Tour 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 05/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Lucho Miranda – Mexico Tour 2027</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://bit.ly/B270206" class="evento-imagen" alt="Regresiones que sanan" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Regresiones que sanan</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/metallica-tributo-revenge-experience-en-guadalajara-2027" class="evento-imagen" alt="Metallica Tributo, Revenge Experience en Guadalajara 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C4 Concert House</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Metallica Tributo, Revenge Experience en Guadalajara 2027</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-latir-del-occidente" class="evento-imagen" alt="El Latir del Occidente" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">El Latir del Occidente</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/finde" class="evento-imagen" alt="Finde" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Finde</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/alcest-en-guadalajara" class="evento-imagen" alt="Alcest en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C3 Stage</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Alcest en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/a-skylit-drive" class="evento-imagen" alt="A Skylit Drive" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro boletomóvil</span>
-                  <span class="fecha-tag">📅 07/02/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">A Skylit Drive</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1348" class="evento-imagen" alt="MELENDI" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">MELENDI</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/melendi-pop-rock-tour" class="evento-imagen" alt="Melendi - Pop Rock Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Melendi - Pop Rock Tour</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/salo-sin-censura-18" class="evento-imagen" alt="Saló - Sin censura + 18" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 11/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Saló - Sin censura + 18</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/nonpalidece-30-anos" class="evento-imagen" alt="Nonpalidece 30 Años" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C4 Concert House</span>
-                  <span class="fecha-tag">📅 12/02/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Nonpalidece 30 Años</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/cosme-tadeo-y-sus-reyes-40-aniversario" class="evento-imagen" alt="Cosme Tadeo y sus Reyes - 40 Aniversario" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 12/02/2027 | 🕒 21:30</span>
-                  <h4 class="evento-nombre">Cosme Tadeo y sus Reyes - 40 Aniversario</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/deceits-dark-chisme-en-guadalajara" class="evento-imagen" alt="Deceits & Dark Chisme en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C3 Rooftop</span>
-                  <span class="fecha-tag">📅 12/02/2027 | 🕒 22:45</span>
-                  <h4 class="evento-nombre">Deceits & Dark Chisme en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/el-invencible-verano-de-liliana-2
-https://conjuntosantander.com/evento/1521/El-invencible-verano-de-Liliana-02-2027" class="evento-imagen" alt="El invencible verano de Liliana" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Conjunto Santander</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 18:00</span>
-                  <h4 class="evento-nombre">El invencible verano de Liliana</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://teatrodiana.com/evento/2427/SPAZIO-BALLET-PRESENTA-ROMEO-02-2027" class="evento-imagen" alt="SPAZIO BALLET PRESENTA ROMEO Y JULIETA CON ORQUESTA EN VIVO" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">SPAZIO BALLET PRESENTA ROMEO Y JULIETA CON ORQUESTA EN VIVO</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/bely-basarte-en-guadalajara" class="evento-imagen" alt="Bely Basarte en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Cuerda Cultura</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">Bely Basarte en Guadalajara</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/lando-ibarra" class="evento-imagen" alt="Lando Ibarra" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Lando Ibarra</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://auditorio-telmex.com/evento.php?e=1358" class="evento-imagen" alt="& JOY" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">& JOY</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/bronco-inquebrantable" class="evento-imagen" alt="Bronco - Inquebrantable" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Arena Guadalajara</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Bronco - Inquebrantable</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta">
-              <img src="https://gdl.buzz/eventos/diarios-de-una-pasion-obra-de-teatro-con-musica-en-vivo" class="evento-imagen" alt="Diarios de una Pasión, obra de teatro con música en vivo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500';">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 13/02/2027 | 🕒 21:30</span>
-                  <h4 class="evento-nombre">Diarios de una Pasión, obra de teatro con música en vivo</h4>
-                </div>
-                <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-              </div></div></div>
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Doblecero - La Despedida" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Anexo Independencia</span>
+              <span class="fecha-tag">📅 16/12/2026 | 🕒 17:00</span>
+              <h4 class="evento-nombre">Doblecero - La Despedida</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/doblecero-la-despedida-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="31 Minutos - Calurosa Navidad - Show en Vivo - Tributo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 16/12/2026 | 🕒 19:00</span>
+              <h4 class="evento-nombre">31 Minutos - Calurosa Navidad - Show en Vivo - Tributo</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/31-minutos-calurosa-navidad-show-en-vivo-tributo" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Deep Purple" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Arena Guadalajara</span>
+              <span class="fecha-tag">📅 16/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Deep Purple</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/deep-purple" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" class="evento-imagen" alt="Los Bukis: ¡Tuyos Por Siempre!" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Coliseo GNP Seguros</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 18:00</span>
+              <h4 class="evento-nombre">Los Bukis: ¡Tuyos Por Siempre!</h4>
+            </div>
+            <a href="https://www.ocesa.com.mx/todos-los-eventos/los-bukis-boletos-ae1699097" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" class="evento-imagen" alt="Concierto Tributo a las Reinas de la Balada" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cafetal 97</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Concierto Tributo a las Reinas de la Balada</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/concierto-tributo-a-las-reinas-de-la-balada" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="EARTH, WIND AND FIRE - INTIMUS LEGACY MEXICO TOUR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">EARTH, WIND AND FIRE - INTIMUS LEGACY MEXICO TOUR</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/earth-wind-and-fire-intimus-legacy-mexico-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Nata" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Nata</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/nata" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Ricardo O´farril Palabra del Señor" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Ricardo O´farril Palabra del Señor</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/ricardo-ofarril-palabra-del-senor" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Vermisst" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Estudio Diana</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Sesiones Estudio Diana Temporada 4: Vermisst</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/sesiones-estudio-diana-temporada-4-vermisst
+https://teatrodiana.com/evento/2395/SESIONES-ESTUDIO-DIANA-TEMPORADA-12-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" class="evento-imagen" alt="Ricardo Caballero" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Twin Lions Casino</span>
+              <span class="fecha-tag">📅 17/12/2026 | 🕒 22:00</span>
+              <h4 class="evento-nombre">Ricardo Caballero</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/ricardo-caballero" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Candlelight" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Candlelight</h4>
+            </div>
+            <a href="https://bit.ly/B_PLCCAND" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=500&q=80" class="evento-imagen" alt="El cascanueces sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 00:00</span>
+              <h4 class="evento-nombre">El cascanueces sinfónico</h4>
+            </div>
+            <a href="https://www.xticket.mx/comprar/el-cascanueces-sinfonico-zapopan" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=500&q=80" class="evento-imagen" alt="Rescatando la Navidad" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 18:00</span>
+              <h4 class="evento-nombre">Rescatando la Navidad</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/rescatando-la-navidad" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Alan Saldaña" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Alan Saldaña</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/alan-saldana" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Charros de Jalisco vs. Naranjeros de Hermosillo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Estadio Panamericano</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 19:30</span>
+              <h4 class="evento-nombre">Charros de Jalisco vs. Naranjeros de Hermosillo</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/charros-de-jalisco-vs-naranjeros-de-hermosillo" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Los niños no lloran" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 19:30</span>
+              <h4 class="evento-nombre">Los niños no lloran</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1518/Los-ninos-no-lloran-12-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Alfonso André 15 años de CERRO DEL AIRE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Guadalajara</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Alfonso André 15 años de CERRO DEL AIRE</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/alfonso-andre-15-anos-de-cerro-del-aire" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Bengala – Veinte Años" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C3 Rooftop</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Bengala – Veinte Años</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/bengala-veinte-anos" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="December Dismember 2" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Sala Independencia</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">December Dismember 2</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/december-dismember-2" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=500&q=80" class="evento-imagen" alt="El Cascanueces, Ballet y Orquesta en Vivo." onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">El Cascanueces, Ballet y Orquesta en Vivo.</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-cascanueces-ballet-y-orquesta-en-vivo
+https://teatrodiana.com/evento/2416/EL-CASCANUECES%2C-BALLET-Y-12-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Juan Cirerol -Grabando Disco en Vivo-" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro Independencia</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Juan Cirerol -Grabando Disco en Vivo-</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/juan-cirerol-grabando-disco-en-vivo" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="OTAKU PARTY (Guadalajara)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Babel Club</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">OTAKU PARTY (Guadalajara)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/otaku-party-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="A BTS CHRISTMAS NIGHT! A christmas night with BTS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Xico Antrx</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">A BTS CHRISTMAS NIGHT! A christmas night with BTS</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/a-bts-christmas-night-a-christmas-night-with-bts" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="LA COTORRISA" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">LA COTORRISA</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1333
+https://gdl.buzz/eventos/la-cotorrisa-tour-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" class="evento-imagen" alt="Los Bukis, La Despedida" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Coliseo GNP</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Los Bukis, La Despedida</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/los-bukis-la-despedida" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Slaughter to Prevail" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Estudio Cavaret</span>
+              <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Slaughter to Prevail</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/slaughter-to-prevail" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Ballet of lights" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Ballet of lights</h4>
+            </div>
+            <a href="https://bit.ly/B261219" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Candlelight" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Candlelight</h4>
+            </div>
+            <a href="https://bit.ly/B_PLCCAND" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Mi Pobre Angelito Sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 17:00</span>
+              <h4 class="evento-nombre">Mi Pobre Angelito Sinfónico</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/mi-pobre-angelito-sinfonico" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Sekta Core en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro Independencia</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Sekta Core en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/sekta-core-guadalajara-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Xibalba Fest" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Anexo Independencia</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Xibalba Fest</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/xibalba-fest" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Gallo Armado en Gdl" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Centro Cultural Bretón</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Gallo Armado en Gdl</h4>
+            </div>
+            <a href="https://www.gdl.buzz/eventos/gallo-armado-en-gdl
+https://gdl.buzz/eventos/gallo-armado-en-gdl" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Sayuri & Sopholov Reboota Hallowen" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Sayuri & Sopholov Reboota Hallowen</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/sayuri-sopholov-reboota-hallowen" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Tributo a Rammstein y Ghost En Guadalajara con Zerstören y Genesis" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro 907</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Tributo a Rammstein y Ghost En Guadalajara con Zerstören y Genesis</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/tributo-a-rammstein-y-ghost-en-guadalajara-con-zerstoren-y-genesis" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Juan Cirerol en Tala, Jalisco" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Guadalajara</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Juan Cirerol en Tala, Jalisco</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/juan-cirerol-en-tala-jalisco" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="ENJAMBRE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">ENJAMBRE</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1332" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Myriam Montemayor - Desamor en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Charles Chaplin</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Myriam Montemayor - Desamor en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/myriam-montemayor-desamor-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Ojitos de Huevo: ¡Estás viendo y no ves!" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Ojitos de Huevo: ¡Estás viendo y no ves!</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/ojitos-de-huevo-estas-viendo-y-no-ves" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=500&q=80" class="evento-imagen" alt="Plim Plim en vivo "Energía Musical" Especial Navidad" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 20/12/2026 | 🕒 16:00</span>
+              <h4 class="evento-nombre">Plim Plim en vivo "Energía Musical" Especial Navidad</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/plim-plim-en-vivo-energia-musical-especial-navidad" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt=""El Sonido del Solsticio" 2026" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Hake Al Rey</span>
+              <span class="fecha-tag">📅 20/12/2026 | 🕒 18:00</span>
+              <h4 class="evento-nombre">"El Sonido del Solsticio" 2026</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-sonido-del-solsticio-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Camila Adios...World Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Arena Guadalajara</span>
+              <span class="fecha-tag">📅 20/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Camila Adios...World Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/camila-adios-world-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Charros de Jalisco vs. Venados de Mazatlán" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Estadio Panamericano</span>
+              <span class="fecha-tag">📅 21/12/2026 | 🕒 19:30</span>
+              <h4 class="evento-nombre">Charros de Jalisco vs. Venados de Mazatlán</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/charros-de-jalisco-vs-venados-de-mazatlan-2" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Sleeping with Sirens" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Guadalajara</span>
+              <span class="fecha-tag">📅 21/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Sleeping with Sirens</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/sleeping-with-sirens" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Chaironman" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 26/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Chaironman</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/chaironman" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Charros de Jalisco vs. Águilas de Mexicali" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Estadio Panamericano</span>
+              <span class="fecha-tag">📅 28/12/2026 | 🕒 19:30</span>
+              <h4 class="evento-nombre">Charros de Jalisco vs. Águilas de Mexicali</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/charros-de-jalisco-vs-aguilas-de-mexicali" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Tributo a Luis Miguel" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cafetal 97</span>
+              <span class="fecha-tag">📅 28/12/2026 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Tributo a Luis Miguel</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/tributo-a-luis-miguel" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Concierto tributo a Mecano" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cafetal 97</span>
+              <span class="fecha-tag">📅 29/12/2026 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Concierto tributo a Mecano</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/concierto-tributo-a-mecano" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Concierto Tributo a Caifanes" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cafetal 97</span>
+              <span class="fecha-tag">📅 30/12/2026 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Concierto Tributo a Caifanes</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/concierto-tributo-a-caifanes-2" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470225620780-dba8ba36b745?w=500&q=80" class="evento-imagen" alt="Fiesta de año nuevo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cafetal 97</span>
+              <span class="fecha-tag">📅 31/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Fiesta de año nuevo</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/fiesta-de-ano-nuevo" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Rafa Ramírez - Omar Alonso: Fin de Año Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Verde Madera)</span>
+              <span class="fecha-tag">📅 31/12/2026 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Rafa Ramírez - Omar Alonso: Fin de Año Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/rafa-ramirez-omar-alonso-fin-de-ano-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Canticuenticos" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 09/01/2027 | 🕒 13:00</span>
+              <h4 class="evento-nombre">Canticuenticos</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1525/Canticuenticos-01-2027
+https://gdl.buzz/eventos/canticuenticos" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="El Culichi" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 09/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">El Culichi</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-culichi" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="LA ESFINGE" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">LA ESFINGE</h4>
+            </div>
+            <a href="https://teatrodiana.com/evento/2387/LA-ESFINGE-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="La Esfinge - Gira 2026" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">La Esfinge - Gira 2026</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/la-esfinge-gira-2026" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="DRAGON BALL - LIVE SYMPHONIC" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">DRAGON BALL - LIVE SYMPHONIC</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1281
+https://gdl.buzz/eventos/dragon-ball-live-symphonic" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="El Regreso de Phantom" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Guadalajara</span>
+              <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">El Regreso de Phantom</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-regreso-de-phantom" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Veintidós-Veintidós Odin Dupeyron" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Veintidós-Veintidós Odin Dupeyron</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/veintidos-veintidos-odin-dupeyron" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="La Esfinge" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 16/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">La Esfinge</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/la-esfinge" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Rebecca Armstrong Unspoken" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 17/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Rebecca Armstrong Unspoken</h4>
+            </div>
+            <a href="https://bit.ly/B270117" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Cinema Canta: Musical K-Pop" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 17/01/2027 | 🕒 17:00</span>
+              <h4 class="evento-nombre">Cinema Canta: Musical K-Pop</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/cinema-canta-musical-k-pop" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="HAYLEY WILLIAMS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">HAYLEY WILLIAMS</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1320" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Hayley Williams - Live Latin America Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Hayley Williams - Live Latin America Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/hayley-williams-live-latin-america-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Por Qué los Hombres Aman a las Cabronas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 22/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Por Qué los Hombres Aman a las Cabronas</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/por-que-los-hombres-aman-a-las-cabronas" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Alan Saldaña: Para el Cuarto Piso" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 22/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Alan Saldaña: Para el Cuarto Piso</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/alan-saldana-para-el-cuarto-piso-2" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="EMO PARTY (Guadalajara)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Babel Club</span>
+              <span class="fecha-tag">📅 22/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">EMO PARTY (Guadalajara)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/emo-party-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="La Fanciulla del West de Puccini" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 12:00</span>
+              <h4 class="evento-nombre">La Fanciulla del West de Puccini</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1536/La-Fanciulla-del-West-de-Puccini-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Iyari Kaitsa" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 17:00</span>
+              <h4 class="evento-nombre">Iyari Kaitsa</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Pecado By Moshpit" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro Versso</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 18:00</span>
+              <h4 class="evento-nombre">Pecado By Moshpit</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/pecado-by-moshpit" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Costa de Ámbar" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Costa de Ámbar</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/costa-de-ambar" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Por Qué los Hombres Aman a las Cabronas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Por Qué los Hombres Aman a las Cabronas</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/por-que-los-hombres-aman-a-las-cabronas-2" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Orquesta de Cámara Higinio Ruvalcaba" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 19:30</span>
+              <h4 class="evento-nombre">Orquesta de Cámara Higinio Ruvalcaba</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1543/Orquesta-de-Camara-Higinio-Ruvalcaba-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Gira en KAsas Ximena Sariñana Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Guadalajara</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Gira en KAsas Ximena Sariñana Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/gira-en-kasas-ximena-sarinana-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Hoy No Me Puedo Levantar: 20 años después" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Hoy No Me Puedo Levantar: 20 años después</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/hoy-no-me-puedo-levantar-20-anos-despues" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Alan Saldaña: Para el Cuarto Piso" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Zapopan)</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Alan Saldaña: Para el Cuarto Piso</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/alan-saldana-para-el-cuarto-piso" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">HOY NO ME PUEDO LEVANTAR</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1340" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Iyari Kaitsa" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 24/01/2027 | 🕒 13:00</span>
+              <h4 class="evento-nombre">Iyari Kaitsa</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Eventos en Guadalajara: resto del año (Ya no quedan meses en 2026)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">gdl.buzz · Eventos</span>
+              <span class="fecha-tag">📅 26/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Eventos en Guadalajara: resto del año (Ya no quedan meses en 2026)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos?periodo=resto-del-ano" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Eventos en Guadalajara: próximo año (2027)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">gdl.buzz · Eventos</span>
+              <span class="fecha-tag">📅 27/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Eventos en Guadalajara: próximo año (2027)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos?periodo=proximo-ano" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Eventos en Guadalajara: próximo mes (Enero 2027)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">gdl.buzz · Eventos</span>
+              <span class="fecha-tag">📅 27/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Eventos en Guadalajara: próximo mes (Enero 2027)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos?periodo=proximo-mes" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="La Piedra Oscura" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 28/01/2027 | 🕒 20:30</span>
+              <h4 class="evento-nombre">La Piedra Oscura</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1537/La-Piedra-Oscura-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="El Potro – Cierre De Gira Sacado De Onda" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">El Potro – Cierre De Gira Sacado De Onda</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-potro-cierre-de-gira-sacado-de-onda" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="LUCERO" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">LUCERO</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1349" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Lucero - Siempre Contigo Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Lucero - Siempre Contigo Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/lucero-siempre-contigo-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Timoti la Motocasco" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Estudio Diana</span>
+              <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Sesiones Estudio Diana Temporada 4: Timoti la Motocasco</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/sesiones-estudio-diana-temporada-4-timoti-la-motocasco
+https://teatrodiana.com/evento/2396/SESIONES-ESTUDIO-DIANA-TEMPORADA-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Las Heridas del Viento (+12)" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 29/01/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Las Heridas del Viento (+12)</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/las-heridas-del-viento-12" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="CARLOS SADNESS" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 29/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">CARLOS SADNESS</h4>
+            </div>
+            <a href="https://teatrodiana.com/evento/2391/CARLOS-SADNESS-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Carlos Sadness - La Noche de las Perseidas" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 29/01/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Carlos Sadness - La Noche de las Perseidas</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/carlos-sadness-la-noche-de-las-perseidas" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Asana Yoga Experience 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 30/01/2027 | 🕒 09:00</span>
+              <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027
+https://gdl.buzz/eventos/asana-yoga-experience-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Catsu Fest IV" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro Independencia</span>
+              <span class="fecha-tag">📅 30/01/2027 | 🕒 14:00</span>
+              <h4 class="evento-nombre">Catsu Fest IV</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/catsu-fest-iv-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="LOS NERDS DEBEN MORIR" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 30/01/2027 | 🕒 16:00</span>
+              <h4 class="evento-nombre">LOS NERDS DEBEN MORIR</h4>
+            </div>
+            <a href="https://teatrodiana.com/evento/2424/LOS-NERDS-DEBEN-MORIR-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="50 y Pico - El Nuevo Show de Adrián Uribe" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 30/01/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">50 y Pico - El Nuevo Show de Adrián Uribe</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/50-y-pico-el-nuevo-show-de-adrian-uribe" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Asana Yoga Experience 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander de Artes Escénicas</span>
+              <span class="fecha-tag">📅 31/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
+            </div>
+            <a href="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Tamashi fest Shojo sinfónico" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 31/01/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Tamashi fest Shojo sinfónico</h4>
+            </div>
+            <a href="https://boleterama.com/tamashifest-gdl-1pm" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Lorenzo Antonio" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 04/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Lorenzo Antonio</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/lorenzo-antonio" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 05/02/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/azul-viena-laguna-mun-cat-vendetta-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Santiago Cruz - Sigo en Pie Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C4 Concert House</span>
+              <span class="fecha-tag">📅 05/02/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Santiago Cruz - Sigo en Pie Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/santiago-cruz-sigo-en-pie-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Ana Gabriel Claro de Luna Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Arena Guadalajara</span>
+              <span class="fecha-tag">📅 05/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Ana Gabriel Claro de Luna Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/ana-gabriel-claro-de-luna-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Lucho Miranda – Mexico Tour 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 05/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Lucho Miranda – Mexico Tour 2027</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/lucho-miranda-mexico-tour-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Regresiones que sanan" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">PALCCO</span>
+              <span class="fecha-tag">📅 06/02/2027 | 🕒 00:00</span>
+              <h4 class="evento-nombre">Regresiones que sanan</h4>
+            </div>
+            <a href="https://bit.ly/B270206" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Metallica Tributo, Revenge Experience en Guadalajara 2027" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C4 Concert House</span>
+              <span class="fecha-tag">📅 06/02/2027 | 🕒 19:00</span>
+              <h4 class="evento-nombre">Metallica Tributo, Revenge Experience en Guadalajara 2027</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/metallica-tributo-revenge-experience-en-guadalajara-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="El Latir del Occidente" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 06/02/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">El Latir del Occidente</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-latir-del-occidente" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Finde" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Finde</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/finde" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Alcest en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C3 Stage</span>
+              <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Alcest en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/alcest-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="A Skylit Drive" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Foro boletomóvil</span>
+              <span class="fecha-tag">📅 07/02/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">A Skylit Drive</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/a-skylit-drive" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="MELENDI" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">MELENDI</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1348" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500&q=80" class="evento-imagen" alt="Melendi - Pop Rock Tour" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Melendi - Pop Rock Tour</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/melendi-pop-rock-tour" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Saló - Sin censura + 18" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 11/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Saló - Sin censura + 18</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/salo-sin-censura-18" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Nonpalidece 30 Años" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C4 Concert House</span>
+              <span class="fecha-tag">📅 12/02/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">Nonpalidece 30 Años</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/nonpalidece-30-anos" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Cosme Tadeo y sus Reyes - 40 Aniversario" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 12/02/2027 | 🕒 21:30</span>
+              <h4 class="evento-nombre">Cosme Tadeo y sus Reyes - 40 Aniversario</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/cosme-tadeo-y-sus-reyes-40-aniversario" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Deceits & Dark Chisme en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">C3 Rooftop</span>
+              <span class="fecha-tag">📅 12/02/2027 | 🕒 22:45</span>
+              <h4 class="evento-nombre">Deceits & Dark Chisme en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/deceits-dark-chisme-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="El invencible verano de Liliana" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Conjunto Santander</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 18:00</span>
+              <h4 class="evento-nombre">El invencible verano de Liliana</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/el-invencible-verano-de-liliana-2
+https://conjuntosantander.com/evento/1521/El-invencible-verano-de-Liliana-02-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="SPAZIO BALLET PRESENTA ROMEO Y JULIETA CON ORQUESTA EN VIVO" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Diana</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 20:00</span>
+              <h4 class="evento-nombre">SPAZIO BALLET PRESENTA ROMEO Y JULIETA CON ORQUESTA EN VIVO</h4>
+            </div>
+            <a href="https://teatrodiana.com/evento/2427/SPAZIO-BALLET-PRESENTA-ROMEO-02-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Bely Basarte en Guadalajara" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Cuerda Cultura</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 20:30</span>
+              <h4 class="evento-nombre">Bely Basarte en Guadalajara</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/bely-basarte-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="Lando Ibarra" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">La Casa de Oscar Burgos (Guadalajara)</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Lando Ibarra</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/lando-ibarra" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80" class="evento-imagen" alt="& JOY" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Auditorio Telmex</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">& JOY</h4>
+            </div>
+            <a href="https://auditorio-telmex.com/evento.php?e=1358" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1516450360452-9312f5e86fc7?w=500&q=80" class="evento-imagen" alt="Bronco - Inquebrantable" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Arena Guadalajara</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 21:00</span>
+              <h4 class="evento-nombre">Bronco - Inquebrantable</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/bronco-inquebrantable" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+        
+        <div class="evento-tarjeta">
+          <img src="https://images.unsplash.com/photo-1507676184212-d03ab07a01bf?w=500&q=80" class="evento-imagen" alt="Diarios de una Pasión, obra de teatro con música en vivo" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1506157786151-b8491531f063?w=500&q=80';">
+          <div class="evento-cuerpo">
+            <div>
+              <span class="badge">Teatro Galerias</span>
+              <span class="fecha-tag">📅 13/02/2027 | 🕒 21:30</span>
+              <h4 class="evento-nombre">Diarios de una Pasión, obra de teatro con música en vivo</h4>
+            </div>
+            <a href="https://gdl.buzz/eventos/diarios-de-una-pasion-obra-de-teatro-con-musica-en-vivo" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+          </div>
+        </div>
+          </div></div></div>
 <script>
 (function() {
   document.addEventListener('DOMContentLoaded', function() {
