@@ -140,7 +140,7 @@
     padding: 3px;
     object-fit: contain;
   }
-</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="logo-programa" alt="Gira de Conciertos" /></div></div>
+</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src=" vacio " class="logo-programa" alt="Gira de Conciertos" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -1880,7 +1880,33 @@
                 <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div></div></div><script>function moverReloj() {  const ahora = new Date();  const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };  const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);  const elemento = document.getElementById('reloj-dinamico-gdl');  if(elemento) { elemento.textContent = horaFormateada; }}setInterval(moverReloj, 1000);window.onload = moverReloj;</script>
+              </div></div></div>
+<script>
+(function() {
+  function moverReloj() {
+    const ahora = new Date();
+    const opciones = { 
+      timeZone: 'America/Mexico_City', 
+      hour: '2-digit', 
+      minute: '2-digit', 
+      second: '2-digit', 
+      hour12: false 
+    };
+    try {
+      const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);
+      const elemento = document.getElementById('reloj-dinamico-gdl');
+      if (elemento) { 
+        elemento.textContent = horaFormateada; 
+      }
+    } catch (e) {
+      console.error("Error actualizando reloj:", e);
+    }
+  }
+  setInterval(moverReloj, 1000);
+  document.addEventListener('DOMContentLoaded', moverReloj);
+})();
+</script>
+
 <script>
 (function() {
   document.addEventListener('DOMContentLoaded', function() {
