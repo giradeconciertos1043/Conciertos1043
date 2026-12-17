@@ -196,7 +196,7 @@
       audioControl.play().catch(err => console.log(err));
     }
   });
-</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150" class="logo-programa" alt="Gira de Conciertos" /></div></div>
+</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150" class="logo-programa" alt="Gira de Conciertos" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -1830,6 +1830,18 @@
             </div>
             
             <div class="evento-tarjeta">
+              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Jonh Williams Sinfónico">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 13/02/2027 | 🕒 18:30</span>
+                  <h4 class="evento-nombre">Jonh Williams Sinfónico</h4>
+                </div>
+                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="El invencible verano de Liliana">
               <div class="evento-cuerpo">
                 <div>
@@ -1947,7 +1959,55 @@
   <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
   <p>Idea y Producción: Sebastian Cecillon</p>
 </footer>
-</div><script>function moverReloj() {  const ahora = new Date();  const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };  const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);  const elemento = document.getElementById('reloj-dinamico-gdl');  if(elemento) { elemento.textContent = horaFormateada; }}setInterval(moverReloj, 1000);window.onload = moverReloj;</script>
+</div><script>
+function moverReloj() {
+  const ahora = new Date();
+  const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
+  const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);
+  const elemento = document.getElementById('reloj-dinamico-gdl');
+  if(elemento) { elemento.textContent = horaFormateada; }
+}
+
+async function actualizarClimaGDL() {
+  const tempEl = document.getElementById('clima-temp-gdl');
+  const estadoEl = document.getElementById('clima-estado-gdl');
+  if (!tempEl || !estadoEl) return;
+
+  try {
+    const url = 'https://api.open-meteo.com/v1/forecast?latitude=20.6597&longitude=-103.3496&current=temperature_2m,weather_code&timezone=America%2FMexico_City';
+    const response = await fetch(url);
+    if (!response.ok) throw new Error('Error en respuesta');
+    const data = await response.json();
+    const temp = Math.round(data.current.temperature_2m);
+    const code = data.current.weather_code;
+
+    // Traducción de códigos WMO
+    let estadoText = 'Despejado';
+    if (code === 0) { estadoText = 'Despejado'; }
+    else if (code >= 1 && code <= 3) { estadoText = 'Parcialmente nublado'; }
+    else if (code === 45 || code === 48) { estadoText = 'Neblina'; }
+    else if ((code >= 51 && code <= 67) || (code >= 80 && code <= 82)) { estadoText = 'Lluvia / Chubascos'; }
+    else if (code >= 95 && code <= 99) { estadoText = 'Tormenta eléctrica'; }
+    else { estadoText = 'Nublado'; }
+
+    tempEl.textContent = temp + '°C';
+    estadoEl.textContent = estadoText;
+  } catch (err) {
+    console.error('Error al obtener clima:', err);
+    tempEl.textContent = '--°C';
+    estadoEl.textContent = 'Sin datos';
+  }
+}
+
+// Configurar intervalos y carga inicial
+setInterval(moverReloj, 1000);
+setInterval(actualizarClimaGDL, 600000);
+
+window.addEventListener('DOMContentLoaded', () => {
+  moverReloj();
+  actualizarClimaGDL();
+});
+</script>
 <script>
 (function() {
   document.addEventListener("DOMContentLoaded", function() {
