@@ -107,7 +107,7 @@
     width: 100%;
   }
 
-  /* Cintillo flotante sutil y elegante en la parte inferior de la foto */
+  /* Cintillo flotante sutil y elegante en la parte inferior de la foto con hover suave solicitado */
   .text-slide {
     position: absolute !important;
     bottom: 0 !important;
@@ -124,6 +124,15 @@
     pointer-events: none !important;
     box-sizing: border-box !important;
     text-shadow: 0 1px 3px rgba(0,0,0,0.6) !important;
+    opacity: 0 !important;
+    transform: translateY(8px) !important;
+    transition: opacity 0.35s ease, transform 0.35s ease !important;
+  }
+
+  .mySlides:hover .text-slide,
+  .slideshow-container:hover .text-slide {
+    opacity: 1 !important;
+    transform: translateY(0) !important;
   }
 
   @media (max-width: 900px) {
@@ -439,18 +448,6 @@
         </style>
         <div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🔥 Esta Semana</h3>  </div>  <div class="grid-eventos" id="grid-semana">
             <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/11/events-highlights-333cc75f-3401-4e76-b98b-664ea80e84af.webp" class="evento-imagen" alt="Ricardo Caballero" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Twin Lions Casino</span>
-                  <span class="fecha-tag">📅 17/12/2026 | 🕒 22:00</span>
-                  <h4 class="evento-nombre">Ricardo Caballero</h4>
-                </div>
-                <a href="https://boletomovil.com/evento/ricardo-caballero-2026-12-17" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Candlelight" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -558,7 +555,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta evento-oculto">
+            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/a-bts-christmas-night-a-christmas-night-with-bts-3-578729-re.jpg" class="evento-imagen" alt="A BTS CHRISTMAS NIGHT! A christmas night with BTS" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -607,6 +604,18 @@
             </div>
             
             <div class="evento-tarjeta evento-oculto">
+              <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6664.png" class="evento-imagen" alt="Sekta Core en Guadalajara" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Foro Independencia</span>
+                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
+                  <h4 class="evento-nombre">Sekta Core en Guadalajara</h4>
+                </div>
+                <a href="https://foroindependencia.com.mx/single-post-name/sekta-core-2/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6322.png" class="evento-imagen" alt="Xibalba Fest" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -619,14 +628,14 @@
             </div>
             
             <div class="evento-tarjeta evento-oculto">
-              <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6664.png" class="evento-imagen" alt="Sekta Core en Guadalajara" loading="lazy">
+              <img src="https://www.gdl.buzz/uploads/2026/11/gallo-armado-corridos-de-protesta-580560-rec.jpg" class="evento-imagen" alt="Gallo Armado en Gdl" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
-                  <span class="badge">Foro Independencia</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Sekta Core en Guadalajara</h4>
+                  <span class="badge">Centro Cultural Bretón</span>
+                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
+                  <h4 class="evento-nombre">Gallo Armado en Gdl</h4>
                 </div>
-                <a href="https://foroindependencia.com.mx/single-post-name/sekta-core-2/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/gallo-armado-en-gdl" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
             
@@ -655,18 +664,6 @@
             </div>
             
             <div class="evento-tarjeta evento-oculto">
-              <img src="https://www.gdl.buzz/uploads/2026/11/gallo-armado-corridos-de-protesta-580560-rec.jpg" class="evento-imagen" alt="Gallo Armado en Gdl" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Centro Cultural Bretón</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Gallo Armado en Gdl</h4>
-                </div>
-                <a href="https://www.passline.com/eventos/gallo-armado-en-gdl" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/arema-21480.webp" class="evento-imagen" alt="Juan Cirerol en Tala, Jalisco" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -679,18 +676,6 @@
             </div>
             
             <div class="evento-tarjeta evento-oculto">
-              <img src="https://auditorio-telmex.com/archivos/evento1332/imagen_grande.jpg" class="evento-imagen" alt="ENJAMBRE" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">ENJAMBRE</h4>
-                </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/arema-18011.webp" class="evento-imagen" alt="Myriam Montemayor - Desamor en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -699,6 +684,18 @@
                   <h4 class="evento-nombre">Myriam Montemayor - Desamor en Guadalajara</h4>
                 </div>
                 <a href="https://arema.mx/e/18011-myriam-montemayor-desamor-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://auditorio-telmex.com/archivos/evento1332/imagen_grande.jpg" class="evento-imagen" alt="ENJAMBRE" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 19/12/2026 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">ENJAMBRE</h4>
+                </div>
+                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
               </div>
             </div>
             
@@ -737,7 +734,7 @@
                 <a href="https://www.superboletos.com/landing-evento/C1HKyvnKuLrNW6hoxigi_A" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 15, 10)">Ver más eventos (+15)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 14, 10)">Ver más eventos (+14)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-525b1e36-da58-4612-8899-a3e843eea6f3.webp" class="evento-imagen" alt="Tributo a Luis Miguel" loading="lazy">
               <div class="evento-cuerpo">
@@ -895,18 +892,6 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1320-2027-01-17-1.png" class="evento-imagen" alt="Hayley Williams - Live Latin America Tour" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Hayley Williams - Live Latin America Tour</h4>
-                </div>
-                <a href="https://www.ticketmaster.com.mx/the-hayley-williams-show-zapopan-17-01-2027/event/140064BDABF697D4" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://auditorio-telmex.com/archivos/evento1320/imagen_grande.png" class="evento-imagen" alt="HAYLEY WILLIAMS" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -915,6 +900,18 @@
                   <h4 class="evento-nombre">HAYLEY WILLIAMS</h4>
                 </div>
                 <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1320-2027-01-17-1.png" class="evento-imagen" alt="Hayley Williams - Live Latin America Tour" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
+                  <h4 class="evento-nombre">Hayley Williams - Live Latin America Tour</h4>
+                </div>
+                <a href="https://www.ticketmaster.com.mx/the-hayley-williams-show-zapopan-17-01-2027/event/140064BDABF697D4" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
             
@@ -1243,18 +1240,6 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://auditorio-telmex.com/archivos/evento1348/imagen_grande.jpg" class="evento-imagen" alt="MELENDI" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">MELENDI</h4>
-                </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1348-2027-02-10-3.jpg" class="evento-imagen" alt="Melendi - Pop Rock Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1263,6 +1248,18 @@
                   <h4 class="evento-nombre">Melendi - Pop Rock Tour</h4>
                 </div>
                 <a href="https://www.ticketmaster.com.mx/melendi-zapopan-10-02-2027/event/1400654AA36485DD" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://auditorio-telmex.com/archivos/evento1348/imagen_grande.jpg" class="evento-imagen" alt="MELENDI" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">MELENDI</h4>
+                </div>
+                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
               </div>
             </div>
             
