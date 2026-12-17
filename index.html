@@ -107,25 +107,23 @@
     width: 100%;
   }
 
-  /* Cintillo flotante centrado sobre la imagen de manera elegante */
+  /* Cintillo flotante sutil y elegante en la parte inferior de la foto */
   .text-slide {
     position: absolute !important;
-    top: 50% !important;
-    left: 50% !important;
-    transform: translate(-50%, -50%) !important;
-    background: rgba(15, 23, 42, 0.85) !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    background: linear-gradient(transparent, rgba(15, 23, 42, 0.85)) !important;
     color: #ffffff !important;
-    padding: 10px 20px !important;
-    font-size: 0.95rem !important;
-    font-weight: bold !important;
-    border-radius: 6px !important;
+    padding: 30px 16px 12px !important;
+    font-size: 0.9rem !important;
+    font-weight: 500 !important;
+    letter-spacing: 0.3px !important;
     text-align: center !important;
     z-index: 10 !important;
     pointer-events: none !important;
-    width: auto !important;
-    max-width: 85% !important;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.5) !important;
-    border: 1px solid rgba(245, 158, 11, 0.3) !important;
+    box-sizing: border-box !important;
+    text-shadow: 0 1px 3px rgba(0,0,0,0.6) !important;
   }
 
   @media (max-width: 900px) {
@@ -143,7 +141,7 @@
     overflow: hidden;
     max-width: 900px;
     box-shadow: 0 4px 15px rgba(83, 252, 24, 0.15);
-    display: flex;
+    display: flex; 
     flex-direction: row;
     gap: 15px;
     align-items: stretch;
