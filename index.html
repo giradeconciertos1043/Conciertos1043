@@ -467,7 +467,7 @@
           .evento-oculto { display: none !important; }
           .mensaje-seccion-vacia { color: #94a3b8; font-size: 0.9em; font-style: italic; padding: 10px 0; }
         </style>
-        <div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🔥 Esta Semana</h3>  </div>  <div class="grid-eventos" id="grid-semana">
+        <div class="agenda-seccion-contenedor"><div class="agenda-cabecera-flex"><h3 class="sede-titulo">🔥 Esta Semana</h3></div><div class="grid-eventos">
             <div class="evento-tarjeta ">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Los Bukis: ¡Tuyos Por Siempre!" loading="lazy">
               <div class="evento-cuerpo">
@@ -839,7 +839,7 @@
                 <a href="https://boletomovil.com/evento/sleeping-with-sirens-2026-12-21" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 21, 10)">Ver más eventos (+21)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+            </div><div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="mostrarTodosLosEventos(this)">Ver más eventos de esta semana (21) 🔽</button></div></div><div class="agenda-seccion-contenedor"><div class="agenda-cabecera-flex"><h3 class="sede-titulo">📅 Lo que sigue en la agenda</h3></div><div class="grid-eventos">
             <div class="evento-tarjeta ">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Tributo a Luis Miguel" loading="lazy">
               <div class="evento-cuerpo">
@@ -960,7 +960,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="La Esfinge" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -971,7 +971,7 @@
                 <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;" id="btn-container-sigue"></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎟️ Aparta tu fecha</h3>  </div>  <div class="grid-eventos" id="grid-aparta">
+            </div><div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="mostrarTodosLosEventos(this)">Ver más conciertos agendados (1) 🔽</button></div></div><div class="agenda-seccion-contenedor"><div class="agenda-cabecera-flex"><h3 class="sede-titulo">📌 Aparta tu fecha (A mediano plazo)</h3></div><div class="grid-eventos">
             <div class="evento-tarjeta ">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Rebecca Armstrong Unspoken" loading="lazy">
               <div class="evento-cuerpo">
@@ -1092,7 +1092,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1104,7 +1104,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Hoy No Me Puedo Levantar: 20 años después" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1116,7 +1116,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Iyari Kaitsa" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1128,7 +1128,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Eventos en Guadalajara: resto del año (Ya no quedan meses en 2026)" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1140,7 +1140,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Eventos en Guadalajara: próximo año (2027)" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1152,7 +1152,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Eventos en Guadalajara: próximo mes (Enero 2027)" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1164,7 +1164,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="La Piedra Oscura" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1176,7 +1176,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="LUCERO" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1188,7 +1188,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Lucero - Siempre Contigo Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1200,7 +1200,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Timoti la Motocasco" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1212,7 +1212,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="CARLOS SADNESS" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1224,7 +1224,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Carlos Sadness - La Noche de las Perseidas" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1236,7 +1236,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Asana Yoga Experience 2027" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1248,7 +1248,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Catsu Fest IV" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1260,7 +1260,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="LOS NERDS DEBEN MORIR" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1272,7 +1272,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Asana Yoga Experience 2027" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1284,7 +1284,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Tamashi fest Shojo sinfónico" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1296,7 +1296,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Lorenzo Antonio" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1308,7 +1308,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1320,7 +1320,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Santiago Cruz - Sigo en Pie Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1332,7 +1332,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Ana Gabriel Claro de Luna Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1344,7 +1344,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Regresiones que sanan" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1356,7 +1356,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Metallica Tributo, Revenge Experience en Guadalajara 2027" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1368,7 +1368,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="El Latir del Occidente" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1380,7 +1380,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Finde" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1392,7 +1392,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Alcest en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1404,7 +1404,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="A Skylit Drive" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1416,7 +1416,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="MELENDI" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1428,7 +1428,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Melendi - Pop Rock Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1440,7 +1440,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Nonpalidece 30 Años" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1452,7 +1452,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Cosme Tadeo y sus Reyes - 40 Aniversario" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1464,7 +1464,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Deceits & Dark Chisme en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1476,7 +1476,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Jonh Williams Sinfónico" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1488,7 +1488,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Bely Basarte en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1500,7 +1500,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="& JOY" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1512,7 +1512,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Bronco - Inquebrantable" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1524,7 +1524,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Despechadas" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1536,7 +1536,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="El invencible verano de Liliana" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1547,74 +1547,16 @@
                 <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;" id="btn-container-aparta"></div></div>
+            </div><div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="mostrarTodosLosEventos(this)">Ver más eventos de mediano plazo (38) 🔽</button></div></div>
         <script>
-          function toggleSeccionAgenda(gridId, boton, excedente, limite) {
-            const grid = document.getElementById(gridId);
-            if (!grid) return;
-            const tarjetas = Array.from(grid.children);
-            const esDespliegue = boton.textContent.includes('Ver más');
-
-            if (esDespliegue) {
-              tarjetas.forEach(el => {
-                el.style.setProperty('display', 'flex', 'important');
-                el.classList.remove('evento-oculto');
-              });
-              boton.textContent = 'Mostrar menos';
-            } else {
-              tarjetas.forEach((el, index) => {
-                if (index >= limite) {
-                  el.style.setProperty('display', 'none', 'important');
-                  el.classList.add('evento-oculto');
-                }
-              });
-              boton.textContent = 'Ver más eventos (+' + excedente + ')';
-            }
-          }
-
-          document.addEventListener('DOMContentLoaded', function() {
-            function inicializarSeccionDinamica(gridId, btnContainerId, limite) {
-              const grid = document.getElementById(gridId);
-              if (!grid) return;
-
-              const tarjetas = Array.from(grid.children);
-              const total = tarjetas.length;
-              if (total === 0) return;
-
-              // Fisher-Yates Shuffle
-              for (let i = total - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                grid.appendChild(tarjetas[j]);
-                tarjetas.push(tarjetas.splice(j, 1)[0]);
-              }
-
-              const tarjetasMezcladas = Array.from(grid.children);
-
-              tarjetasMezcladas.forEach((tarjeta, index) => {
-                if (index >= limite) {
-                  tarjeta.style.setProperty('display', 'none', 'important');
-                  tarjeta.classList.add('evento-oculto');
-                }
-              });
-
-              if (total > limite) {
-                const excedente = total - limite;
-                const btnContainer = document.getElementById(btnContainerId);
-                if (btnContainer) {
-                  const btn = document.createElement('button');
-                  btn.className = 'btn-ver-mas-agenda';
-                  btn.textContent = 'Ver más eventos (+' + excedente + ')';
-                  btn.onclick = function() {
-                    toggleSeccionAgenda(gridId, btn, excedente, limite);
-                  };
-                  btnContainer.appendChild(btn);
-                } 
-              }
-            }
-
-            inicializarSeccionDinamica('grid-sigue', 'btn-container-sigue', 10);
-            inicializarSeccionDinamica('grid-aparta', 'btn-container-aparta', 5);
+        function mostrarTodosLosEventos(boton) {
+          const contenedor = boton.closest('.agenda-seccion-contenedor');
+          const ocultos = contenedor.querySelectorAll('.evento-oculto');
+          ocultos.forEach(el => {
+            el.classList.remove('evento-oculto');
           });
+          boton.style.display = 'none';
+        }
         </script>
         
 
