@@ -185,11 +185,11 @@
     function conectarPromoDeBienvenida() {
       fuenteActual = 'promo';
       if (btnCambiarFuente) btnCambiarFuente.textContent = '📻 Cambiar a Radio';
-      if (indicadorEstado) {
+      if (indicadorEstado) { 
         indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
         indicadorEstado.style.color = "#fef3c7";
       }
-      audioControl.src = "GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3";
+      audioControl.src = "promo.mp3";
       audioControl.load();
       audioControl.play().catch(err => console.log(err));
     }
@@ -267,7 +267,7 @@
     <div class="reproductor-box" style="height: 100%;">
       <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
       <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
-        <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
+        <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="promo.mp3" type="audio/mpeg"></audio>
         <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%;">📻 Cambiar a Radio</button>
         <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a>
       </div>
@@ -316,8 +316,8 @@
   </div>
 </div>
 </div><div class="columna-interactiva-bloque">
-    <div class="columna-interactiva-bloque" style="grid-column: span 1;">
-      <div class="sorteo-contenedor" style="border-color: #f59e0b; padding: 15px; position: relative;">
+            <div class="sorteo-contenedor" style="border-color: #f59e0b; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 320px;">
+              
         <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 1.3em;">📸</span>
@@ -379,53 +379,9 @@
         <div style="text-align:center">
           <span class="dot-slide active" onclick="currentSlide(1)"></span><span class="dot-slide " onclick="currentSlide(2)"></span><span class="dot-slide " onclick="currentSlide(3)"></span><span class="dot-slide " onclick="currentSlide(4)"></span><span class="dot-slide " onclick="currentSlide(5)"></span><span class="dot-slide " onclick="currentSlide(6)"></span><span class="dot-slide " onclick="currentSlide(7)"></span><span class="dot-slide " onclick="currentSlide(8)"></span>
         </div>
-      </div>
-    </div>
-
-    <style>
-      .slideshow-container { position: relative; background: #0f172a; }
-      .prev-slide:hover, .next-slide:hover { background-color: rgba(245, 158, 11, 0.8); color: #0f172a !important; }
-      .text-slide { color: #ffffff; font-size: 13px; padding: 8px 12px; position: absolute; bottom: 8px; width: 100%; text-align: center; background: rgba(15, 23, 42, 0.75); box-sizing: border-box; font-weight: bold; }
-      .dot-slide { cursor: pointer; height: 12px; width: 12px; margin: 0 4px; background-color: #475569; border-radius: 50%; display: inline-block; transition: background-color 0.6s ease; }
-      .dot-slide.active, .dot-slide:hover { background-color: #f59e0b; }
-      .fade { animation-name: fadeAnimation; animation-duration: 1.5s; }
-      @keyframes fadeAnimation { from {opacity: .4} to {opacity: 1} }
-    </style>
-
-    <script>
-      let slideIndex = 1;
-      showSlides(slideIndex);
-
-      function plusSlides(n) {
-        showSlides(slideIndex += n);
-      }
-
-      function currentSlide(n) {
-        showSlides(slideIndex = n);
-      }
-
-      function showSlides(n) {
-        let i;
-        let slides = document.getElementsByClassName("mySlides");
-        let dots = document.getElementsByClassName("dot-slide");
-        if (slides.length === 0) return;
-        if (n > slides.length) {slideIndex = 1}
-        if (n < 1) {slideIndex = slides.length}
-        for (i = 0; i < slides.length; i++) {
-          slides[i].style.display = "none";
-          slides[i].classList.remove("active");
-        }
-        for (i = 0; i < dots.length; i++) {
-          dots[i].className = dots[i].className.replace(" active", "");
-        }
-        slides[slideIndex-1].style.display = "block";
-        slides[slideIndex-1].classList.add("active");
-        if (dots.length >= slideIndex) {
-          dots[slideIndex-1].className += " active";
-        }
-      }
-    </script>
-    </div>
+      
+            </div>
+            </div>
     <div class="columna-interactiva-bloque" style="grid-column: span 4;">
       <div class="sorteo-contenedor" style="border-color: #f59e0b; padding: 15px; position: relative;">
         <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%;">
