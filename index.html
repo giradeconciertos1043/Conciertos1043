@@ -105,7 +105,7 @@
         background: #1e293b;
         border-radius: 8px;
         padding: 15px;
-        display: flex; 
+        display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
@@ -120,24 +120,24 @@
         display: flex;
         align-items: center;
         justify-content: flex-end;
-        gap: 12px;
+        gap: 8px;
       }
       .logo-radio {
-        height: 48px !important;
+        height: 35px !important;
         width: auto;
         border-radius: 4px;
         background-color: #ffffff;
-        padding: 3px;
+        padding: 2px;
         object-fit: contain;
         border: 1px solid #f59e0b;
       }
       .logo-programa {
-        height: 48px !important;
+        height: 35px !important;
         width: auto;
         border-radius: 4px;
         border: 1px solid #f59e0b;
         background-color: #1e293b;
-        padding: 3px;
+        padding: 2px;
         object-fit: contain;
       }
     </style><script>
@@ -177,12 +177,12 @@
             indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
             indicadorEstado.style.color = "#fef3c7";
           }
-          audioControl.src = "promo.mp3";
+          audioControl.src = "PROMO - GIRA DE CONCIERTOS PREVENTIVO 2027.mp3";
           audioControl.load();
           audioControl.play().catch(err => console.log(err));
         }
       });
-    </script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="" class="logo-programa" alt="Gira de Conciertos" /></div></div>
+    </script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="" class="logo-radio" alt="UdeG Radio 104.3" crossorigin="anonymous" />  <img src="" class="logo-programa" alt="Gira de Conciertos" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -257,7 +257,7 @@
         <p style="margin: 5px 0 0 0; font-size: 0.9em; color: #cbd5e1; word-break: break-all;">giradeconciertos1043@gmail.com</p>
       </div>
     </div>
-    <div class="contenedor-horizontal-interactivo"><div class="columna-interactiva-bloque"><div class="reproductor-box" style="height: 100%; min-height: 320px;"><span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span><div class="control-reproductor-pro"><audio id="audio-reproductor-principal" class="reproductor-nativo" controls><source src="promo.mp3" type="audio/mpeg"></audio><button id="btn-cambiar-fuente" class="selector-fuente">📻 Cambiar a Radio</button><a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a></div></div></div><div class="columna-interactiva-bloque">
+    <div class="contenedor-horizontal-interactivo"><div class="columna-interactiva-bloque"><div class="reproductor-box" style="height: 100%; min-height: 320px;"><span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span><div class="control-reproductor-pro"><audio id="audio-reproductor-principal" class="reproductor-nativo" controls><source src="PROMO - GIRA DE CONCIERTOS PREVENTIVO 2027.mp3" type="audio/mpeg"></audio><button id="btn-cambiar-fuente" class="selector-fuente">📻 Cambiar a Radio</button><a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="blank">🎙️ Podcast Oficial</a></div></div></div><div class="columna-interactiva-bloque">
 <div class="flex-columna-cabecera">
   <div class="sorteo-contenedor">
     <div class="sorteo-cabecera">
@@ -1922,7 +1922,7 @@
                 <a href="#" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div></div></div><script>function moverReloj() {  const ahora = new Date();  const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };  const horaFormateada = ahora.toLocaleTimeString('es-MX', opciones);  const elemento = document.getElementById('reloj-dinamico-gdl');  if(elemento) { elemento.textContent = horaFormateada; }}setInterval(moverReloj, 1000);window.onload = moverReloj;</script>
+              </div></div></div>
 <script>
 (function() {
   document.addEventListener("DOMContentLoaded", function() {
