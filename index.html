@@ -95,7 +95,7 @@
   }
 
   .columna-galeria-completa {
-    display: flex;
+    display: flex; 
     flex-direction: column;
     justify-content: stretch;
     height: 100%;
@@ -128,7 +128,7 @@
   }
   .reproductor-box-lateral {
     flex: 1;
-    display: flex; 
+    display: flex;
     flex-direction: column;
     justify-content: stretch;
   }
@@ -167,7 +167,7 @@
     transform: translateY(8px);
     transition: opacity 0.35s ease, transform 0.35s ease;
   }
-  .mySlides:hover .text-slide, 
+  .mySlides:hover .text-slide,
   .slideshow-container:hover .text-slide {
     opacity: 1;
     transform: translateY(0);
@@ -345,16 +345,21 @@
   </div>  <div class="columna-galeria-completa">    
     <div class="columna-interactiva-bloque" style="grid-column: span 4;">
       <div class="sorteo-contenedor" style="border-color: #f59e0b; padding: 15px; position: relative;">
-        <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%;">
+        <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 8px;">
           <div style="display: flex; align-items: center; gap: 8px;">
             <span style="font-size: 1.3em;">📸</span>
             <h3 class="sorteo-titulo" style="margin:0;">Galería de Fotos Semanal</h3>
           </div>
-          <a href="https://www.instagram.com/hecho_pacheko?evlk=ZzJrMGpuY2JlMWlv&utm_source=qr"
-             target="_blank"
-             style="font-size: 0.8em; background: rgba(245, 158, 11, 0.15); color: #f59e0b; padding: 6px 12px; border-radius: 20px; text-decoration: none; font-weight: bold; border: 1px solid rgba(245, 158, 11, 0.3); transition: all 0.2s ease;">
-             📷 Hecho Pacheko
-          </a>
+          <div class="fotografos-lista-container" style="display: flex; flex-wrap: wrap; gap: 6px;">
+            
+        <a href="https://www.instagram.com/hecho_pacheko?evlk=ZzJrMGpuY2JlMWlv&utm_source=qr"
+           target="_blank"
+           rel="noopener noreferrer"
+           style="font-size: 0.8em; background: rgba(245, 158, 11, 0.15); color: #f59e0b; padding: 6px 12px; border-radius: 20px; text-decoration: none; font-weight: bold; border: 1px solid rgba(245, 158, 11, 0.3); transition: all 0.2s ease;">
+           📷 Hecho Pacheko
+        </a>
+        
+          </div>
         </div>
 
         <div class="slideshow-container" style="max-width: 100%; position: relative; margin: auto; overflow: hidden; border-radius: 8px;">
