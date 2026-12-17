@@ -140,7 +140,50 @@
     padding: 3px;
     object-fit: contain;
   }
-</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src=" vacio " class="logo-programa" alt="Gira de Conciertos" /></div></div>
+</style><script>
+  document.addEventListener('DOMContentLoaded', function() {
+    const audioControl = document.getElementById('audio-reproductor-principal');
+    const btnCambiarFuente = document.getElementById('btn-cambiar-fuente');
+    const indicadorEstado = document.getElementById('streaming-status-text');
+    let fuenteActual = 'promo';
+
+    if (audioControl && btnCambiarFuente) {
+      audioControl.volume = 0.8;
+      audioControl.addEventListener('ended', function() {
+        if (fuenteActual === 'promo') {
+          conectarRadioEnVivo();
+        }
+      });
+      btnCambiarFuente.addEventListener('click', function() {
+        if (fuenteActual === 'promo') { conectarRadioEnVivo(); } else { conectarPromoDeBienvenida(); }
+      });
+    }
+
+    function conectarRadioEnVivo() {
+      fuenteActual = 'radio';
+      if (btnCambiarFuente) btnCambiarFuente.textContent = '🎵 Escuchar Promo';
+      if (indicadorEstado) {
+        indicadorEstado.textContent = "📻 Radio UdeG 104.3 Fm EN VIVO";
+        indicadorEstado.style.color = "#10b981";
+      }
+      audioControl.src = "https://stream.zeno.fm/9akhcnmh6ehvv";
+      audioControl.load();
+      audioControl.play().catch(err => console.log(err));
+    }
+
+    function conectarPromoDeBienvenida() {
+      fuenteActual = 'promo';
+      if (btnCambiarFuente) btnCambiarFuente.textContent = '📻 Cambiar a Radio';
+      if (indicadorEstado) {
+        indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
+        indicadorEstado.style.color = "#fef3c7";
+      }
+      audioControl.src = "promo.mp3";
+      audioControl.load();
+      audioControl.play().catch(err => console.log(err));
+    }
+  });
+</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada | Chat Activo 💬</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span class="destacado">24°C</span> (Despejado)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Logo_de_la_Universidad_de_Guadalajara.svg" class="logo-radio" alt="UdeG Radio 104.3" />  <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?w=150" class="logo-programa" alt="Gira de Conciertos" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -215,7 +258,7 @@
     <p style="margin: 5px 0 0 0; font-size: 0.9em; color: #cbd5e1; word-break: break-all;">giradeconciertos1043@gmail.com</p>
   </div>
 </div>
-<div class="contenedor-horizontal-interactivo"><div class="columna-interactiva-bloque"><div class="reproductor-box" style="height: 100%; min-height: 320px;"><span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span><div class="control-reproductor-pro"><audio id="audio-reproductor-principal" class="reproductor-nativo" controls><source src="PROMO - GIRA DE CONCIERTOS PREVENTIVO 2027.mp3" type="audio/mpeg"></audio><button id="btn-cambiar-fuente" class="selector-fuente">📻 Cambiar a Radio</button><a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="blank">🎙️ Podcast Oficial</a></div></div></div><div class="columna-interactiva-bloque">
+<div class="contenedor-horizontal-interactivo"><div class="columna-interactiva-bloque"><div class="reproductor-box" style="height: 100%; min-height: 320px;"><span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span><div class="control-reproductor-pro"><audio id="audio-reproductor-principal" class="reproductor-nativo" controls><source src="promo.mp3" type="audio/mpeg"></audio><button id="btn-cambiar-fuente" class="selector-fuente">📻 Cambiar a Radio</button><a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a></div></div></div><div class="columna-interactiva-bloque">
 <div class="flex-columna-cabecera">
   <div class="sorteo-contenedor">
     <div class="sorteo-cabecera">
@@ -1881,7 +1924,7 @@
               </div>
             </div>
               </div></div>
-<!-- Inicio de Pie de Página -->
+
 <div class="banner-pie-container">
   <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="banner-pie-img" alt="Gira de Conciertos Banner" />
 </div>
@@ -1891,7 +1934,6 @@
   <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
   <p>Idea y Producción: Sebastian Cecillon</p>
 </footer>
-<!-- Fin de Pie de Página -->
 </div>
 <script>
 (function() {
