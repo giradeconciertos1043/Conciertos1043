@@ -116,7 +116,7 @@
     overflow: hidden;
     max-width: 900px;
     box-shadow: 0 4px 15px rgba(83, 252, 24, 0.15);
-    display: flex; 
+    display: flex;
     flex-direction: row;
     gap: 15px;
     align-items: stretch;
@@ -128,7 +128,7 @@
   }
   .reproductor-box-lateral {
     flex: 1;
-    display: flex;
+    display: flex; 
     flex-direction: column;
     justify-content: stretch;
   }
@@ -159,6 +159,24 @@
     background-color: #1e293b;
     padding: 3px;
     object-fit: contain;
+  }
+
+  /* Estilo interactivo optimizado para la descripción de las fotos */
+  .text-slide {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+  .mySlides:hover .text-slide, 
+  .slideshow-container:hover .text-slide {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (hover: none) {
+    .text-slide {
+      opacity: 1;
+      transform: translateY(0);
+    }
   }
 </style><script>
   document.addEventListener('DOMContentLoaded', function() {
@@ -194,7 +212,7 @@
     function conectarPromoDeBienvenida() {
       fuenteActual = 'promo';
       if (btnCambiarFuente) btnCambiarFuente.textContent = '📻 Cambiar a Radio';
-      if (indicadorEstado) { 
+      if (indicadorEstado) {
         indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
         indicadorEstado.style.color = "#fef3c7";
       }
@@ -1707,117 +1725,6 @@ window.addEventListener('DOMContentLoaded', () => {
         }
       });
     }
-  });
-})();
-</script>
-
-<script>
-(function() {
-  document.addEventListener("DOMContentLoaded", function() {
-    const btnEnviarChat = document.getElementById("btn-enviar-chat");
-    const chatBox = document.getElementById("chat-mensajes-box");
-    const scriptUrl = "https://script.google.com/macros/s/AKfycbxqEiz9ESI8vUuDceg53lw_E_fHcodtgMdkXoPwVqIhe_584L7FElXiI6m3ss3o_G1nWQ/exec";
-
-    async function cargarMensajes() {
-      try {
-        const response = await fetch(scriptUrl + "?tipo=obtener_chat", {
-          method: "GET",
-          mode: "cors"
-        });
-        const resData = await response.json();
-
-        if (resData.status === "success" && Array.isArray(resData.mensajes)) {
-          if (resData.mensajes.length === 0) {
-            chatBox.innerHTML = "";
-            const emptyMsg = document.createElement("div");
-            emptyMsg.style.color = "#94a3b8";
-            emptyMsg.style.textAlign = "center";
-            emptyMsg.style.marginTop = "40px";
-            emptyMsg.textContent = "¡Sé el primero en iniciar la conversación! 😊";
-            chatBox.appendChild(emptyMsg);
-            return;
-          }
-
-          chatBox.innerHTML = "";
-          resData.mensajes.forEach(msg => {
-            const msgElement = document.createElement("div");
-            msgElement.style.borderBottom = "1px solid #1e293b";
-            msgElement.style.paddingBottom = "4px";
-            msgElement.style.marginBottom = "6px";
-
-            // Cabecera del mensaje (Nombre y Hora)
-            const headerSpan = document.createElement("span");
-            headerSpan.style.fontWeight = "bold";
-            headerSpan.style.color = "#3b82f6";
-            headerSpan.textContent = msg.nombre + " ";
-
-            const timeSpan = document.createElement("span");
-            timeSpan.style.color = "#64748b";
-            timeSpan.style.fontSize = "0.8em";
-            timeSpan.textContent = msg.hora;
-
-            // Cuerpo del mensaje (textContent para prevenir inyección XSS)
-            const bodyText = document.createElement("div");
-            bodyText.style.color = "#f1f5f9";
-            bodyText.style.wordBreak = "break-word";
-            bodyText.textContent = msg.texto;
-
-            msgElement.appendChild(headerSpan);
-            msgElement.appendChild(timeSpan);
-            msgElement.appendChild(bodyText);
-            chatBox.appendChild(msgElement);
-          });
-
-          chatBox.scrollTop = chatBox.scrollHeight;
-        }
-      } catch (err) {
-        console.error("Error cargando mensajes del chat:", err);
-      }
-    }
-
-    if (btnEnviarChat) {
-      btnEnviarChat.addEventListener("click", async function(e) {
-        e.preventDefault();
-
-        const nombre = document.getElementById("chat-user-name").value.trim();
-        const texto = document.getElementById("chat-user-msg").value.trim();
-
-        if (!nombre || !texto) {
-          alert("Por favor escribe tu nombre y un mensaje antes de enviar.");
-          return;
-        }
-
-        btnEnviarChat.disabled = true;
-        btnEnviarChat.textContent = "Enviando...";
-
-        const urlParams = new URLSearchParams();
-        urlParams.append("tipo", "chat_mensaje");
-        urlParams.append("nombre", nombre);
-        urlParams.append("texto", texto);
-
-        try {
-          await fetch(scriptUrl, {
-            method: "POST",
-            mode: "no-cors",
-            headers: {
-              "Content-Type": "application/x-www-form-urlencoded"
-            },
-            body: urlParams
-          });
-
-          document.getElementById("chat-user-msg").value = "";
-          setTimeout(cargarMensajes, 800);
-        } catch (err) {
-          console.error("Error en envío:", err);
-        } finally {
-          btnEnviarChat.disabled = false;
-          btnEnviarChat.textContent = "Enviar Mensaje 🚀";
-        }
-      });
-    }
-
-    cargarMensajes();
-    setInterval(cargarMensajes, 6000);
   });
 })();
 </script>
