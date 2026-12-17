@@ -983,7 +983,7 @@
                 <a href="https://boletomovil.com/evento/sleeping-with-sirens-2026-12-21" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 33)">Ver más eventos (+33)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 33, 10)">Ver más eventos (+33)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/1238.jpg" class="evento-imagen" alt="Chaironman" loading="lazy">
               <div class="evento-cuerpo">
@@ -1981,30 +1981,29 @@
             </div>
               </div>  <div style="text-align: center;" id="btn-container-aparta"></div></div>
         <script>
-          // Función de alternancia de visualización de excedentes
-          function toggleSeccionAgenda(gridId, boton, excedente) {
+          function toggleSeccionAgenda(gridId, boton, excedente, limite) {
             const grid = document.getElementById(gridId);
             if (!grid) return;
-            const tarjetasOcultas = grid.querySelectorAll('.evento-oculto');
+            const tarjetas = Array.from(grid.children);
             const esDespliegue = boton.textContent.includes('Ver más');
 
             if (esDespliegue) {
-              tarjetasOcultas.forEach(el => {
+              tarjetas.forEach(el => {
                 el.style.setProperty('display', 'flex', 'important');
-                el.classList.add('visible-temporal');
+                el.classList.remove('evento-oculto');
               });
               boton.textContent = 'Mostrar menos';
             } else {
-              const tarjetasVisiblesTemporales = grid.querySelectorAll('.visible-temporal');
-              tarjetasVisiblesTemporales.forEach(el => {
-                el.style.removeProperty('display');
-                el.classList.remove('visible-temporal');
+              tarjetas.forEach((el, index) => {
+                if (index >= limite) {
+                  el.style.setProperty('display', 'none', 'important');
+                  el.classList.add('evento-oculto');
+                }
               });
               boton.textContent = 'Ver más eventos (+' + excedente + ')';
             }
           }
 
-          // Inicializar dinámicamente y mezclar secciones 2 y 3 con Fisher-Yates en el cliente
           document.addEventListener('DOMContentLoaded', function() {
             function inicializarSeccionDinamica(gridId, btnContainerId, limite) {
               const grid = document.getElementById(gridId);
@@ -2021,17 +2020,15 @@
                 tarjetas.push(tarjetas.splice(j, 1)[0]);
               }
 
-              // Re-obtener orden actual tras reordenar en el DOM
               const tarjetasMezcladas = Array.from(grid.children);
-              
-              // Ocultar tarjetas excedentes
+
               tarjetasMezcladas.forEach((tarjeta, index) => {
                 if (index >= limite) {
+                  tarjeta.style.setProperty('display', 'none', 'important');
                   tarjeta.classList.add('evento-oculto');
                 }
               });
 
-              // Si hay excedentes, instanciar dinámicamente el botón de Ver Más
               if (total > limite) {
                 const excedente = total - limite;
                 const btnContainer = document.getElementById(btnContainerId);
@@ -2040,15 +2037,14 @@
                   btn.className = 'btn-ver-mas-agenda';
                   btn.textContent = 'Ver más eventos (+' + excedente + ')';
                   btn.onclick = function() {
-                    toggleSeccionAgenda(gridId, btn, excedente);
+                    toggleSeccionAgenda(gridId, btn, excedente, limite);
                   };
                   btnContainer.appendChild(btn);
                 }
               }
             }
 
-            // Inicializar rotaciones
-            inicializarSeccionDinamica('grid-sigue', 'btn-container-sigue', 7);
+            inicializarSeccionDinamica('grid-sigue', 'btn-container-sigue', 10);
             inicializarSeccionDinamica('grid-aparta', 'btn-container-aparta', 5);
           });
         </script>
