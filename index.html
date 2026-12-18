@@ -78,6 +78,26 @@
     100% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
   }
 
+  /* BOTÓN DE CONTACTO EN CABECERA */
+  .btn-contacto-header {
+    background-color: #f59e0b !important;
+    color: #0f172a !important;
+    font-weight: bold;
+    font-size: 0.8em;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid #f59e0b;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  .btn-contacto-header:hover {
+    background-color: #d97706 !important;
+    color: #ffffff !important;
+    border-color: #d97706;
+  }
+
   /* GRID DE DOS COLUMNAS ASIMÉTRICAS PARA INTERACCIÓN Y GALERÍA */
   .layout-interaccion-galeria {
     display: grid;
@@ -95,7 +115,7 @@
   }
 
   .columna-galeria-completa {
-    display: flex; 
+    display: flex;
     flex-direction: column;
     justify-content: stretch;
     height: 100%;
@@ -128,7 +148,7 @@
   }
   .reproductor-box-lateral {
     flex: 1;
-    display: flex;
+    display: flex; 
     flex-direction: column;
     justify-content: stretch;
   }
@@ -221,7 +241,7 @@
       audioControl.play().catch(err => console.log(err));
     }
   });
-</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
+</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -481,18 +501,6 @@
         </style>
         <div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🔥 Esta Semana</h3>  </div>  <div class="grid-eventos" id="grid-semana">
             <div class="evento-tarjeta ">
-              <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Candlelight" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">PALCCO</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 00:00</span>
-                  <h4 class="evento-nombre">Candlelight</h4>
-                </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Los niños no lloran" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -565,18 +573,6 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/11/events-highlights-a9c8bfa9-6201-4ce5-9e52-393307076f1c.webp" class="evento-imagen" alt="Slaughter to Prevail" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Estudio Cavaret</span>
-                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Slaughter to Prevail</h4>
-                </div>
-                <a href="https://boletomovil.com/evento/slaughter-to-prevail-2026-12-18" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/e964f0ae-3db2-4e2f-99b6-7ade6303d680-tablet-landscape-3-2.jpg" class="evento-imagen" alt="Los Bukis, La Despedida" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -585,6 +581,18 @@
                   <h4 class="evento-nombre">Los Bukis, La Despedida</h4>
                 </div>
                 <a href="https://www.ticketmaster.com.mx/los-bukis-la-despedida-zapopan-18-12-2026/event/3D00653CC4955C29" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/11/events-highlights-a9c8bfa9-6201-4ce5-9e52-393307076f1c.webp" class="evento-imagen" alt="Slaughter to Prevail" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Estudio Cavaret</span>
+                  <span class="fecha-tag">📅 18/12/2026 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">Slaughter to Prevail</h4>
+                </div>
+                <a href="https://boletomovil.com/evento/slaughter-to-prevail-2026-12-18" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
             
@@ -600,7 +608,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta evento-oculto">
+            <div class="evento-tarjeta ">
               <img src="https://auditorio-telmex.com/archivos/evento1333/imagen_grande.png" class="evento-imagen" alt="LA COTORRISA" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -767,7 +775,7 @@
                 <a href="https://www.superboletos.com/landing-evento/C1HKyvnKuLrNW6hoxigi_A" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 14, 10)">Ver más eventos (+14)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 13, 10)">Ver más eventos (+13)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-525b1e36-da58-4612-8899-a3e843eea6f3.webp" class="evento-imagen" alt="Tributo a Luis Miguel" loading="lazy">
               <div class="evento-cuerpo">
@@ -911,7 +919,7 @@
                 <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;" id="btn-container-sigue"></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎟️ Aparta tu fecha</h3>  </div>  <div class="grid-eventos" id="grid-aparta">
+            
             <div class="evento-tarjeta ">
               <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Rebecca Armstrong Unspoken" loading="lazy">
               <div class="evento-cuerpo">
@@ -947,7 +955,7 @@
                 <a href="https://www.ticketmaster.com.mx/the-hayley-williams-show-zapopan-17-01-2027/event/140064BDABF697D4" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-            
+              </div>  <div style="text-align: center;" id="btn-container-sigue"></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎟️ Aparta tu fecha</h3>  </div>  <div class="grid-eventos" id="grid-aparta">
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/826405-rec.jpg" class="evento-imagen" alt="EMO PARTY (Guadalajara)" loading="lazy">
               <div class="evento-cuerpo">
@@ -1652,7 +1660,7 @@ window.addEventListener('DOMContentLoaded', () => {
       reader.readAsDataURL(audioBlob);
       reader.onloadend = async function() {
         const base64Data = reader.result;
-        const payload = { 
+        const payload = {
           tipo: "audio",
           nombre: nombre,
           audio_base64: base64Data
