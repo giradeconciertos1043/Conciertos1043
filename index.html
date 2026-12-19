@@ -1,77 +1,4 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>body {   font-family: 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: #0f172a;   color: #f1f5f9;   margin: 0;   padding: 12px; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 15px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f59e0b; padding-bottom: 12px; margin-bottom: 12px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: #f59e0b; margin: 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: #fef3c7; background: #78350f; padding: 4px 8px; border-radius: 6px; display: inline-block; border: 1px solid #b45309; }.header-clima-mini { font-size: 0.8em; color: #cbd5e1; background: #1e293b; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #475569; }.header-clima-mini span.destacado { color: #f59e0b; font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); padding: 15px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25); border: 1px solid #f59e0b; height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: bold; font-size: 0.9em; color: #ffffff; margin-bottom: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: #0f172a; color: #f59e0b; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 0.8em; border: 1px solid #f59e0b; transition: all 0.2s ease; margin-top: 3px; }.btn-podcast:hover { background-color: #f59e0b; color: #0f172a; transform: scale(1.03); }.sorteo-contenedor { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #f59e0b; border-radius: 12px; padding: 15px; box-shadow: 0 4px 20px rgba(245, 158, 11, 0.15); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: #f59e0b; font-size: 1.05em; font-weight: bold; margin: 0; text-transform: uppercase; }.sorteo-subtitulo { font-size: 0.8em; color: #cbd5e1; margin-bottom: 10px; margin-top: 0; }.sorteo-formulario { display: flex; flex-direction: column; gap: 8px; }.sorteo-input { background: #1e293b; border: 1px solid #475569; border-radius: 6px; padding: 8px; color: #ffffff; font-size: 0.85em; outline: none; }.sorteo-input:focus { border-color: #f59e0b; }.sorteo-boton { background: #f59e0b; color: #0f172a; font-weight: bold; padding: 8px; border: none; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: background 0.2s; }.sorteo-boton:hover { background: #d97706; }.sede-bloque { margin-bottom: 25px; background: rgba(15, 23, 42, 0.9); border-radius: 10px; border: 1px solid #334155; padding: 15px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid #f59e0b; background: #1e293b; }.sede-titulo { color: #f59e0b; font-size: 1.3em; font-weight: bold; text-transform: uppercase; margin: 0; }/* FORZADO DE REGISTRO EN GRID MULTI-COLUMNA CON !IMPORTANT */.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; gap: 16px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: rgba(30, 41, 59, 0.9) !important; border: 1px solid #475569 !important; border-radius: 8px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: transform 0.2s, border-color 0.2s !important; min-height: 280px !important; }.evento-tarjeta:hover { transform: translateY(-2px); border-color: #f59e0b !important; }.evento-imagen { width: 100% !important; height: 120px !important; object-fit: cover !important; border-bottom: 1px solid #475569 !important; background: #0f172a !important; display: block !important; }.evento-cuerpo { padding: 10px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: #0f172a; color: #f59e0b; padding: 2px 6px; border-radius: 8px; font-size: 0.65em; font-weight: bold; display: inline-block; margin-bottom: 4px; border: 1px solid #f59e0b; }.fecha-tag { font-size: 0.75em; color: #e2e8f0; font-weight: bold; margin-bottom: 4px; display: block; }.evento-nombre { color: #ffffff; font-size: 0.9em; margin: 2px 0 6px 0; font-weight: 700; line-height: 1.2; height: 2.4em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 6px; background-color: #d97706; color: #0f172a; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.8em; transition: background 0.2s; }.btn-ticket:hover { background-color: #f59e0b; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 10px; overflow: hidden; border: 2px solid #f59e0b; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid #f59e0b; margin-top: 20px; padding-top: 15px; text-align: center; color: #cbd5e1; font-size: 0.8em; }
-/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */
-@media (max-width: 480px) {
-  body {
-    padding: 6px !important;
-  }
-  .wrapper {
-    padding: 10px !important;
-    border-radius: 8px !important;
-  }
-  .header-container {
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    gap: 8px !important;
-  }
-  .header-titles {
-    text-align: center !important;
-    align-items: center !important;
-  }
-  .logos-cabecera-flex {
-    justify-content: center !important;
-    width: 100% !important;
-  }
-  /* Optimización estricta del grid para pantallas ultra pequeñas */
-  .grid-eventos {
-    grid-template-columns: 1fr !important;
-    gap: 12px !important;
-  }
-  .evento-tarjeta {
-    min-height: auto !important;
-    flex-direction: row !important; /* Tarjetas horizontales en móvil para ahorrar scroll vertical */
-    height: 120px !important;
-  }
-  .evento-imagen {
-    width: 100px !important;
-    height: 120px !important;
-    border-bottom: none !important;
-    border-right: 1px solid #475569 !important;
-  }
-  .evento-cuerpo {
-    padding: 8px !important;
-    justify-content: space-between !important;
-    width: calc(100% - 100px) !important;
-  }
-  .evento-nombre {
-    font-size: 0.85em !important;
-    height: auto !important;
-    margin: 2px 0 !important;
-    -webkit-line-clamp: 2 !important;
-  }
-  .fecha-tag {
-    font-size: 0.7em !important;
-  }
-  .btn-ticket {
-    padding: 4px !important;
-    font-size: 0.75em !important;
-  }
-}
-
-/* --- OPTIMIZACIÓN PASO 5: NO TRUNCAR TÍTULOS EN MÓVIL --- */
-@media (max-width: 480px) {
-  .evento-nombre {
-    height: auto !important;
-    overflow: visible !important;
-    white-space: normal !important;
-    -webkit-line-clamp: unset !important;
-    display: block !important;
-    font-size: 0.9em !important;
-    margin: 4px 0 8px 0 !important;
-    line-height: 1.3 !important;
-  }
-}
-</style></head><body><style>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>body {   font-family: 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: #0f172a;   color: #f1f5f9;   margin: 0;   padding: 12px; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 15px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f59e0b; padding-bottom: 12px; margin-bottom: 12px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: #f59e0b; margin: 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: #fef3c7; background: #78350f; padding: 4px 8px; border-radius: 6px; display: inline-block; border: 1px solid #b45309; }.header-clima-mini { font-size: 0.8em; color: #cbd5e1; background: #1e293b; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #475569; }.header-clima-mini span.destacado { color: #f59e0b; font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); padding: 15px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25); border: 1px solid #f59e0b; height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: bold; font-size: 0.9em; color: #ffffff; margin-bottom: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: #0f172a; color: #f59e0b; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 0.8em; border: 1px solid #f59e0b; transition: all 0.2s ease; margin-top: 3px; }.btn-podcast:hover { background-color: #f59e0b; color: #0f172a; transform: scale(1.03); }.sorteo-contenedor { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #f59e0b; border-radius: 12px; padding: 15px; box-shadow: 0 4px 20px rgba(245, 158, 11, 0.15); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: #f59e0b; font-size: 1.05em; font-weight: bold; margin: 0; text-transform: uppercase; }.sorteo-subtitulo { font-size: 0.8em; color: #cbd5e1; margin-bottom: 10px; margin-top: 0; }.sorteo-formulario { display: flex; flex-direction: column; gap: 8px; }.sorteo-input { background: #1e293b; border: 1px solid #475569; border-radius: 6px; padding: 8px; color: #ffffff; font-size: 0.85em; outline: none; }.sorteo-input:focus { border-color: #f59e0b; }.sorteo-boton { background: #f59e0b; color: #0f172a; font-weight: bold; padding: 8px; border: none; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: background 0.2s; }.sorteo-boton:hover { background: #d97706; }.sede-bloque { margin-bottom: 25px; background: rgba(15, 23, 42, 0.9); border-radius: 10px; border: 1px solid #334155; padding: 15px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid #f59e0b; background: #1e293b; }.sede-titulo { color: #f59e0b; font-size: 1.3em; font-weight: bold; text-transform: uppercase; margin: 0; }/* FORZADO DE REGISTRO EN GRID MULTI-COLUMNA CON !IMPORTANT */.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; gap: 16px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: rgba(30, 41, 59, 0.9) !important; border: 1px solid #475569 !important; border-radius: 8px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: transform 0.2s, border-color 0.2s !important; min-height: 280px !important; }.evento-tarjeta:hover { transform: translateY(-2px); border-color: #f59e0b !important; }.evento-imagen { width: 100% !important; height: 120px !important; object-fit: cover !important; border-bottom: 1px solid #475569 !important; background: #0f172a !important; display: block !important; }.evento-cuerpo { padding: 10px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: #0f172a; color: #f59e0b; padding: 2px 6px; border-radius: 8px; font-size: 0.65em; font-weight: bold; display: inline-block; margin-bottom: 4px; border: 1px solid #f59e0b; }.fecha-tag { font-size: 0.75em; color: #e2e8f0; font-weight: bold; margin-bottom: 4px; display: block; }.evento-nombre { color: #ffffff; font-size: 0.9em; margin: 2px 0 6px 0; font-weight: 700; line-height: 1.2; height: 2.4em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 6px; background-color: #d97706; color: #0f172a; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.8em; transition: background 0.2s; }.btn-ticket:hover { background-color: #f59e0b; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 10px; overflow: hidden; border: 2px solid #f59e0b; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid #f59e0b; margin-top: 20px; padding-top: 15px; text-align: center; color: #cbd5e1; font-size: 0.8em; }</style></head><body><style>
   @keyframes pulse-neon {
     0% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
     50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.7); }
@@ -501,42 +428,6 @@
         </style>
         <div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🔥 Esta Semana</h3>  </div>  <div class="grid-eventos" id="grid-semana">
             <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/10/teatro-galerias-2026-12-19-mi-pobre-angelito-sinfonico.jpg" class="evento-imagen" alt="Mi Pobre Angelito Sinfónico" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Galerias</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 17:00</span>
-                  <h4 class="evento-nombre">Mi Pobre Angelito Sinfónico</h4>
-                </div>
-                <a href="https://mi-pobre-angelito-sinfonico.boletia.com/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6664.png" class="evento-imagen" alt="Sekta Core en Guadalajara" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Foro Independencia</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Sekta Core en Guadalajara</h4>
-                </div>
-                <a href="https://foroindependencia.com.mx/single-post-name/sekta-core-2/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6322.png" class="evento-imagen" alt="Xibalba Fest" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Anexo Independencia</span>
-                  <span class="fecha-tag">📅 19/12/2026 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">Xibalba Fest</h4>
-                </div>
-                <a href="https://foroindependencia.com.mx/single-post-name/forged-blood/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://www.gdl.buzz/uploads/2026/11/gallo-armado-corridos-de-protesta-580560-rec.jpg" class="evento-imagen" alt="Gallo Armado en Gdl" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -620,7 +511,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta evento-oculto">
+            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/ticketnow-1409.jpeg" class="evento-imagen" alt=""El Sonido del Solsticio" 2026" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -632,7 +523,7 @@
               </div>
             </div>
             
-            <div class="evento-tarjeta evento-oculto">
+            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/10/C1HKyvnKuLrNW6hoxigi_A.webp" class="evento-imagen" alt="Camila Adios...World Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -643,7 +534,7 @@
                 <a href="https://www.superboletos.com/landing-evento/C1HKyvnKuLrNW6hoxigi_A" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
-              </div>  <div style="text-align: center;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-semana', this, 2, 10)">Ver más eventos (+2)</button></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+              </div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎧 Lo que sigue en la agenda</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-525b1e36-da58-4612-8899-a3e843eea6f3.webp" class="evento-imagen" alt="Tributo a Luis Miguel" loading="lazy">
               <div class="evento-cuerpo">
@@ -717,24 +608,24 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://teatrodiana.com/assets/eventos/1796340953_9cc3e6eaaf44.webp" class="evento-imagen" alt="LA ESFINGE" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Teatro Diana</span>
-                  <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">LA ESFINGE</h4>
-                </div>
-                <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/10/teatro-diana-2387-2027-01-15.webp" class="evento-imagen" alt="La Esfinge - Gira 2026" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Teatro Diana</span>
                   <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
                   <h4 class="evento-nombre">La Esfinge - Gira 2026</h4>
+                </div>
+                <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://teatrodiana.com/assets/eventos/1796340953_9cc3e6eaaf44.webp" class="evento-imagen" alt="LA ESFINGE" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Diana</span>
+                  <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">LA ESFINGE</h4>
                 </div>
                 <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
@@ -909,18 +800,6 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://auditorio-telmex.com/archivos/evento1340/imagen_grande.png" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">HOY NO ME PUEDO LEVANTAR</h4>
-                </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1340-2027-01-23-3.png" class="evento-imagen" alt="Hoy No Me Puedo Levantar: 20 años después" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -929,6 +808,18 @@
                   <h4 class="evento-nombre">Hoy No Me Puedo Levantar: 20 años después</h4>
                 </div>
                 <a href="https://www.ticketmaster.com.mx/hoy-no-me-puedo-levantar-zapopan-23-01-2027/event/14006524C7D721A4" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://auditorio-telmex.com/archivos/evento1340/imagen_grande.png" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">HOY NO ME PUEDO LEVANTAR</h4>
+                </div>
+                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
               </div>
             </div>
             
@@ -1113,18 +1004,6 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1217.jpg" class="evento-imagen" alt="Alcest en Guadalajara" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">C3 Stage</span>
-                  <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">Alcest en Guadalajara</h4>
-                </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/alcest-en-guadalajara/1217" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-d79c234e-e67b-4e30-b6e9-c700b6043cab.webp" class="evento-imagen" alt="Finde" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1133,6 +1012,18 @@
                   <h4 class="evento-nombre">Finde</h4>
                 </div>
                 <a href="https://boletomovil.com/evento/finde-2027-02-06" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1217.jpg" class="evento-imagen" alt="Alcest en Guadalajara" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">C3 Stage</span>
+                  <span class="fecha-tag">📅 06/02/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">Alcest en Guadalajara</h4>
+                </div>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/alcest-en-guadalajara/1217" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
             
