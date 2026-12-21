@@ -1,77 +1,4 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>body {   font-family: 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: #0f172a;   color: #f1f5f9;   margin: 0;   padding: 12px; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 15px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f59e0b; padding-bottom: 12px; margin-bottom: 12px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: #f59e0b; margin: 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: #fef3c7; background: #78350f; padding: 4px 8px; border-radius: 6px; display: inline-block; border: 1px solid #b45309; }.header-clima-mini { font-size: 0.8em; color: #cbd5e1; background: #1e293b; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #475569; }.header-clima-mini span.destacado { color: #f59e0b; font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); padding: 15px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25); border: 1px solid #f59e0b; height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: bold; font-size: 0.9em; color: #ffffff; margin-bottom: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: #0f172a; color: #f59e0b; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 0.8em; border: 1px solid #f59e0b; transition: all 0.2s ease; margin-top: 3px; }.btn-podcast:hover { background-color: #f59e0b; color: #0f172a; transform: scale(1.03); }.sorteo-contenedor { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #f59e0b; border-radius: 12px; padding: 15px; box-shadow: 0 4px 20px rgba(245, 158, 11, 0.15); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: #f59e0b; font-size: 1.05em; font-weight: bold; margin: 0; text-transform: uppercase; }.sorteo-subtitulo { font-size: 0.8em; color: #cbd5e1; margin-bottom: 10px; margin-top: 0; }.sorteo-formulario { display: flex; flex-direction: column; gap: 8px; }.sorteo-input { background: #1e293b; border: 1px solid #475569; border-radius: 6px; padding: 8px; color: #ffffff; font-size: 0.85em; outline: none; }.sorteo-input:focus { border-color: #f59e0b; }.sorteo-boton { background: #f59e0b; color: #0f172a; font-weight: bold; padding: 8px; border: none; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: background 0.2s; }.sorteo-boton:hover { background: #d97706; }.sede-bloque { margin-bottom: 25px; background: rgba(15, 23, 42, 0.9); border-radius: 10px; border: 1px solid #334155; padding: 15px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid #f59e0b; background: #1e293b; }.sede-titulo { color: #f59e0b; font-size: 1.3em; font-weight: bold; text-transform: uppercase; margin: 0; }/* FORZADO DE REGISTRO EN GRID MULTI-COLUMNA CON !IMPORTANT */.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; gap: 16px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: rgba(30, 41, 59, 0.9) !important; border: 1px solid #475569 !important; border-radius: 8px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: transform 0.2s, border-color 0.2s !important; min-height: 280px !important; }.evento-tarjeta:hover { transform: translateY(-2px); border-color: #f59e0b !important; }.evento-imagen { width: 100% !important; height: 120px !important; object-fit: cover !important; border-bottom: 1px solid #475569 !important; background: #0f172a !important; display: block !important; }.evento-cuerpo { padding: 10px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: #0f172a; color: #f59e0b; padding: 2px 6px; border-radius: 8px; font-size: 0.65em; font-weight: bold; display: inline-block; margin-bottom: 4px; border: 1px solid #f59e0b; }.fecha-tag { font-size: 0.75em; color: #e2e8f0; font-weight: bold; margin-bottom: 4px; display: block; }.evento-nombre { color: #ffffff; font-size: 0.9em; margin: 2px 0 6px 0; font-weight: 700; line-height: 1.2; height: 2.4em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 6px; background-color: #d97706; color: #0f172a; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.8em; transition: background 0.2s; }.btn-ticket:hover { background-color: #f59e0b; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 10px; overflow: hidden; border: 2px solid #f59e0b; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid #f59e0b; margin-top: 20px; padding-top: 15px; text-align: center; color: #cbd5e1; font-size: 0.8em; }
-/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */
-@media (max-width: 480px) {
-  body {
-    padding: 6px !important;
-  }
-  .wrapper {
-    padding: 10px !important;
-    border-radius: 8px !important;
-  }
-  .header-container {
-    flex-direction: column !important;
-    align-items: center !important;
-    text-align: center !important;
-    gap: 8px !important;
-  }
-  .header-titles {
-    text-align: center !important;
-    align-items: center !important;
-  }
-  .logos-cabecera-flex {
-    justify-content: center !important;
-    width: 100% !important;
-  }
-  /* Optimización estricta del grid para pantallas ultra pequeñas */
-  .grid-eventos {
-    grid-template-columns: 1fr !important;
-    gap: 12px !important;
-  }
-  .evento-tarjeta {
-    min-height: auto !important;
-    flex-direction: row !important; /* Tarjetas horizontales en móvil para ahorrar scroll vertical */
-    height: 120px !important;
-  }
-  .evento-imagen {
-    width: 100px !important;
-    height: 120px !important;
-    border-bottom: none !important;
-    border-right: 1px solid #475569 !important;
-  }
-  .evento-cuerpo {
-    padding: 8px !important;
-    justify-content: space-between !important;
-    width: calc(100% - 100px) !important;
-  }
-  .evento-nombre {
-    font-size: 0.85em !important;
-    height: auto !important;
-    margin: 2px 0 !important;
-    -webkit-line-clamp: 2 !important;
-  }
-  .fecha-tag {
-    font-size: 0.7em !important;
-  }
-  .btn-ticket {
-    padding: 4px !important;
-    font-size: 0.75em !important;
-  }
-}
-
-/* --- OPTIMIZACIÓN PASO 5: NO TRUNCAR TÍTULOS EN MÓVIL --- */
-@media (max-width: 480px) {
-  .evento-nombre {
-    height: auto !important;
-    overflow: visible !important;
-    white-space: normal !important;
-    -webkit-line-clamp: unset !important;
-    display: block !important;
-    font-size: 0.9em !important;
-    margin: 4px 0 8px 0 !important;
-    line-height: 1.3 !important;
-  }
-}
-</style></head><body><style>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>body {   font-family: 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: #0f172a;   color: #f1f5f9;   margin: 0;   padding: 12px; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 15px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f59e0b; padding-bottom: 12px; margin-bottom: 12px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: #f59e0b; margin: 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: #fef3c7; background: #78350f; padding: 4px 8px; border-radius: 6px; display: inline-block; border: 1px solid #b45309; }.header-clima-mini { font-size: 0.8em; color: #cbd5e1; background: #1e293b; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #475569; }.header-clima-mini span.destacado { color: #f59e0b; font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); padding: 15px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25); border: 1px solid #f59e0b; height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: bold; font-size: 0.9em; color: #ffffff; margin-bottom: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: #0f172a; color: #f59e0b; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 0.8em; border: 1px solid #f59e0b; transition: all 0.2s ease; margin-top: 3px; }.btn-podcast:hover { background-color: #f59e0b; color: #0f172a; transform: scale(1.03); }.sorteo-contenedor { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #f59e0b; border-radius: 12px; padding: 15px; box-shadow: 0 4px 20px rgba(245, 158, 11, 0.15); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: #f59e0b; font-size: 1.05em; font-weight: bold; margin: 0; text-transform: uppercase; }.sorteo-subtitulo { font-size: 0.8em; color: #cbd5e1; margin-bottom: 10px; margin-top: 0; }.sorteo-formulario { display: flex; flex-direction: column; gap: 8px; }.sorteo-input { background: #1e293b; border: 1px solid #475569; border-radius: 6px; padding: 8px; color: #ffffff; font-size: 0.85em; outline: none; }.sorteo-input:focus { border-color: #f59e0b; }.sorteo-boton { background: #f59e0b; color: #0f172a; font-weight: bold; padding: 8px; border: none; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: background 0.2s; }.sorteo-boton:hover { background: #d97706; }.sede-bloque { margin-bottom: 25px; background: rgba(15, 23, 42, 0.9); border-radius: 10px; border: 1px solid #334155; padding: 15px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid #f59e0b; background: #1e293b; }.sede-titulo { color: #f59e0b; font-size: 1.3em; font-weight: bold; text-transform: uppercase; margin: 0; }/* FORZADO DE REGISTRO EN GRID MULTI-COLUMNA CON !IMPORTANT */.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; gap: 16px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: rgba(30, 41, 59, 0.9) !important; border: 1px solid #475569 !important; border-radius: 8px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: transform 0.2s, border-color 0.2s !important; min-height: 280px !important; }.evento-tarjeta:hover { transform: translateY(-2px); border-color: #f59e0b !important; }.evento-imagen { width: 100% !important; height: 120px !important; object-fit: cover !important; border-bottom: 1px solid #475569 !important; background: #0f172a !important; display: block !important; }.evento-cuerpo { padding: 10px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: #0f172a; color: #f59e0b; padding: 2px 6px; border-radius: 8px; font-size: 0.65em; font-weight: bold; display: inline-block; margin-bottom: 4px; border: 1px solid #f59e0b; }.fecha-tag { font-size: 0.75em; color: #e2e8f0; font-weight: bold; margin-bottom: 4px; display: block; }.evento-nombre { color: #ffffff; font-size: 0.9em; margin: 2px 0 6px 0; font-weight: 700; line-height: 1.2; height: 2.4em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 6px; background-color: #d97706; color: #0f172a; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.8em; transition: background 0.2s; }.btn-ticket:hover { background-color: #f59e0b; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 10px; overflow: hidden; border: 2px solid #f59e0b; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid #f59e0b; margin-top: 20px; padding-top: 15px; text-align: center; color: #cbd5e1; font-size: 0.8em; }</style></head><body><style>
   @keyframes pulse-neon {
     0% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
     50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.7); }
@@ -115,7 +42,7 @@
   }
 
   .columna-galeria-completa {
-    display: flex;
+    display: flex; 
     flex-direction: column;
     justify-content: stretch;
     height: 100%;
@@ -198,50 +125,7 @@
       transform: translateY(0);
     }
   }
-</style><script>
-  document.addEventListener('DOMContentLoaded', function() {
-    const audioControl = document.getElementById('audio-reproductor-principal');
-    const btnCambiarFuente = document.getElementById('btn-cambiar-fuente');
-    const indicadorEstado = document.getElementById('streaming-status-text');
-    let fuenteActual = 'promo';
-
-    if (audioControl && btnCambiarFuente) {
-      audioControl.volume = 0.8;
-      audioControl.addEventListener('ended', function() {
-        if (fuenteActual === 'promo') {
-          conectarRadioEnVivo();
-        }
-      });
-      btnCambiarFuente.addEventListener('click', function() {
-        if (fuenteActual === 'promo') { conectarRadioEnVivo(); } else { conectarPromoDeBienvenida(); }
-      });
-    }
-
-    function conectarRadioEnVivo() {
-      fuenteActual = 'radio';
-      if (btnCambiarFuente) btnCambiarFuente.textContent = '🎵 Escuchar Promo';
-      if (indicadorEstado) {
-        indicadorEstado.textContent = "📻 Radio UdeG 104.3 Fm EN VIVO";
-        indicadorEstado.style.color = "#10b981";
-      }
-      audioControl.src = "https://stream.zeno.fm/9akhcnmh6ehvv";
-      audioControl.load();
-      audioControl.play().catch(err => console.log(err));
-    }
-
-    function conectarPromoDeBienvenida() {
-      fuenteActual = 'promo';
-      if (btnCambiarFuente) btnCambiarFuente.textContent = '📻 Cambiar a Radio';
-      if (indicadorEstado) {
-        indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
-        indicadorEstado.style.color = "#fef3c7";
-      }
-      audioControl.src = "GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3";
-      audioControl.load();
-      audioControl.play().catch(err => console.log(err));
-    }
-  });
-</script><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
+</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -315,7 +199,7 @@
       <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
       <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
         <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
-        <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%;">📻 Cambiar a Radio</button>
+        <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100;">📻 Cambiar a Radio</button>
         <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a>
       </div>
     </div>
@@ -482,7 +366,7 @@
         <style>
           .agenda-seccion-contenedor { margin-bottom: 30px; }
           .agenda-cabecera-flex { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 15px; }
-          .btn-ver-mas-agenda {
+          .btn-ver-mas-agenda { 
             background-color: #0f172a;
             color: #f59e0b;
             border: 2px solid #f59e0b;
@@ -493,13 +377,18 @@
             font-size: 0.85em;
             transition: all 0.2s;
             display: inline-block;
-            margin-top: 15px;
           }
           .btn-ver-mas-agenda:hover { background-color: #f59e0b; color: #0f172a; }
           .evento-oculto { display: none !important; }
           .mensaje-seccion-vacia { color: #94a3b8; font-size: 0.9em; font-style: italic; padding: 10px 0; }
         </style>
-        <div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🔥 En el radar</h3>  </div>  <div class="grid-eventos" id="grid-semana">
+        
+            <div class="sede-bloque agenda-seccion-contenedor">
+                <div class="agenda-cabecera-flex">
+                    <h3 class="sede-titulo">🔥 En el radar</h3>
+                </div>
+                <div class="grid-eventos" id="grid-semana">
+                    
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-525b1e36-da58-4612-8899-a3e843eea6f3.webp" class="evento-imagen" alt="Tributo a Luis Miguel" loading="lazy">
               <div class="evento-cuerpo">
@@ -509,7 +398,9 @@
                   <h4 class="evento-nombre">Tributo a Luis Miguel</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/tributo-a-luis-miguel-2026-12-28" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/tributo-a-luis-miguel-2026-12-28" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -520,9 +411,26 @@
                   <span class="badge">Cafetal 97</span>
                   <span class="fecha-tag">📅 29/12/2026 | 🕒 20:30</span>
                   <h4 class="evento-nombre">Concierto tributo a Mecano</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 30/12</div>
+                  
                 </div>
-                <a href="https://boletomovil.com/evento/concierto-tributo-a-mecano-2026-12-29" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/concierto-tributo-a-mecano-2026-12-29" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/11/events-highlights-9ab506b0-9116-4645-b944-0f6d9d48fde4.webp" class="evento-imagen" alt="Concierto Tributo a Caifanes" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Cafetal 97</span>
+                  <span class="fecha-tag">📅 30/12/2026 | 🕒 20:30</span>
+                  <h4 class="evento-nombre">Concierto Tributo a Caifanes</h4>
+                  
+                </div>
+                <a href="https://boletomovil.com/evento/concierto-tributo-a-caifanes-2026-12-30" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -535,10 +443,22 @@
                   <h4 class="evento-nombre">Fiesta de año nuevo</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/fiesta-de-ano-nuevo-2026-12-31" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/fiesta-de-ano-nuevo-2026-12-31" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
-              </div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🎫 Lo que sigue</h3>  </div>  <div class="grid-eventos" id="grid-sigue">
+            
+                </div>
+                
+            </div>
+            
+            <div class="sede-bloque agenda-seccion-contenedor">
+                <div class="agenda-cabecera-flex">
+                    <h3 class="sede-titulo">🎫 Lo que sigue</h3>
+                </div>
+                <div class="grid-eventos" id="grid-sigue">
+                    
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/1794246197aym57c.webp" class="evento-imagen" alt="Canticuenticos" loading="lazy">
               <div class="evento-cuerpo">
@@ -546,9 +466,26 @@
                   <span class="badge">Conjunto Santander</span>
                   <span class="fecha-tag">📅 09/01/2027 | 🕒 13:00</span>
                   <h4 class="evento-nombre">Canticuenticos</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 09/01</div>
+                  
                 </div>
-                <a href="https://www.ticketmaster.com.mx/event/3D006566C375E16F" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/event/3D006566C375E16F" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Canticuenticos" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 09/01/2027 | 🕒 13:00</span>
+                  <h4 class="evento-nombre">Canticuenticos</h4>
+                  
+                </div>
+                <a href="https://conjuntosantander.com/evento/1525/Canticuenticos-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
@@ -559,9 +496,26 @@
                   <span class="badge">Teatro Diana</span>
                   <span class="fecha-tag">📅 14/01/2027 | 🕒 18:00</span>
                   <h4 class="evento-nombre">La Esfinge</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 15/01, 16/01</div>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://www.ocesa.com.mx/todos-los-eventos/la-esfinge-boletos-ae1692854" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://teatrodiana.com/assets/eventos/1796340953_9cc3e6eaaf44.webp" class="evento-imagen" alt="LA ESFINGE" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Diana</span>
+                  <span class="fecha-tag">📅 15/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">LA ESFINGE</h4>
+                  
+                </div>
+                <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -572,9 +526,11 @@
                   <span class="badge">Auditorio Telmex</span>
                   <span class="fecha-tag">📅 16/01/2027 | 🕒 19:00</span>
                   <h4 class="evento-nombre">DRAGON BALL - LIVE SYMPHONIC</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 16/01</div>
+                  
                 </div>
-                <a href="https://www.ticketmaster.com.mx/dragon-ball-live-symphonic-zapopan-16-01-2027/event/1400642EAD4C6245" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/dragon-ball-live-symphonic-zapopan-16-01-2027/event/1400642EAD4C6245" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -587,7 +543,9 @@
                   <h4 class="evento-nombre">El Regreso de Phantom</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/el-regreso-de-phantom" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/el-regreso-de-phantom" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -600,7 +558,24 @@
                   <h4 class="evento-nombre">Veintidós-Veintidós Odin Dupeyron</h4>
                   
                 </div>
-                <a href="https://veintidos-veintidos-odin-dupeyron-13.boletia.com" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://veintidos-veintidos-odin-dupeyron-13.boletia.com" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/10/teatro-diana-2387-2027-01-16.webp" class="evento-imagen" alt="La Esfinge" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Diana</span>
+                  <span class="fecha-tag">📅 16/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">La Esfinge</h4>
+                  
+                </div>
+                <a href="http://www.ticketmaster.com.mx/event/3D006518A9F72E5F" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -613,23 +588,37 @@
                   <h4 class="evento-nombre">Rebecca Armstrong Unspoken</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://bit.ly/B270117" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://auditorio-telmex.com/archivos/evento1320/imagen_grande.png" class="evento-imagen" alt="HAYLEY WILLIAMS" loading="lazy">
+              <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1320-2027-01-17-1.png" class="evento-imagen" alt="Hayley Williams - Live Latin America Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Auditorio Telmex</span>
                   <span class="fecha-tag">📅 17/01/2027 | 🕒 19:00</span>
-                  <h4 class="evento-nombre">HAYLEY WILLIAMS</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 17/01</div>
+                  <h4 class="evento-nombre">Hayley Williams - Live Latin America Tour</h4>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/the-hayley-williams-show-zapopan-17-01-2027/event/140064BDABF697D4" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
-              </div>  <div style="text-align: center;" id="btn-container-sigue"></div></div><div class="sede-bloque agenda-seccion-contenedor">  <div class="agenda-cabecera-flex">    <h3 class="sede-titulo">🗓️ Aparta la fecha</h3>  </div>  <div class="grid-eventos" id="grid-aparta">
+            
+                </div>
+                
+            </div>
+            
+            <div class="sede-bloque agenda-seccion-contenedor">
+                <div class="agenda-cabecera-flex">
+                    <h3 class="sede-titulo">🗓️ Aparta la fecha</h3>
+                </div>
+                <div class="grid-eventos" id="grid-aparta">
+                    
             <div class="evento-tarjeta ">
               <img src="https://gdl.buzz/uploads/2026/11/826405-rec.jpg" class="evento-imagen" alt="EMO PARTY (Guadalajara)" loading="lazy">
               <div class="evento-cuerpo">
@@ -639,12 +628,14 @@
                   <h4 class="evento-nombre">EMO PARTY (Guadalajara)</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/emo-party-guadalajara-577861" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/emo-party-guadalajara-577861" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="La Fanciulla del West de Puccini" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="La Fanciulla del West de Puccini" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
@@ -652,20 +643,24 @@
                   <h4 class="evento-nombre">La Fanciulla del West de Puccini</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1536/La-Fanciulla-del-West-de-Puccini-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Iyari Kaitsa" loading="lazy">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Iyari Kaitsa" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
                   <span class="fecha-tag">📅 23/01/2027 | 🕒 17:00</span>
                   <h4 class="evento-nombre">Iyari Kaitsa</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 24/01</div>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
@@ -678,7 +673,9 @@
                   <h4 class="evento-nombre">Pecado By Moshpit</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/pecado-by-moshpit" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/pecado-by-moshpit" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
@@ -691,12 +688,14 @@
                   <h4 class="evento-nombre">Costa de Ámbar</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/costa-de-ambar-2027-01-23" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/costa-de-ambar-2027-01-23" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Orquesta de Cámara Higinio Ruvalcaba" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Orquesta de Cámara Higinio Ruvalcaba" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
@@ -704,11 +703,13 @@
                   <h4 class="evento-nombre">Orquesta de Cámara Higinio Ruvalcaba</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1543/Orquesta-de-Camara-Higinio-Ruvalcaba-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/gira-en-kasas-ximena-sarinana-guadalajara-580937-rec.jpg" class="evento-imagen" alt="Gira en KAsas Ximena Sariñana Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -717,25 +718,59 @@
                   <h4 class="evento-nombre">Gira en KAsas Ximena Sariñana Guadalajara</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/gira-en-kasas-ximena-sarinana-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/gira-en-kasas-ximena-sarinana-guadalajara" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://auditorio-telmex.com/archivos/evento1340/imagen_grande.png" class="evento-imagen" alt="HOY NO ME PUEDO LEVANTAR" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Auditorio Telmex</span>
                   <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
                   <h4 class="evento-nombre">HOY NO ME PUEDO LEVANTAR</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 23/01</div>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://auditorio-telmex.com/evento.php?e=1340" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="La Piedra Oscura" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1340-2027-01-23-3.png" class="evento-imagen" alt="Hoy No Me Puedo Levantar: 20 años después" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 23/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">Hoy No Me Puedo Levantar: 20 años después</h4>
+                  
+                </div>
+                <a href="https://www.ticketmaster.com.mx/hoy-no-me-puedo-levantar-zapopan-23-01-2027/event/14006524C7D721A4" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Iyari Kaitsa" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 24/01/2027 | 🕒 13:00</span>
+                  <h4 class="evento-nombre">Iyari Kaitsa</h4>
+                  
+                </div>
+                <a href="https://conjuntosantander.com/evento/1544/Iyari-Kaitsa-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="La Piedra Oscura" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
@@ -743,11 +778,13 @@
                   <h4 class="evento-nombre">La Piedra Oscura</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1537/La-Piedra-Oscura-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://auditorio-telmex.com/archivos/evento1349/imagen_grande.jpg" class="evento-imagen" alt="LUCERO" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -756,24 +793,43 @@
                   <h4 class="evento-nombre">LUCERO</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://auditorio-telmex.com/evento.php?e=1349" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/teatro-diana-2396-2027-01-28.webp" class="evento-imagen" alt="Sesiones Estudio Diana Temporada 4: Timoti la Motocasco" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Estudio Diana</span>
                   <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
                   <h4 class="evento-nombre">Sesiones Estudio Diana Temporada 4: Timoti la Motocasco</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 28/01</div>
+                  
                 </div>
-                <a href="https://sesiones-estudio-diana-temporada-4-timoti-la-motocasco.boletia.com/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://sesiones-estudio-diana-temporada-4-timoti-la-motocasco.boletia.com/" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://teatrodiana.com/assets/eventos/1789750968H7iGha.webp" class="evento-imagen" alt="SESIONES ESTUDIO DIANA TEMPORADA 4: TIMOTI LA MOTOCASCO" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Diana</span>
+                  <span class="fecha-tag">📅 28/01/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">SESIONES ESTUDIO DIANA TEMPORADA 4: TIMOTI LA MOTOCASCO</h4>
+                  
+                </div>
+                <a href="https://sesiones-estudio-diana-temporada-4-timoti-la-motocasco.boletia.com/" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://teatrodiana.com/assets/eventos/1789149535Vvh2qa.webp" class="evento-imagen" alt="CARLOS SADNESS" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -782,24 +838,43 @@
                   <h4 class="evento-nombre">CARLOS SADNESS</h4>
                   
                 </div>
-                <a href="http://www.ticketmaster.com.mx/event/3D006524B5CF4DFB" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="http://www.ticketmaster.com.mx/event/3D006524B5CF4DFB" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/1791326134rmu21c.webp" class="evento-imagen" alt="Asana Yoga Experience 2027" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander</span>
                   <span class="fecha-tag">📅 30/01/2027 | 🕒 09:00</span>
                   <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 30/01, 31/01</div>
+                  
                 </div>
-                <a href="https://boletos.conjuntosantander.com/ordertickets.asp?p=2615" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletos.conjuntosantander.com/ordertickets.asp?p=2615" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Asana Yoga Experience 2027" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 30/01/2027 | 🕒 09:00</span>
+                  <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
+                  
+                </div>
+                <a href="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/foroindependencia-6499.png" class="evento-imagen" alt="Catsu Fest IV" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -808,11 +883,13 @@
                   <h4 class="evento-nombre">Catsu Fest IV</h4>
                   
                 </div>
-                <a href="https://foroindependencia.com.mx/single-post-name/catsu-fest/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://foroindependencia.com.mx/single-post-name/catsu-fest/" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://teatrodiana.com/assets/eventos/1796749845_5022c233ff1b.webp" class="evento-imagen" alt="LOS NERDS DEBEN MORIR" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -821,11 +898,28 @@
                   <h4 class="evento-nombre">LOS NERDS DEBEN MORIR</h4>
                   
                 </div>
-                <a href="https://www.ticketmaster.com.mx/los-nerds-deben-morir-guadalajara-30-01-2027/event/3D006553E363ACC1" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/los-nerds-deben-morir-guadalajara-30-01-2027/event/3D006553E363ACC1" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Asana Yoga Experience 2027" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 31/01/2027 | 🕒 00:00</span>
+                  <h4 class="evento-nombre">Asana Yoga Experience 2027</h4>
+                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Otras funciones: 09:00</div>
+                </div>
+                <a href="https://conjuntosantander.com/evento/1510/Asana-Yoga-Experience-2027-01-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Tamashi fest Shojo sinfónico" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -834,12 +928,14 @@
                   <h4 class="evento-nombre">Tamashi fest Shojo sinfónico</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://boleterama.com/tamashifest-gdl-1pm" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Foro boletomóvil</span>
@@ -847,11 +943,13 @@
                   <h4 class="evento-nombre">Azul de Viena, Laguna Mun y Cat Vendetta en Guadalajara</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/azul-de-viena-laguna-mun-y-cat-vendetta-en-guadalajara-2027-02-05" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/azul-de-viena-laguna-mun-y-cat-vendetta-en-guadalajara-2027-02-05" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1134.jpg" class="evento-imagen" alt="Santiago Cruz - Sigo en Pie Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -860,11 +958,13 @@
                   <h4 class="evento-nombre">Santiago Cruz - Sigo en Pie Tour</h4>
                   
                 </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/santiago-cruz/1134" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/santiago-cruz/1134" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/kVgUr8rX3x6TamsZXtB7uQ.webp" class="evento-imagen" alt="Ana Gabriel Claro de Luna Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -873,11 +973,13 @@
                   <h4 class="evento-nombre">Ana Gabriel Claro de Luna Tour</h4>
                   
                 </div>
-                <a href="https://www.superboletos.com/landing-evento/kVgUr8rX3x6TamsZXtB7uQ" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.superboletos.com/landing-evento/kVgUr8rX3x6TamsZXtB7uQ" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Regresiones que sanan" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -886,11 +988,13 @@
                   <h4 class="evento-nombre">Regresiones que sanan</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://bit.ly/B270206" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1390.jpg" class="evento-imagen" alt="Metallica Tributo, Revenge Experience en Guadalajara 2027" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -899,11 +1003,13 @@
                   <h4 class="evento-nombre">Metallica Tributo, Revenge Experience en Guadalajara 2027</h4>
                   
                 </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/metallica-tributo-revenge-experience-en-guadalajara-2027/1390" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/metallica-tributo-revenge-experience-en-guadalajara-2027/1390" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1217.jpg" class="evento-imagen" alt="Alcest en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -912,11 +1018,13 @@
                   <h4 class="evento-nombre">Alcest en Guadalajara</h4>
                   
                 </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/alcest-en-guadalajara/1217" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/alcest-en-guadalajara/1217" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-d79c234e-e67b-4e30-b6e9-c700b6043cab.webp" class="evento-imagen" alt="Finde" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -925,11 +1033,13 @@
                   <h4 class="evento-nombre">Finde</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/finde-2027-02-06" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/finde-2027-02-06" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/events-highlights-1daeeec0-e171-4e47-9b1f-b2bf4d0e009d.webp" class="evento-imagen" alt="A Skylit Drive" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -938,24 +1048,13 @@
                   <h4 class="evento-nombre">A Skylit Drive</h4>
                   
                 </div>
-                <a href="https://boletomovil.com/evento/a-skylit-drive-2026-10-19" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://boletomovil.com/evento/a-skylit-drive-2026-10-19" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://auditorio-telmex.com/archivos/evento1348/imagen_grande.jpg" class="evento-imagen" alt="MELENDI" loading="lazy">
-              <div class="evento-cuerpo">
-                <div>
-                  <span class="badge">Auditorio Telmex</span>
-                  <span class="fecha-tag">📅 10/02/2027 | 🕒 21:00</span>
-                  <h4 class="evento-nombre">MELENDI</h4>
-                  
-                </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
-              </div>
-            </div>
-            
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1348-2027-02-10-3.jpg" class="evento-imagen" alt="Melendi - Pop Rock Tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -964,11 +1063,13 @@
                   <h4 class="evento-nombre">Melendi - Pop Rock Tour</h4>
                   
                 </div>
-                <a href="https://www.ticketmaster.com.mx/melendi-zapopan-10-02-2027/event/1400654AA36485DD" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/melendi-zapopan-10-02-2027/event/1400654AA36485DD" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1394.jpg" class="evento-imagen" alt="Nonpalidece 30 Años" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -977,11 +1078,13 @@
                   <h4 class="evento-nombre">Nonpalidece 30 Años</h4>
                   
                 </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/nonpalidece-30-anos/1394" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/nonpalidece-30-anos/1394" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/teatro-galerias-2027-02-12-cosme-tadeo-y-sus-reyes-40-aniversario.jpg" class="evento-imagen" alt="Cosme Tadeo y sus Reyes - 40 Aniversario" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -990,11 +1093,13 @@
                   <h4 class="evento-nombre">Cosme Tadeo y sus Reyes - 40 Aniversario</h4>
                   
                 </div>
-                <a href="https://cosme-tadeo-y-sus-reyes-40-aniversario.boletia.com/?billboard=1594" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://cosme-tadeo-y-sus-reyes-40-aniversario.boletia.com/?billboard=1594" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/ticketnow-1363.jpg" class="evento-imagen" alt="Deceits & Dark Chisme en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1003,12 +1108,14 @@
                   <h4 class="evento-nombre">Deceits & Dark Chisme en Guadalajara</h4>
                   
                 </div>
-                <a href="https://www.ticketnowmexico.com/evento/presentacion/deceits-dark-chisme-en-guadalajara/1363" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/deceits-dark-chisme-en-guadalajara/1363" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="Jonh Williams Sinfónico" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="Jonh Williams Sinfónico" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
@@ -1016,24 +1123,28 @@
                   <h4 class="evento-nombre">Jonh Williams Sinfónico</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1545/Jonh-Williams-Sinfonico-02-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="El invencible verano de Liliana" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="El invencible verano de Liliana" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Conjunto Santander de Artes Escénicas</span>
                   <span class="fecha-tag">📅 13/02/2027 | 🕒 19:30</span>
                   <h4 class="evento-nombre">El invencible verano de Liliana</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 14/02</div>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://conjuntosantander.com/evento/1521/El-invencible-verano-de-Liliana-02-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/bely-basarte-en-guadalajara-570572-rec.jpg" class="evento-imagen" alt="Bely Basarte en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1042,11 +1153,13 @@
                   <h4 class="evento-nombre">Bely Basarte en Guadalajara</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/bely-basarte-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/bely-basarte-en-guadalajara" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://auditorio-telmex.com/archivos/evento1358/imagen_grande.jpg" class="evento-imagen" alt="& JOY" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1055,11 +1168,13 @@
                   <h4 class="evento-nombre">& JOY</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://auditorio-telmex.com/evento.php?e=1358" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/8eLYSG_X6cMBSO9dvZSknw.webp" class="evento-imagen" alt="Bronco - Inquebrantable" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1068,24 +1183,43 @@
                   <h4 class="evento-nombre">Bronco - Inquebrantable</h4>
                   
                 </div>
-                <a href="https://www.superboletos.com/landing-evento/8eLYSG_X6cMBSO9dvZSknw" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.superboletos.com/landing-evento/8eLYSG_X6cMBSO9dvZSknw" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
-              <img src="https://auditorio-telmex.com/archivos/evento1301/imagen_grande.png" class="evento-imagen" alt="HILARY DUFF" loading="lazy">
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://images.unsplash.com/photo-1501386761578-eac5c94b800a?q=80&w=600&auto=format&fit=crop" class="evento-imagen" alt="El invencible verano de Liliana" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 14/02/2027 | 🕒 18:00</span>
+                  <h4 class="evento-nombre">El invencible verano de Liliana</h4>
+                  
+                </div>
+                <a href="https://conjuntosantander.com/evento/1521/El-invencible-verano-de-Liliana-02-2027" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta evento-oculto">
+              <img src="https://gdl.buzz/uploads/2026/10/auditorio-telmex-1301-2027-02-15-1.png" class="evento-imagen" alt="Hilary Duff – The lucky me tour" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Auditorio Telmex</span>
                   <span class="fecha-tag">📅 15/02/2027 | 🕒 20:30</span>
-                  <h4 class="evento-nombre">HILARY DUFF</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 15/02</div>
+                  <h4 class="evento-nombre">Hilary Duff – The lucky me tour</h4>
+                  
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/hilary-duff-the-lucky-me-tour-zapopan-15-02-2027/event/1400648AB8D5A71A" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://dynamicmedia.livenationinternational.com/p/q/c/fed2445d-1605-4424-95f3-975cff53a75a.jpg" class="evento-imagen" alt="Pitbull: I'm Back" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1094,11 +1228,13 @@
                   <h4 class="evento-nombre">Pitbull: I'm Back</h4>
                   
                 </div>
-                <a href="https://www.ticketmaster.com.mx/event/3D00655B856A23F0" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/event/3D00655B856A23F0" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/5c928d4f-7523-47c4-8db0-eb7362a16b7f.jpg" class="evento-imagen" alt="Diana Vanoni y Los Dandys" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1107,11 +1243,13 @@
                   <h4 class="evento-nombre">Diana Vanoni y Los Dandys</h4>
                   
                 </div>
-                <a href="https://diana-vanoni-y-los-dandys.boletia.com/" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://diana-vanoni-y-los-dandys.boletia.com/" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/11/dropdead-en-guadalajara-575327-rec.jpg" class="evento-imagen" alt="Dropdead en Guadalajara" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1120,11 +1258,13 @@
                   <h4 class="evento-nombre">Dropdead en Guadalajara</h4>
                   
                 </div>
-                <a href="https://www.passline.com/eventos/dropdead-en-guadalajara" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.passline.com/eventos/dropdead-en-guadalajara" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://auditorio-telmex.com/archivos/evento1351/imagen_grande.jpg" class="evento-imagen" alt="ESPINOZA PAZ" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
@@ -1133,23 +1273,31 @@
                   <h4 class="evento-nombre">ESPINOZA PAZ</h4>
                   
                 </div>
-                <a href="#" class="btn-ticket" style="background: #475569 !important; cursor: not-allowed;" onclick="alert('Boletos no disponibles o por confirmar directamente en taquilla.'); return false;">Boletos Agotados/Taquilla 🎫</a>
+                <a href="https://auditorio-telmex.com/evento.php?e=1351" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Ver evento / Info 🎫
+                </a>
               </div>
             </div>
             
-            <div class="evento-tarjeta ">
+            <div class="evento-tarjeta evento-oculto">
               <img src="https://gdl.buzz/uploads/2026/10/teatro-diana-2399-2027-02-19.webp" class="evento-imagen" alt="Undertale Symphony" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Teatro Diana</span>
                   <span class="fecha-tag">📅 19/02/2027 | 🕒 21:00</span>
                   <h4 class="evento-nombre">Undertale Symphony</h4>
-                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 19/02</div>
+                  
                 </div>
-                <a href="https://www.ticketmaster.com.mx/undertale-symphony-guadalajara-19-02-2027/event/3D0065278FEE1E87" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+                <a href="https://www.ticketmaster.com.mx/undertale-symphony-guadalajara-19-02-2027/event/3D0065278FEE1E87" target="_blank" rel="noopener noreferrer" class="btn-ticket" >
+                  Boletos 🎟️
+                </a>
               </div>
             </div>
-              </div>  <div style="text-align: center;" id="btn-container-aparta"></div></div>
+            
+                </div>
+                <div style="text-align: center; margin-top: 15px;"><button class="btn-ver-mas-agenda" onclick="toggleSeccionAgenda('grid-aparta', this, 40, 5)">Ver más eventos (+40)</button></div>
+            </div>
+            
         <script>
           function toggleSeccionAgenda(gridId, boton, excedente, limite) {
             const grid = document.getElementById(gridId);
@@ -1173,50 +1321,6 @@
               boton.textContent = 'Ver más eventos (+' + excedente + ')';
             }
           }
-
-          document.addEventListener('DOMContentLoaded', function() {
-            function inicializarSeccionDinamica(gridId, btnContainerId, limite) {
-              const grid = document.getElementById(gridId);
-              if (!grid) return;
-
-              const tarjetas = Array.from(grid.children);
-              const total = tarjetas.length;
-              if (total === 0) return;
-
-              // Mezclador Fisher-Yates
-              for (let i = total - 1; i > 0; i--) {
-                const j = Math.floor(Math.random() * (i + 1));
-                grid.appendChild(tarjetas[j]);
-                tarjetas.push(tarjetas.splice(j, 1)[0]);
-              }
-
-              const tarjetasMezcladas = Array.from(grid.children);
-
-              tarjetasMezcladas.forEach((tarjeta, index) => {
-                if (index >= limite) {
-                  tarjeta.style.setProperty('display', 'none', 'important');
-                  tarjeta.classList.add('evento-oculto');
-                }
-              });
-
-              if (total > limite) {
-                const excedente = total - limite;
-                const btnContainer = document.getElementById(btnContainerId);
-                if (btnContainer) {
-                  const btn = document.createElement('button');
-                  btn.className = 'btn-ver-mas-agenda';
-                  btn.textContent = 'Ver más eventos (+' + excedente + ')';
-                  btn.onclick = function() {
-                    toggleSeccionAgenda(gridId, btn, excedente, limite);
-                  };
-                  btnContainer.appendChild(btn);
-                }
-              }
-            }
-
-            inicializarSeccionDinamica('grid-sigue', 'btn-container-sigue', 10);
-            inicializarSeccionDinamica('grid-aparta', 'btn-container-aparta', 5);
-          });
         </script>
         
 
