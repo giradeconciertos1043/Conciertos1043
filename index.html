@@ -1,92 +1,108 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>body {   font-family: 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: #0f172a;   color: #f1f5f9;   margin: 0;   padding: 12px; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(30, 41, 59, 0.85); backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px); padding: 15px; border-radius: 12px; box-shadow: 0 8px 32px rgba(0,0,0,0.6); border: 1px solid rgba(255, 255, 255, 0.05); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 4px solid #f59e0b; padding-bottom: 12px; margin-bottom: 12px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: #f59e0b; margin: 0; font-size: 1.6em; text-shadow: 0 2px 4px rgba(0,0,0,0.5); }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: #fef3c7; background: #78350f; padding: 4px 8px; border-radius: 6px; display: inline-block; border: 1px solid #b45309; }.header-clima-mini { font-size: 0.8em; color: #cbd5e1; background: #1e293b; padding: 4px 8px; border-radius: 6px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid #475569; }.header-clima-mini span.destacado { color: #f59e0b; font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, #b45309 0%, #d97706 100%); padding: 15px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 4px 12px rgba(217, 119, 6, 0.25); border: 1px solid #f59e0b; height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: bold; font-size: 0.9em; color: #ffffff; margin-bottom: 10px; text-shadow: 0 1px 2px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: #0f172a; color: #f59e0b; text-decoration: none; border-radius: 15px; font-weight: bold; font-size: 0.8em; border: 1px solid #f59e0b; transition: all 0.2s ease; margin-top: 3px; }.btn-podcast:hover { background-color: #f59e0b; color: #0f172a; transform: scale(1.03); }.sorteo-contenedor { background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%); border: 2px solid #f59e0b; border-radius: 12px; padding: 15px; box-shadow: 0 4px 20px rgba(245, 158, 11, 0.15); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: #f59e0b; font-size: 1.05em; font-weight: bold; margin: 0; text-transform: uppercase; }.sorteo-subtitulo { font-size: 0.8em; color: #cbd5e1; margin-bottom: 10px; margin-top: 0; }.sorteo-formulario { display: flex; flex-direction: column; gap: 8px; }.sorteo-input { background: #1e293b; border: 1px solid #475569; border-radius: 6px; padding: 8px; color: #ffffff; font-size: 0.85em; outline: none; }.sorteo-input:focus { border-color: #f59e0b; }.sorteo-boton { background: #f59e0b; color: #0f172a; font-weight: bold; padding: 8px; border: none; border-radius: 6px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: background 0.2s; }.sorteo-boton:hover { background: #d97706; }.sede-bloque { margin-bottom: 25px; background: rgba(15, 23, 42, 0.9); border-radius: 10px; border: 1px solid #334155; padding: 15px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed #334155; padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid #f59e0b; background: #1e293b; }.sede-titulo { color: #f59e0b; font-size: 1.3em; font-weight: bold; text-transform: uppercase; margin: 0; }.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)) !important; gap: 16px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: rgba(30, 41, 59, 0.9) !important; border: 1px solid #475569 !important; border-radius: 8px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: transform 0.2s, border-color 0.2s !important; min-height: 280px !important; }.evento-tarjeta:hover { transform: translateY(-2px); border-color: #f59e0b !important; }.evento-imagen { width: 100% !important; height: 120px !important; object-fit: cover !important; border-bottom: 1px solid #475569 !important; background: #0f172a !important; display: block !important; }.evento-cuerpo { padding: 10px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: #0f172a; color: #f59e0b; padding: 2px 6px; border-radius: 8px; font-size: 0.65em; font-weight: bold; display: inline-block; margin-bottom: 4px; border: 1px solid #f59e0b; }.fecha-tag { font-size: 0.75em; color: #e2e8f0; font-weight: bold; margin-bottom: 4px; display: block; }.evento-nombre { color: #ffffff; font-size: 0.9em; margin: 2px 0 6px 0; font-weight: 700; line-height: 1.2; height: 2.4em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 6px; background-color: #d97706; color: #0f172a; text-decoration: none; border-radius: 4px; font-weight: bold; font-size: 0.8em; transition: background 0.2s; }.btn-ticket:hover { background-color: #f59e0b; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 10px; overflow: hidden; border: 2px solid #f59e0b; box-shadow: 0 4px 15px rgba(245, 158, 11, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid #f59e0b; margin-top: 20px; padding-top: 15px; text-align: center; color: #cbd5e1; font-size: 0.8em; }/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */@media (max-width: 480px) {  body { padding: 6px !important; }  .wrapper { padding: 10px !important; border-radius: 8px !important; }  .header-container { flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 8px !important; }  .header-titles { text-align: center !important; align-items: center !important; }  .logos-cabecera-flex { justify-content: center !important; width: 100% !important; }  .grid-eventos { grid-template-columns: 1fr !important; gap: 12px !important; }  .evento-tarjeta { min-height: auto !important; flex-direction: row !important; height: 120px !important; }  .evento-imagen { width: 100px !important; height: 120px !important; border-bottom: none !important; border-right: 1px solid #475569 !important; }  .evento-cuerpo { padding: 8px !important; justify-content: space-between !important; width: calc(100% - 100px) !important; }  .evento-nombre { height: auto !important; overflow: visible !important; white-space: normal !important; -webkit-line-clamp: unset !important; display: block !important; font-size: 0.9em !important; margin: 4px 0 8px 0 !important; line-height: 1.3 !important; }  .fecha-tag { font-size: 0.7em !important; }  .btn-ticket { padding: 4px !important; font-size: 0.75em !important; }}</style></head><body><style>
-      @keyframes pulse-neon {
-        0% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
-        50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.7); }
-        100% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
-      }
-      .btn-contacto-header {
-        background-color: #f59e0b !important;
-        color: #0f172a !important;
-        font-weight: bold;
-        font-size: 0.8em;
-        text-decoration: none;
-        padding: 4px 10px;
-        border-radius: 6px;
-        border: 1px solid #f59e0b;
-        display: inline-flex;
-        align-items: center;
-        transition: background-color 0.2s, color 0.2s;
-      }
-      .btn-contacto-header:hover {
-        background-color: #d97706 !important;
-        color: #ffffff !important;
-        border-color: #d97706;
-      }
-      .layout-interaccion-galeria {
-        display: grid;
-        grid-template-columns: minmax(320px, 1fr) 2fr;
-        gap: 20px;
-        margin-bottom: 25px;
-        align-items: stretch;
-      }
-      .columna-interaccion-vertical {
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-        justify-content: stretch;
-      }
-      .columna-galeria-completa {
-        display: flex;
-        flex-direction: column;
-        justify-content: stretch;
-        height: 100%;
-      }
-      @media (max-width: 900px) {
-        .layout-interaccion-galeria { grid-template-columns: 1fr; }
-      }
-      .transmision-split-grid {
-        background: #0f172a;
-        border: 2px solid #53fc18;
-        border-radius: 12px;
-        padding: 8px;
-        margin: 0 auto 25px auto;
-        overflow: hidden;
-        max-width: 900px;
-        box-shadow: 0 4px 15px rgba(83, 252, 24, 0.15);
-        display: flex;
-        flex-direction: row;
-        gap: 15px;
-        align-items: stretch;
-      }
-      .kick-video-box { flex: 2; position: relative; min-height: 250px; }
-      .reproductor-box-lateral { flex: 1; display: flex; flex-direction: column; justify-content: stretch; }
-      @media (max-width: 768px) {
-        .transmision-split-grid { flex-direction: column; }
-        .kick-video-box { padding-top: 56.25%; height: 0; }
-      }
-      .logos-cabecera-flex { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
-      .logo-radio {
-        height: 48px !important;
-        width: auto;
-        border-radius: 4px;
-        background-color: #ffffff;
-        padding: 3px;
-        object-fit: contain;
-        border: 1px solid #f59e0b;
-      }
-      .logo-programa {
-        height: 48px !important;
-        width: auto;
-        border-radius: 4px;
-        border: 1px solid #f59e0b;
-        background-color: #1e293b;
-        padding: 3px;
-        object-fit: contain;
-      }
-      .text-slide { opacity: 0; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease; }
-      .mySlides:hover .text-slide, .slideshow-container:hover .text-slide { opacity: 1; transform: translateY(0); }
-      @media (hover: none) { .text-slide { opacity: 1; transform: translateY(0); } }
-    </style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gira de Conciertos 104.3Fm</title>
+<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap'); body {   font-family: 'Inter', 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: var(--bg-principal);   background-image:     radial-gradient(circle at 10% 20%, rgba(0, 240, 255, 0.1) 0%, transparent 40%),     radial-gradient(circle at 90% 10%, rgba(255, 16, 122, 0.08) 0%, transparent 40%);   background-attachment: fixed;   color: var(--text-principal);   margin: 0;   padding: 12px; }:root {   --bg-principal: #090C15;   --bg-tarjetas: #121829;   --text-principal: #EAEFF7;   --acento-principal: #00F0FF;   --text-sobre-acento: #090C15;   --acento-secundario: #FF107A;   --borde-sutil: rgba(234, 239, 247, 0.08); }.font-display, h1, h2, h3, h4, .sorteo-titulo, .sede-titulo, .evento-nombre {   font-family: 'Space Grotesk', sans-serif !important; }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(18, 24, 41, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 20px; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,0.85); border: 1px solid var(--borde-sutil); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--acento-principal); padding-bottom: 16px; margin-bottom: 16px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: var(--acento-principal); margin: 0; font-size: 1.8em; text-shadow: 0 0 10px rgba(0, 240, 255, 0.3); font-weight: 700; }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: var(--text-sobre-acento); background: var(--acento-principal); padding: 4px 10px; border-radius: 20px; display: inline-block; font-weight: bold; }.header-clima-mini { font-size: 0.8em; color: var(--text-principal); background: var(--bg-tarjetas); padding: 4px 10px; border-radius: 20px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--borde-sutil); }.header-clima-mini span.destacado { color: var(--acento-principal); font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, var(--bg-tarjetas) 0%, #0b0e18 100%); padding: 18px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6); border: 1px solid var(--borde-sutil); height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: 600; font-size: 0.9em; color: var(--text-principal); margin-bottom: 10px; text-shadow: 0 1px 3px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: transparent; color: var(--acento-principal); text-decoration: none; border-radius: 20px; font-weight: bold; font-size: 0.8em; border: 1.5px solid var(--acento-principal); transition: all 0.25s ease; margin-top: 3px; }.btn-podcast:hover { background-color: var(--acento-principal); color: var(--text-sobre-acento); transform: scale(1.04); box-shadow: 0 0 10px rgba(0, 240, 255, 0.4); }.sorteo-contenedor { background: var(--bg-tarjetas); border: 1px solid var(--borde-sutil); border-radius: 14px; padding: 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5); height: 100%; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; transition: border-color 0.25s; }.sorteo-contenedor:hover { border-color: rgba(0, 240, 255, 0.25); }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: var(--acento-principal); font-size: 1.1em; font-weight: 700; margin: 0; text-transform: uppercase; letter-spacing: 0.5px; }.sorteo-subtitulo { font-size: 0.8em; color: var(--text-principal); margin-bottom: 12px; margin-top: 0; opacity: 0.75; }.sorteo-formulario { display: flex; flex-direction: column; gap: 10px; }.sorteo-input { background: var(--bg-principal); border: 1px solid var(--borde-sutil); border-radius: 8px; padding: 10px; color: var(--text-principal); font-size: 0.85em; outline: none; transition: border-color 0.2s, box-shadow: 0.2s; }.sorteo-input:focus { border-color: var(--acento-principal); box-shadow: 0 0 8px rgba(0, 240, 255, 0.25); }.sorteo-boton { background: var(--acento-principal); color: var(--text-sobre-acento); font-weight: 700; padding: 10px; border: none; border-radius: 8px; cursor: pointer; text-transform: uppercase; font-size: 0.85em; transition: all 0.2s; font-family: 'Space Grotesk', sans-serif; }.sorteo-boton:hover { background: #5df8ff; transform: translateY(-1px); box-shadow: 0 4px 12px rgba(0, 240, 255, 0.3); }.sede-bloque { margin-bottom: 25px; background: var(--bg-tarjetas); border-radius: 14px; border: 1px solid var(--borde-sutil); padding: 18px; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed var(--borde-sutil); padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid var(--acento-principal); background: var(--bg-principal); }.sede-titulo { color: var(--acento-principal); font-size: 1.4em; font-weight: 700; text-transform: uppercase; margin: 0; }.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important; gap: 18px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: var(--bg-principal) !important; border: 1px solid var(--borde-sutil) !important; border-radius: 10px !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important; min-height: 290px !important; }.evento-tarjeta:hover { transform: translateY(-4px) !important; border-color: var(--acento-principal) !important; box-shadow: 0 8px 24px rgba(0, 240, 255, 0.15) !important; }.evento-imagen { width: 100% !important; height: 130px !important; object-fit: cover !important; border-bottom: 1px solid var(--borde-sutil) !important; background: var(--bg-principal) !important; display: block !important; }.evento-cuerpo { padding: 12px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }.badge { background: rgba(255, 16, 122, 0.12); color: var(--acento-secundario); padding: 3px 8px; border-radius: 6px; font-size: 0.68em; font-weight: 700; display: inline-block; margin-bottom: 6px; border: 1px solid var(--acento-secundario); text-transform: uppercase; letter-spacing: 0.3px; }.fecha-tag { font-size: 0.75em; color: var(--text-principal); font-weight: 600; margin-bottom: 6px; display: block; opacity: 0.85; }.evento-nombre { color: var(--text-principal); font-size: 0.95em; margin: 2px 0 8px 0; font-weight: 700; line-height: 1.3; height: 2.6em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.btn-ticket { display: block; text-align: center; padding: 8px; background-color: var(--acento-principal); color: var(--text-sobre-acento); text-decoration: none; border-radius: 6px; font-weight: 700; font-size: 0.8em; transition: all 0.2s; font-family: 'Space Grotesk', sans-serif; }.btn-ticket:hover { background-color: #5df8ff; box-shadow: 0 4px 10px rgba(0, 240, 255, 0.25); }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 12px; overflow: hidden; border: 2px solid var(--acento-principal); box-shadow: 0 0 15px rgba(0, 240, 255, 0.2); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid var(--acento-principal); margin-top: 25px; padding-top: 18px; text-align: center; color: var(--text-principal); font-size: 0.8em; opacity: 0.85; }/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */@media (max-width: 480px) {  body { padding: 6px !important; }  .wrapper { padding: 12px !important; border-radius: 10px !important; }  .header-container { flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 8px !important; }  .header-titles { text-align: center !important; align-items: center !important; }  .logos-cabecera-flex { justify-content: center !important; width: 100% !important; }  .grid-eventos { grid-template-columns: 1fr !important; gap: 14px !important; }  .evento-tarjeta { min-height: auto !important; flex-direction: row !important; height: 125px !important; }  .evento-imagen { width: 110px !important; height: 125px !important; border-bottom: none !important; border-right: 1px solid var(--borde-sutil) !important; }  .evento-cuerpo { padding: 10px !important; justify-content: space-between !important; width: calc(100% - 110px) !important; }  .evento-nombre { height: auto !important; overflow: visible !important; white-space: normal !important; -webkit-line-clamp: unset !important; display: block !important; font-size: 0.9em !important; margin: 4px 0 8px 0 !important; line-height: 1.3 !important; }  .fecha-tag { font-size: 0.7em !important; }  .btn-ticket { padding: 5px !important; font-size: 0.75em !important; }}</style></head><body>
+<style>
+  @keyframes pulse-neon {
+    0% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
+    50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.7); }
+    100% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
+  }
+  .btn-contacto-header {
+    background-color: #f59e0b !important;
+    color: #0f172a !important;
+    font-weight: bold;
+    font-size: 0.8em;
+    text-decoration: none;
+    padding: 4px 10px;
+    border-radius: 6px;
+    border: 1px solid #f59e0b;
+    display: inline-flex;
+    align-items: center;
+    transition: background-color 0.2s, color 0.2s;
+  }
+  .btn-contacto-header:hover {
+    background-color: #d97706 !important;
+    color: #ffffff !important;
+    border-color: #d97706;
+  }
+  .layout-interaccion-galeria {
+    display: grid;
+    grid-template-columns: minmax(320px, 1fr) 2fr;
+    gap: 20px;
+    margin-bottom: 25px;
+    align-items: stretch;
+  }
+  .columna-interaccion-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: stretch;
+  }
+  .columna-galeria-completa {
+    display: flex; 
+    flex-direction: column;
+    justify-content: stretch;
+    height: 100%;
+  }
+  @media (max-width: 900px) {
+    .layout-interaccion-galeria { grid-template-columns: 1fr; }
+  }
+  .transmision-split-grid {
+    background: #0f172a;
+    border: 2px solid var(--acento-principal);
+    border-radius: 12px;
+    padding: 8px;
+    margin: 0 auto 25px auto;
+    overflow: hidden;
+    max-width: 900px;
+    box-shadow: 0 4px 15px rgba(0, 240, 255, 0.25);
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    align-items: stretch;
+  }
+  .kick-video-box { flex: 2; position: relative; min-height: 250px; }
+  .reproductor-box-lateral { flex: 1; display: flex; flex-direction: column; justify-content: stretch; }
+  @media (max-width: 768px) {
+    .transmision-split-grid { flex-direction: column; }
+    .kick-video-box { padding-top: 56.25%; height: 0; }
+  }
+  .logos-cabecera-flex { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+  .logo-radio {
+    height: 48px !important;
+    width: auto;
+    border-radius: 4px;
+    background-color: #ffffff;
+    padding: 3px;
+    object-fit: contain;
+    border: 1px solid var(--acento-principal);
+  }
+  .logo-programa {
+    height: 48px !important;
+    width: auto;
+    border-radius: 4px;
+    border: 1px solid var(--acento-principal);
+    background-color: #1e293b;
+    padding: 3px;
+    object-fit: contain;
+  }
+  .text-slide { opacity: 0; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease; }
+  .mySlides:hover .text-slide, .slideshow-container:hover .text-slide { opacity: 1; transform: translateY(0); }
+  @media (hover: none) { .text-slide { opacity: 1; transform: translateY(0); } }
+</style><div class="wrapper"><div class="header-container"><div class="header-titles">
+<h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1>
+<div class="header-meta-flex">
+  <div class="header-meta" style="background: var(--acento-principal); color: var(--text-sobre-acento);">🤖 Agenda Automatizada Activa 🎙️</div>
+  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>
+  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener" class="btn-contacto-header">📩 Contacto</a>
+</div>
+</div>
+<div class="logos-cabecera-flex">
+  <img src="https://giradeconciertos1043.github.io/Conciertos1043/logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio" />
+  <img src="https://giradeconciertos1043.github.io/Conciertos1043/logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" />
+</div></div>
+
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -136,66 +152,64 @@
 })();
 </script>
 
-    <div class="transmision-split-grid">
-      <div class="kick-video-box">
-        <iframe src="https://player.kick.com/radioudeg?autoplay=true&muted=true"
-                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;"
-                allowfullscreen="true">
-        </iframe>
-      </div>
-      <div class="reproductor-box-lateral">
-        <div class="reproductor-box" style="height: 100%;">
-          <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
-          <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
-            <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
-            <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%;">📻 Cambiar a Radio</button>
-            <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a>
-          </div>
-        </div>
+<div class="transmision-split-grid">
+  <div class="kick-video-box">
+    <iframe src="https://player.kick.com/radioudeg?autoplay=true&muted=true"
+            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;"
+            allowfullscreen="true">
+    </iframe>
+  </div>
+  <div class="reproductor-box-lateral">
+    <div class="reproductor-box" style="height: 100%;">
+      <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
+      <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+        <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
+        <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%; background: var(--acento-principal); color: var(--text-sobre-acento); border: none; font-weight: bold; padding: 6px; border-radius: 6px; cursor: pointer;">📻 Cambiar a Radio</button>
+        <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" style="border-color: var(--acento-principal); color: var(--acento-principal); text-align: center; display: block;">🎙️ Podcast Oficial</a>
       </div>
     </div>
-    <div class="layout-interaccion-galeria">  <div class="columna-interaccion-vertical">    
-<div class="flex-columna-cabecera">
-  <div class="sorteo-contenedor">
-    <div class="sorteo-cabecera">
-      <span style="font-size: 1.3em;">🎫</span>
-      <h3 class="sorteo-titulo">Cortesías de la Semana</h3>
-    </div>
-    <p class="sorteo-subtitulo">¡Participa por tus pases para: <strong style="color:#f59e0b;">Juan Cirerol</strong>!</p>
-
-    <form id="form-sorteo-sheets" class="sorteo-formulario" onsubmit="return false;">
-      <input class="sorteo-input" type="text" id="part-nombre" placeholder="Nombre Completo" required>
-      <input class="sorteo-input" type="tel" id="part-celular" placeholder="Número de Celular" required>
-      <input class="sorteo-input" type="text" id="part-comentario" placeholder="¿Por qué quieres ir al tokin?" required>
-
-      <button class="sorteo-boton" type="button" id="btn-enviar-cortesia">Registrarme por Cortesías 🚀</button>
-      <div id="mensaje-estado-cortesias" style="font-size: 0.85em; margin-top: 8px; text-align: center; font-weight: bold;"></div>
-    </form>
   </div>
 </div>
+<div class="layout-interaccion-galeria">
+  <div class="columna-interaccion-vertical">
     
-<div class="flex-columna-cabecera">
-  <div class="sorteo-contenedor" style="border-color: #10b981; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 320px;">
-    <div class="sorteo-cabecera">
-      <span style="font-size: 1.3em;">🎙️</span>
-      <h3 class="sorteo-titulo" style="color: #10b981;">Envia tus reportes y audios</h3>
-    </div>
-    <p class="sorteo-subtitulo">Mándanos tu reporte de como vives el concierto, un audio desde el tokin o un comentario en voz:</p>
+<div class="sorteo-contenedor">
+  <div class="sorteo-cabecera">
+    <span style="font-size: 1.2em;">🎫</span>
+    <h3 class="sorteo-titulo">Cortesías de la Semana</h3>
+  </div>
+  <p class="sorteo-subtitulo">Regístrate para participar en la asignación de pases especiales.</p>
+  <form id="form-sorteo-sheets" class="sorteo-formulario">
+    <input type="text" id="part-nombre" class="sorteo-input" placeholder="Tu Nombre Completo" required />
+    <input type="tel" id="part-celular" class="sorteo-input" placeholder="Teléfono de Contacto (WhatsApp)" required />
+    <input type="text" id="part-comentario" class="sorteo-input" placeholder="¿Por qué quieres asistir?" required />
+    <button type="button" id="btn-enviar-cortesia" class="sorteo-boton">Registrarme por Cortesías 🚀</button>
+  </form>
+  <p id="mensaje-estado-cortesias" style="font-size: 0.8em; margin-top: 8px; font-weight: bold; text-align: center;"></p>
+</div>
 
-    <div style="display: flex; flex-direction: column; gap: 8px; align-items: center; justify-content: center; flex-grow: 1;">
-      <button id="btn-grabar-audio" class="sorteo-boton" style="background: #ef4444; color: white; width: 100%;">🔴 Iniciar Grabación</button>
-      <button id="btn-detener-audio" class="sorteo-boton" style="background: #1e293b; border: 1px solid #ef4444; color: #ef4444; width: 100%; display: none;">⏹️ Detener</button>
-      <audio id="reproductor-grabacion" controls style="width: 100%; margin-top: 10px; display: none; height: 32px;"></audio>
+    
+<div class="sorteo-contenedor" style="border-color: var(--acento-secundario);">
+  <div class="sorteo-cabecera">
+    <span style="font-size: 1.2em;">🎙️</span>
+    <h3 class="sorteo-titulo" style="color: var(--acento-secundario);">Reporte de Audio</h3>
+  </div>
+  <p class="sorteo-subtitulo">Envía tu reporte, saludo o sugerencia de voz directamente a cabina.</p>
+  <div class="sorteo-formulario">
+    <input type="text" id="reporte-nombre" class="sorteo-input" placeholder="Tu Nombre o Pseudónimo" required />
+    <div style="display: flex; gap: 8px;">
+      <button type="button" id="btn-grabar-audio" class="sorteo-boton" style="background: var(--acento-secundario); color: var(--text-principal); flex: 1;">Grabar Mensaje 🔴</button>
+      <button type="button" id="btn-detener-audio" class="sorteo-boton" style="background: #ef4444; color: white; display: none; flex: 1;">Detener ⏹️</button>
     </div>
-
-    <div style="display: flex; flex-direction: column; gap: 6px;">
-      <input class="sorteo-input" type="text" id="reporte-nombre" placeholder="Tu Nombre / Apodo" required>
-      <button id="btn-subir-audio" class="sorteo-boton" style="background: #10b981; color: #0f172a; display: none;">🚀 Enviar Reporte de Audio</button>
-    </div>
-    <div id="estado-grabadora" style="font-size: 0.8em; text-align: center; margin-top: 5px; font-weight: bold;"></div>
+    <audio id="reproductor-grabacion" controls style="width:100%; display:none; margin-top:8px; height: 35px;"></audio>
+    <button type="button" id="btn-subir-audio" class="sorteo-boton" style="background: var(--acento-principal); color: var(--text-sobre-acento); display: none;">Enviar Reporte de Audio</button>
+    <p id="estado-grabadora" style="font-size: 0.8em; font-weight: bold; text-align: center; margin-top: 6px;"></p>
   </div>
 </div>
-  </div>  <div class="columna-galeria-completa">    
+
+  </div>
+  <div class="columna-galeria-completa">
+    
     <div class="columna-interactiva-bloque" style="grid-column: span 4;">
       <div class="sorteo-contenedor" style="border-color: #f59e0b; padding: 15px; position: relative;">
         <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 8px;">
@@ -310,7 +324,10 @@
         }
       }
     </script>
-      </div></div>
+    
+  </div>
+</div>
+
 
         <style>
           .agenda-seccion-contenedor { margin-bottom: 30px; }
@@ -1073,6 +1090,97 @@
                 <a href="https://www.ticketnowmexico.com/evento/presentacion/channel-one-sound-system/1444" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
               </div>
             </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://www.palcco.com/wp-content/uploads/2022/08/banner-noticias-palcco.jpg" class="evento-imagen" alt="Raíces para volar" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">PALCCO</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 00:00</span>
+                  <h4 class="evento-nombre">Raíces para volar</h4>
+                  
+                </div>
+                <a href="https://bit.ly/B270220" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=500" class="evento-imagen" alt="El fantasma de la ópera" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Conjunto Santander de Artes Escénicas</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 17:00</span>
+                  <h4 class="evento-nombre">El fantasma de la ópera</h4>
+                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 20/02</div>
+                </div>
+                <a href="https://conjuntosantander.com/evento/1531/El-fantasma-de-la-opera-02-2027" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://gdl.buzz/uploads/2026/10/6hP7aRPpu05b4j_c1Dt1RA.webp" class="evento-imagen" alt="La Caravana del Rock & Roll - la Despedida" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Arena Guadalajara</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 18:00</span>
+                  <h4 class="evento-nombre">La Caravana del Rock & Roll - la Despedida</h4>
+                  
+                </div>
+                <a href="https://www.superboletos.com/landing-evento/6hP7aRPpu05b4j_c1Dt1RA" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://www.ticketnowmexico.com/storage/imagenes/nuco.jpeg" class="evento-imagen" alt="NUCO TOSER ONE TM ZAIKO MANIAKO" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Foro Independencia</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 20:00</span>
+                  <h4 class="evento-nombre">NUCO TOSER ONE TM ZAIKO MANIAKO</h4>
+                  
+                </div>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/nuco-toser-one-tm-zaiko-maniako/1438" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://teatrodiana.com/assets/eventos/1792774305_4d56440ca1bf.webp" class="evento-imagen" alt="BENNY IBARRA" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Teatro Diana</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">BENNY IBARRA</h4>
+                  
+                </div>
+                <a href="http://www.ticketmaster.com.mx/event/3D006553C4C28FAD" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://auditorio-telmex.com/archivos/evento1353/imagen_grande.jpg" class="evento-imagen" alt="MARCA REGISTRADA" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">Auditorio Telmex</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 21:00</span>
+                  <h4 class="evento-nombre">MARCA REGISTRADA</h4>
+                  <div style="font-size: 0.72em; color: #34d399; font-weight: bold; margin-top: 4px; padding: 2px 4px; background: rgba(16,185,129,0.1); border-radius: 4px; display: inline-block;">📅 Múltiples funciones: 20/02</div>
+                </div>
+                <a href="https://auditorio-telmex.com/evento.php?e=1354" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://www.ticketnowmexico.com/storage/imagenes/slipknot.jpeg" class="evento-imagen" alt="Tributo a Slipknot Por Delirium Messiah" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">C3 Stage</span>
+                  <span class="fecha-tag">📅 20/02/2027 | 🕒 21:30</span>
+                  <h4 class="evento-nombre">Tributo a Slipknot Por Delirium Messiah</h4>
+                  
+                </div>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/tributo-a-slipknot-por-delirium-messiah/1413" target="_blank" class="btn-ticket">Adquirir Accesos 🎫</a>
+              </div>
+            </div>
               </div>  <div style="text-align: center;" id="btn-container-aparta"></div></div>
         <script>
           function toggleSeccionAgenda(gridId, boton, excedente, limite) {
@@ -1144,16 +1252,16 @@
         </script>
         
 
-    <div class="banner-pie-container">
-      <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="banner-pie-img" alt="Gira de Conciertos Banner" />
-    </div>
+<div class="banner-pie-container">
+  <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="banner-pie-img" alt="Banner de Radio" />
+</div>
 
-    <footer class="footer-linea">
-      <p>© 2026 Gira de Conciertos 104.3 FM - Universidad de Guadalajara. Todos los derechos reservados.</p>
-      <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
-      <p>Idea y Producción: Sebastian Cecillon</p>
-    </footer>
-    </div><script>
+<footer class="footer-linea" style="border-top: 3px solid var(--acento-principal);">
+  <p>© 2026 Gira de Conciertos 104.3 FM - Universidad de Guadalajara. Todos los derechos reservados.</p>
+  <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: var(--acento-principal); text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
+  <p>Idea y Producción: Sebastian Cecillon</p>
+</footer>
+</div><script>
 function moverReloj() {
   const ahora = new Date();
   const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
