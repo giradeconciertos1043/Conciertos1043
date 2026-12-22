@@ -59,7 +59,7 @@
     background: #0f172a;
     border: 2px solid #53fc18;
     border-radius: 12px;
-    padding: 8px;
+    padding: 10px;
     margin: 0 auto 25px auto;
     overflow: hidden;
     max-width: 900px;
@@ -68,21 +68,45 @@
     flex-direction: row;
     gap: 15px;
     align-items: stretch;
+    box-sizing: border-box;
   }
   .kick-video-box {
     flex: 2;
+    width: 100%;
+    max-width: 100%;
+    aspect-ratio: 16 / 9;
     position: relative;
-    min-height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    pointer-events: auto;
+  }
+  .kick-video-box iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+    object-fit: cover;
   }
   .reproductor-box-lateral {
     flex: 1;
-    display: flex; 
+    display: flex;
     flex-direction: column;
     justify-content: stretch;
   }
   @media (max-width: 768px) {
-    .transmision-split-grid { flex-direction: column; }
-    .kick-video-box { padding-top: 56.25%; height: 0; }
+    .transmision-split-grid {
+      flex-direction: column !important;
+      width: 100% !important;
+      grid-column: 1 / -1 !important;
+      min-width: 0 !important;
+    }
+    .kick-video-box {
+      aspect-ratio: 16 / 9 !important;
+      height: auto !important;
+    }
   }
   .logos-cabecera-flex {
     display: flex;
@@ -126,7 +150,7 @@
       transform: translateY(0);
     }
   }
-</style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🦾 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
+</style><div class="wrapper"><div class="header-container"><div class="header-titles"><1>🎵 Gira de Conciertos 104.3Fm 🎵</1><div class="header-meta-flex">  <div class="header-meta">🦾 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -179,7 +203,8 @@
 <div class="transmision-split-grid">
   <div class="kick-video-box">
     <iframe src="https://player.kick.com/radioudeg?autoplay=true&muted=true"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;"
+            style="width: 100%; height: 100%; border: none;"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; fullscreen"
             allowfullscreen="true">
     </iframe>
   </div>
@@ -1281,8 +1306,8 @@
 
 <footer class="footer-linea">
   <p>© 2026 Gira de Conciertos 104.3 FM - Universidad de Guadalajara. Todos los derechos reservados.</p>
-  <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconcierto1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconcierto1043@gmail.com</a></p>
-  <p>Idea y Producción: Sebastian Cecillon</p>
+  <p>Transmisi3n en vivo desde Guadalajara, Jalisco, M1xico. | Contacto: <a href="mailto:giradeconcierto1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconcierto1043@gmail.com</a></p>
+  <p>Idea y Producci3n: Sebastian Cecillon</p>
 </footer>
 </div><script>
 function moverReloj() {
