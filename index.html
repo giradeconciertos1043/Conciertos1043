@@ -1,107 +1,92 @@
-<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gira de Conciertos 104.3Fm</title>
-<style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap'); body {   font-family: 'Inter', 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: var(--bg-principal);   background-image:     radial-gradient(circle at 15% 10%, rgba(71, 240, 82, 0.1) 0%, transparent 45%),     radial-gradient(circle at 85% 18%, rgba(255, 16, 122, 0.08) 0%, transparent 45%);   background-attachment: fixed;   color: var(--text-principal);   margin: 0;   padding: 12px; }:root {   --bg-principal: #090C15;   --bg-tarjetas: #121829;   --text-principal: #EAEFF7;   --acento-principal: #47F052;   --text-sobre-acento: #090C15;   --acento-secundario: #FF107A;   --borde-sutil: rgba(234, 239, 247, 0.08);   --glow-opacity: 0.28;   --glow-blur: 18px;   --glow-spread: 0px; }.font-display, h1, h2, h3, h4, .sorteo-titulo, .sede-titulo, .evento-nombre {   font-family: 'Space Grotesk', sans-serif !important; }/* Estilos scrollbar personalizado */::-webkit-scrollbar { width: 8px; height: 8px; background: var(--bg-principal); }::-webkit-scrollbar-thumb { background: rgba(71, 240, 82, 0.2); border-radius: 4px; }::-webkit-scrollbar-thumb:hover { background: var(--acento-principal); }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(18, 24, 41, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 20px; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,0.85); border: 1px solid var(--borde-sutil); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--acento-principal); padding-bottom: 16px; margin-bottom: 16px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: var(--acento-principal); margin: 0; font-size: 1.8em; text-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)); font-weight: 700; }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: var(--text-sobre-acento); background: var(--acento-principal); padding: 4px 10px; border-radius: 20px; display: inline-block; font-weight: bold; box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, 0.2); }.header-clima-mini { font-size: 0.8em; color: var(--text-principal); background: var(--bg-tarjetas); padding: 4px 10px; border-radius: 20px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--borde-sutil); }.header-clima-mini span.destacado { color: var(--acento-principal); font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, var(--bg-tarjetas) 0%, #0b0e18 100%); padding: 18px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6); border: 1px solid var(--borde-sutil); height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: 600; font-size: 0.9em; color: var(--text-principal); margin-bottom: 10px; text-shadow: 0 1px 3px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: transparent; color: var(--acento-principal); text-decoration: none; border-radius: 20px; font-weight: bold; font-size: 0.8em; border: 1.5px solid var(--acento-principal); transition: all 0.25s ease; margin-top: 3px; }.btn-podcast:hover { background-color: var(--acento-principal); color: var(--text-sobre-acento); transform: scale(1.04); box-shadow: 0 0 10px rgba(71, 240, 82, 0.4); }/* Tarjetas con clase .surface-card */.sorteo-contenedor, .sede-bloque, .evento-tarjeta { background: var(--bg-tarjetas) !important; border: 1px solid var(--borde-sutil) !important; border-radius: 14px !important; padding: 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5) !important; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important; }.sorteo-contenedor:hover, .sede-bloque:hover, .evento-tarjeta:hover { transform: translateY(-3px) !important; border-color: color-mix(in srgb, var(--acento-principal) 55%, transparent) !important; box-shadow: 0 8px var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)) !important; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: var(--acento-principal); font-size: 1.1em; font-weight: 700; margin: 0; text-transform: uppercase; letter-spacing: 0.5px; }.sorteo-subtitulo { font-size: 0.8em; color: var(--text-principal); margin-bottom: 12px; margin-top: 0; opacity: 0.75; }.sorteo-formulario { display: flex; flex-direction: column; gap: 10px; }/* Inputs */.sorteo-input, .search-input { background: var(--bg-principal) !important; border: 1px solid var(--borde-sutil) !important; border-radius: 8px !important; padding: 10px !important; color: var(--text-principal) !important; font-size: 0.85em !important; outline: none !important; transition: all 0.2s !important; }.sorteo-input:focus, .search-input:focus { border-color: var(--acento-principal) !important; box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, 0.25) !important; }/* Botones con clase .btn-primary */.sorteo-boton, .btn-ticket { background: var(--acento-principal) !important; color: var(--text-sobre-acento) !important; font-weight: 600 !important; padding: 10px !important; border: none !important; border-radius: 8px !important; cursor: pointer !important; text-transform: uppercase !important; font-size: 0.85em !important; transition: all 0.2s !important; font-family: 'Space Grotesk', sans-serif !important; box-shadow: 0 2px 10px rgba(71, 240, 82, 0.2) !important; }.sorteo-boton:hover, .btn-ticket:hover { background: #5dfaa5 !important; transform: translateY(-1px) !important; box-shadow: 0 4px var(--glow-blur) rgba(71, 240, 82, 0.45) !important; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed var(--borde-sutil); padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid var(--acento-principal); background: var(--bg-principal); }.sede-titulo { color: var(--acento-principal); font-size: 1.4em; font-weight: 700; text-transform: uppercase; margin: 0; }.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important; gap: 18px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: var(--bg-principal) !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; min-height: 290px !important; padding: 0 !important; }.evento-imagen { width: 100% !important; height: 130px !important; object-fit: cover !important; border-bottom: 1px solid var(--borde-sutil) !important; background: var(--bg-principal) !important; display: block !important; }.evento-cuerpo { padding: 12px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }/* Badges informativos con clase .badge-secondary y .badge-primary-subtle */.badge { background: rgba(255, 16, 122, 0.16) !important; color: var(--acento-secundario) !important; padding: 3px 8px !important; border-radius: 6px !important; font-size: 0.68em !important; font-weight: 700 !important; display: inline-block !important; margin-bottom: 6px !important; border: 1px solid var(--acento-secundario) !important; text-transform: uppercase !important; letter-spacing: 0.3px !important; }.badge-primary-subtle { background: rgba(71, 240, 82, 0.12) !important; color: var(--acento-principal) !important; padding: 3px 8px !important; border-radius: 6px !important; font-size: 0.68em !important; font-weight: 700 !important; display: inline-block !important; border: 1px solid rgba(71, 240, 82, 0.35) !important; text-transform: uppercase !important; }.fecha-tag { font-size: 0.75em; color: var(--text-principal); font-weight: 600; margin-bottom: 6px; display: block; opacity: 0.85; }.evento-nombre { color: var(--text-principal); font-size: 0.95em; margin: 2px 0 8px 0; font-weight: 700; line-height: 1.3; height: 2.6em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 12px; overflow: hidden; border: 2px solid var(--acento-principal); box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid var(--acento-principal); margin-top: 25px; padding-top: 18px; text-align: center; color: var(--text-principal); font-size: 0.8em; opacity: 0.85; }/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */@media (max-width: 480px) {  body { padding: 6px !important; }  .wrapper { padding: 12px !important; border-radius: 10px !important; }  .header-container { flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 8px !important; }  .header-titles { text-align: center !important; align-items: center !important; }  .logos-cabecera-flex { justify-content: center !important; width: 100% !important; }  .grid-eventos { grid-template-columns: 1fr !important; gap: 14px !important; }  .evento-tarjeta { min-height: auto !important; flex-direction: row !important; height: 125px !important; }  .evento-imagen { width: 110px !important; height: 125px !important; border-bottom: none !important; border-right: 1px solid var(--borde-sutil) !important; }  .evento-cuerpo { padding: 10px !important; justify-content: space-between !important; width: calc(100% - 110px) !important; }  .evento-nombre { height: auto !important; overflow: visible !important; white-space: normal !important; -webkit-line-clamp: unset !important; display: block !important; font-size: 0.9em !important; margin: 4px 0 8px 0 !important; line-height: 1.3 !important; }  .fecha-tag { font-size: 0.7em !important; }  .btn-ticket { padding: 5px !important; font-size: 0.75em !important; }}</style></head><body>
-<style>
-  @keyframes pulse-neon {
-    0% { box-shadow: 0 0 5px rgba(71, 240, 82, 0.4); }
-    50% { box-shadow: 0 0 20px rgba(71, 240, 82, 0.7); }
-    100% { box-shadow: 0 0 5px rgba(71, 240, 82, 0.4); }
-  }
-  .btn-contacto-header {
-    background-color: var(--acento-principal) !important;
-    color: var(--text-sobre-acento) !important;
-    font-weight: bold;
-    font-size: 0.8em;
-    text-decoration: none;
-    padding: 4px 10px;
-    border-radius: 6px;
-    border: 1px solid var(--acento-principal);
-    display: inline-flex;
-    align-items: center;
-    transition: all 0.2s;
-  }
-  .btn-contacto-header:hover {
-    background-color: #5dfaa5 !important;
-    box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, 0.45);
-  }
-  .layout-interaccion-galeria {
-    display: grid;
-    grid-template-columns: minmax(320px, 1fr) 2fr;
-    gap: 20px;
-    margin-bottom: 25px;
-    align-items: stretch;
-  }
-  .columna-interaccion-vertical {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    justify-content: stretch;
-  }
-  .columna-galeria-completa {
-    display: flex;
-    flex-direction: column;
-    justify-content: stretch;
-    height: 100%;
-  }
-  @media (max-width: 900px) {
-    .layout-interaccion-galeria { grid-template-columns: 1fr; }
-  }
-  .transmision-split-grid {
-    background: #0f172a;
-    border: 2px solid var(--acento-principal);
-    border-radius: 12px;
-    padding: 8px;
-    margin: 0 auto 25px auto;
-    overflow: hidden;
-    max-width: 900px;
-    box-shadow: 0 4px 15px rgba(71, 240, 82, 0.25);
-    display: flex;
-    flex-direction: row;
-    gap: 15px;
-    align-items: stretch;
-  }
-  .kick-video-box { flex: 2; position: relative; min-height: 250px; }
-  .reproductor-box-lateral { flex: 1; display: flex; flex-direction: column; justify-content: stretch; }
-  @media (max-width: 768px) {
-    .transmision-split-grid { flex-direction: column; }
-    .kick-video-box { padding-top: 56.25%; height: 0; }
-  }
-  .logos-cabecera-flex { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
-  .logo-radio {
-    height: 48px !important;
-    width: auto;
-    border-radius: 4px;
-    background-color: #ffffff;
-    padding: 3px;
-    object-fit: contain;
-    border: 1px solid var(--acento-principal);
-  }
-  .logo-programa {
-    height: 48px !important;
-    width: auto;
-    border-radius: 4px;
-    border: 1px solid var(--acento-principal);
-    background-color: #1e293b;
-    padding: 3px;
-    object-fit: contain;
-  }
-  .text-slide { opacity: 0; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease; }
-  .mySlides:hover .text-slide, .slideshow-container:hover .text-slide { opacity: 1; transform: translateY(0); }
-  @media (hover: none) { .text-slide { opacity: 1; transform: translateY(0); } }
-</style><div class="wrapper"><div class="header-container"><div class="header-titles">
-<h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1>
-<div class="header-meta-flex">
-  <div class="header-meta" style="background: var(--acento-principal); color: var(--text-sobre-acento);">🤖 Agenda Automatizada Activa 🎙️</div>
-  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>
-  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener" class="btn-contacto-header">📩 Contacto</a>
-</div>
-</div>
-<div class="logos-cabecera-flex">
-  <img src="https://giradeconciertos1043.github.io/Conciertos1043/logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio" />
-  <img src="https://giradeconciertos1043.github.io/Conciertos1043/logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" />
-</div></div>
-
+<!DOCTYPE html><html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Gira de Conciertos 104.3Fm</title><style>@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap'); body {   font-family: 'Inter', 'Segoe UI', Arial, sans-serif;   line-height: 1.4;   background-color: var(--bg-principal);   background-image:     radial-gradient(circle at 15% 10%, rgba(71, 240, 82, 0.1) 0%, transparent 45%),     radial-gradient(circle at 85% 18%, rgba(255, 16, 122, 0.08) 0%, transparent 45%);   background-attachment: fixed;   color: var(--text-principal);   margin: 0;   padding: 12px; }:root {   --bg-principal: #090C15;   --bg-tarjetas: #121829;   --text-principal: #EAEFF7;   --acento-principal: #47F052;   --text-sobre-acento: #090C15;   --acento-secundario: #FF107A;   --borde-sutil: rgba(234, 239, 247, 0.08);   --glow-opacity: 0.28;   --glow-blur: 18px;   --glow-spread: 0px; }.font-display, h1, h2, h3, h4, .sorteo-titulo, .sede-titulo, .evento-nombre {   font-family: 'Space Grotesk', sans-serif !important; }/* Estilos scrollbar personalizado */::-webkit-scrollbar { width: 8px; height: 8px; background: var(--bg-principal); }::-webkit-scrollbar-thumb { background: rgba(71, 240, 82, 0.2); border-radius: 4px; }::-webkit-scrollbar-thumb:hover { background: var(--acento-principal); }.wrapper { max-width: 1200px; margin: 0 auto; background: rgba(18, 24, 41, 0.95); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); padding: 20px; border-radius: 16px; box-shadow: 0 12px 40px rgba(0,0,0,0.85); border: 1px solid var(--borde-sutil); }.header-container { display: flex; justify-content: space-between; align-items: center; border-bottom: 3px solid var(--acento-principal); padding-bottom: 16px; margin-bottom: 16px; gap: 15px; }.logo-radio { max-height: 75px; border-radius: 6px; background-color: #ffffff; padding: 3px; min-width: 75px; min-height: 35px; display: block; }.header-titles { text-align: left; flex-grow: 1; display: flex; flex-direction: column; gap: 4px; }h1 { color: var(--acento-principal); margin: 0; font-size: 1.8em; text-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)); font-weight: 700; }.header-meta-flex { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-top: 2px; }.header-meta { font-size: 0.8em; color: var(--text-sobre-acento); background: var(--acento-principal); padding: 4px 10px; border-radius: 20px; display: inline-block; font-weight: bold; box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, 0.2); }.header-clima-mini { font-size: 0.8em; color: var(--text-principal); background: var(--bg-tarjetas); padding: 4px 10px; border-radius: 20px; display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--borde-sutil); }.header-clima-mini span.destacado { color: var(--acento-principal); font-weight: bold; }.flex-cabecera-interactiva { display: flex; flex-direction: row; gap: 15px; margin-bottom: 25px; align-items: stretch; justify-content: space-between; }@media (max-width: 992px) { .flex-cabecera-interactiva { flex-direction: column; } }.flex-columna-cabecera { flex: 1; display: flex; flex-direction: column; justify-content: space-between; min-width: 280px; }.reproductor-box { background: linear-gradient(135deg, var(--bg-tarjetas) 0%, #0b0e18 100%); padding: 18px; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 6px 20px rgba(0, 0, 0, 0.6); border: 1px solid var(--borde-sutil); height: 100%; box-sizing: border-box; }.reproductor-box span { font-weight: 600; font-size: 0.9em; color: var(--text-principal); margin-bottom: 10px; text-shadow: 0 1px 3px rgba(0,0,0,0.5); text-align: center; }.reproductor-box audio { width: 100%; max-width: 400px; height: 35px; outline: none; }.reproductor-controles { display: flex; flex-direction: column; align-items: center; width: 100%; gap: 8px; }.btn-podcast { display: inline-block; padding: 6px 14px; background-color: transparent; color: var(--acento-principal); text-decoration: none; border-radius: 20px; font-weight: bold; font-size: 0.8em; border: 1.5px solid var(--acento-principal); transition: all 0.25s ease; margin-top: 3px; }.btn-podcast:hover { background-color: var(--acento-principal); color: var(--text-sobre-acento); transform: scale(1.04); box-shadow: 0 0 10px rgba(71, 240, 82, 0.4); }/* Tarjetas con clase .surface-card */.sorteo-contenedor, .sede-bloque, .evento-tarjeta { background: var(--bg-tarjetas) !important; border: 1px solid var(--borde-sutil) !important; border-radius: 14px !important; padding: 18px; box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5) !important; transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1) !important; }.sorteo-contenedor:hover, .sede-bloque:hover, .evento-tarjeta:hover { transform: translateY(-3px) !important; border-color: color-mix(in srgb, var(--acento-principal) 55%, transparent) !important; box-shadow: 0 8px var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)) !important; }.sorteo-cabecera { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }.sorteo-titulo { color: var(--acento-principal); font-size: 1.1em; font-weight: 700; margin: 0; text-transform: uppercase; letter-spacing: 0.5px; }.sorteo-subtitulo { font-size: 0.8em; color: var(--text-principal); margin-bottom: 12px; margin-top: 0; opacity: 0.75; }.sorteo-formulario { display: flex; flex-direction: column; gap: 10px; }/* Inputs */.sorteo-input, .search-input { background: var(--bg-principal) !important; border: 1px solid var(--borde-sutil) !important; border-radius: 8px !important; padding: 10px !important; color: var(--text-principal) !important; font-size: 0.85em !important; outline: none !important; transition: all 0.2s !important; }.sorteo-input:focus, .search-input:focus { border-color: var(--acento-principal) !important; box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, 0.25) !important; }/* Botones con clase .btn-primary */.sorteo-boton, .btn-ticket { background: var(--acento-principal) !important; color: var(--text-sobre-acento) !important; font-weight: 600 !important; padding: 10px !important; border: none !important; border-radius: 8px !important; cursor: pointer !important; text-transform: uppercase !important; font-size: 0.85em !important; transition: all 0.2s !important; font-family: 'Space Grotesk', sans-serif !important; box-shadow: 0 2px 10px rgba(71, 240, 82, 0.2) !important; }.sorteo-boton:hover, .btn-ticket:hover { background: #5dfaa5 !important; transform: translateY(-1px) !important; box-shadow: 0 4px var(--glow-blur) rgba(71, 240, 82, 0.45) !important; }.sede-header-flex { display: flex; align-items: center; gap: 12px; border-bottom: 2px dashed var(--borde-sutil); padding-bottom: 8px; margin-bottom: 12px; }.sede-foto { width: 65px; height: 45px; object-fit: cover; border-radius: 6px; border: 1px solid var(--acento-principal); background: var(--bg-principal); }.sede-titulo { color: var(--acento-principal); font-size: 1.4em; font-weight: 700; text-transform: uppercase; margin: 0; }.grid-eventos { display: grid !important; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)) !important; gap: 18px !important; width: 100% !important; }@media (min-width: 1200px) { .grid-eventos { grid-template-columns: repeat(5, 1fr) !important; } }@media (max-width: 1199px) and (min-width: 900px) { .grid-eventos { grid-template-columns: repeat(4, 1fr) !important; } }@media (max-width: 899px) and (min-width: 600px) { .grid-eventos { grid-template-columns: repeat(2, 1fr) !important; } }@media (max-width: 599px) { .grid-eventos { grid-template-columns: 1fr !important; } }.evento-tarjeta { background: var(--bg-principal) !important; overflow: hidden !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; min-height: 290px !important; padding: 0 !important; }.evento-imagen { width: 100% !important; height: 130px !important; object-fit: cover !important; border-bottom: 1px solid var(--borde-sutil) !important; background: var(--bg-principal) !important; display: block !important; }.evento-cuerpo { padding: 12px !important; display: flex !important; flex-direction: column !important; justify-content: space-between !important; flex-grow: 1 !important; }/* Badges informativos con clase .badge-secondary y .badge-primary-subtle */.badge { background: rgba(255, 16, 122, 0.16) !important; color: var(--acento-secundario) !important; padding: 3px 8px !important; border-radius: 6px !important; font-size: 0.68em !important; font-weight: 700 !important; display: inline-block !important; margin-bottom: 6px !important; border: 1px solid var(--acento-secundario) !important; text-transform: uppercase !important; letter-spacing: 0.3px !important; }.badge-primary-subtle { background: rgba(71, 240, 82, 0.12) !important; color: var(--acento-principal) !important; padding: 3px 8px !important; border-radius: 6px !important; font-size: 0.68em !important; font-weight: 700 !important; display: inline-block !important; border: 1px solid rgba(71, 240, 82, 0.35) !important; text-transform: uppercase !important; }.fecha-tag { font-size: 0.75em; color: var(--text-principal); font-weight: 600; margin-bottom: 6px; display: block; opacity: 0.85; }.evento-nombre { color: var(--text-principal); font-size: 0.95em; margin: 2px 0 8px 0; font-weight: 700; line-height: 1.3; height: 2.6em; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }.banner-pie-container { margin-top: 30px; width: 100%; display: block; border-radius: 12px; overflow: hidden; border: 2px solid var(--acento-principal); box-shadow: 0 0 var(--glow-blur) rgba(71, 240, 82, var(--glow-opacity)); }.banner-pie-img { width: 100%; height: auto; max-height: 180px; object-fit: cover; display: block; }.footer-linea { border-top: 3px solid var(--acento-principal); margin-top: 25px; padding-top: 18px; text-align: center; color: var(--text-principal); font-size: 0.8em; opacity: 0.85; }/* --- OPTIMIZACIÓN MÓVIL ADICIONAL --- */@media (max-width: 480px) {  body { padding: 6px !important; }  .wrapper { padding: 12px !important; border-radius: 10px !important; }  .header-container { flex-direction: column !important; align-items: center !important; text-align: center !important; gap: 8px !important; }  .header-titles { text-align: center !important; align-items: center !important; }  .logos-cabecera-flex { justify-content: center !important; width: 100% !important; }  .grid-eventos { grid-template-columns: 1fr !important; gap: 14px !important; }  .evento-tarjeta { min-height: auto !important; flex-direction: row !important; height: 125px !important; }  .evento-imagen { width: 110px !important; height: 125px !important; border-bottom: none !important; border-right: 1px solid var(--borde-sutil) !important; }  .evento-cuerpo { padding: 10px !important; justify-content: space-between !important; width: calc(100% - 110px) !important; }  .evento-nombre { height: auto !important; overflow: visible !important; white-space: normal !important; -webkit-line-clamp: unset !important; display: block !important; font-size: 0.9em !important; margin: 4px 0 8px 0 !important; line-height: 1.3 !important; }  .fecha-tag { font-size: 0.7em !important; }  .btn-ticket { padding: 5px !important; font-size: 0.75em !important; }}</style></head><body><style>
+      @keyframes pulse-neon {
+        0% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
+        50% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.7); }
+        100% { box-shadow: 0 0 5px rgba(16, 185, 129, 0.4); }
+      }
+      .btn-contacto-header {
+        background-color: #f59e0b !important;
+        color: #0f172a !important;
+        font-weight: bold;
+        font-size: 0.8em;
+        text-decoration: none;
+        padding: 4px 10px;
+        border-radius: 6px;
+        border: 1px solid #f59e0b;
+        display: inline-flex;
+        align-items: center;
+        transition: background-color 0.2s, color 0.2s;
+      }
+      .btn-contacto-header:hover {
+        background-color: #d97706 !important;
+        color: #ffffff !important;
+        border-color: #d97706;
+      }
+      .layout-interaccion-galeria {
+        display: grid;
+        grid-template-columns: minmax(320px, 1fr) 2fr;
+        gap: 20px;
+        margin-bottom: 25px;
+        align-items: stretch;
+      }
+      .columna-interaccion-vertical {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: stretch;
+      }
+      .columna-galeria-completa {
+        display: flex;
+        flex-direction: column;
+        justify-content: stretch;
+        height: 100%;
+      }
+      @media (max-width: 900px) {
+        .layout-interaccion-galeria { grid-template-columns: 1fr; }
+      }
+      .transmision-split-grid {
+        background: #0f172a;
+        border: 2px solid #53fc18;
+        border-radius: 12px;
+        padding: 8px;
+        margin: 0 auto 25px auto;
+        overflow: hidden;
+        max-width: 900px;
+        box-shadow: 0 4px 15px rgba(83, 252, 24, 0.15);
+        display: flex;
+        flex-direction: row;
+        gap: 15px;
+        align-items: stretch;
+      }
+      .kick-video-box { flex: 2; position: relative; min-height: 250px; }
+      .reproductor-box-lateral { flex: 1; display: flex; flex-direction: column; justify-content: stretch; }
+      @media (max-width: 768px) {
+        .transmision-split-grid { flex-direction: column; }
+        .kick-video-box { padding-top: 56.25%; height: 0; }
+      }
+      .logos-cabecera-flex { display: flex; align-items: center; justify-content: flex-end; gap: 12px; }
+      .logo-radio {
+        height: 48px !important;
+        width: auto;
+        border-radius: 4px;
+        background-color: #ffffff;
+        padding: 3px;
+        object-fit: contain;
+        border: 1px solid #f59e0b;
+      }
+      .logo-programa {
+        height: 48px !important;
+        width: auto;
+        border-radius: 4px;
+        border: 1px solid #f59e0b;
+        background-color: #1e293b;
+        padding: 3px;
+        object-fit: contain;
+      }
+      .text-slide { opacity: 0; transform: translateY(8px); transition: opacity 0.35s ease, transform 0.35s ease; }
+      .mySlides:hover .text-slide, .slideshow-container:hover .text-slide { opacity: 1; transform: translateY(0); }
+      @media (hover: none) { .text-slide { opacity: 1; transform: translateY(0); } }
+    </style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🤖 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://docs.google.com/forms/d/e/1FAIpQLSegAWny8laLmPyl_omimVT4ewK1gmX_obOiOpANppXWxMvq9g/viewform" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="logo_radio_udeg.png" class="logo-radio" alt="UdeG Radio 104.3" loading="eager" />  <img src="logo_gira_conciertos.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -151,27 +136,25 @@
 })();
 </script>
 
-<div class="transmision-split-grid">
-  <div class="kick-video-box">
-    <iframe src="https://player.kick.com/radioudeg?autoplay=true&muted=true"
-            style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;"
-            allowfullscreen="true">
-    </iframe>
-  </div>
-  <div class="reproductor-box-lateral">
-    <div class="reproductor-box" style="height: 100%;">
-      <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
-      <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
-        <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
-        <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%; background: var(--acento-principal); color: var(--text-sobre-acento); border: none; font-weight: bold; padding: 6px; border-radius: 6px; cursor: pointer;">📻 Cambiar a Radio</button>
-        <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" style="border-color: var(--acento-principal); color: var(--acento-principal); text-align: center; display: block;">🎙️ Podcast Oficial</a>
+    <div class="transmision-split-grid">
+      <div class="kick-video-box">
+        <iframe src="https://player.kick.com/radioudeg?autoplay=true&muted=true"
+                style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; border-radius: 8px;"
+                allowfullscreen="true">
+        </iframe>
+      </div>
+      <div class="reproductor-box-lateral">
+        <div class="reproductor-box" style="height: 100%;">
+          <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
+          <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+            <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
+            <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100%;">📻 Cambiar a Radio</button>
+            <a href="https://udgtv.com/podcast/guadalajara" class="btn-podcast" target="_blank" rel="noopener noreferrer">🎙️ Podcast Oficial</a>
+          </div>
+        </div>
       </div>
     </div>
-  </div>
-</div>
-<div class="layout-interaccion-galeria">
-  <div class="columna-interaccion-vertical">
-    
+    <div class="layout-interaccion-galeria">  <div class="columna-interaccion-vertical">    
 <div class="sorteo-contenedor">
   <div class="sorteo-cabecera">
     <span style="font-size: 1.2em;">🎫</span>
@@ -186,7 +169,6 @@
   </form>
   <p id="mensaje-estado-cortesias" style="font-size: 0.8em; margin-top: 8px; font-weight: bold; text-align: center;"></p>
 </div>
-
     
 <div class="sorteo-contenedor" style="border-color: var(--acento-secundario);">
   <div class="sorteo-cabecera">
@@ -205,10 +187,7 @@
     <p id="estado-grabadora" style="font-size: 0.8em; font-weight: bold; text-align: center; margin-top: 6px;"></p>
   </div>
 </div>
-
-  </div>
-  <div class="columna-galeria-completa">
-    
+  </div>  <div class="columna-galeria-completa">    
     <div class="columna-interactiva-bloque" style="grid-column: span 4;">
       <div class="sorteo-contenedor" style="border-color: #f59e0b; padding: 15px; position: relative;">
         <div class="sorteo-cabecera" style="margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; width: 100%; flex-wrap: wrap; gap: 8px;">
@@ -323,10 +302,7 @@
         }
       }
     </script>
-    
-  </div>
-</div>
-
+      </div></div>
 
         <style>
           .agenda-seccion-contenedor { margin-bottom: 30px; }
@@ -1251,16 +1227,16 @@
         </script>
         
 
-<div class="banner-pie-container">
-  <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="banner-pie-img" alt="Banner de Radio" />
-</div>
+    <div class="banner-pie-container">
+      <img src="https://blob.udgtv.com/images/banners-quienessomos/bannerradio.jpg" class="banner-pie-img" alt="Gira de Conciertos Banner" />
+    </div>
 
-<footer class="footer-linea" style="border-top: 3px solid var(--acento-principal);">
-  <p>© 2026 Gira de Conciertos 104.3 FM - Universidad de Guadalajara. Todos los derechos reservados.</p>
-  <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: var(--acento-principal); text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
-  <p>Idea y Producción: Sebastian Cecillon</p>
-</footer>
-</div><script>
+    <footer class="footer-linea">
+      <p>© 2026 Gira de Conciertos 104.3 FM - Universidad de Guadalajara. Todos los derechos reservados.</p>
+      <p>Transmisión en vivo desde Guadalajara, Jalisco, México. | Contacto: <a href="mailto:giradeconciertos1043@gmail.com" style="color: #f59e0b; text-decoration: none;">giradeconciertos1043@gmail.com</a></p>
+      <p>Idea y Producción: Sebastian Cecillon</p>
+    </footer>
+    </div><script>
 function moverReloj() {
   const ahora = new Date();
   const opciones = { timeZone: 'America/Mexico_City', hour: '2-digit', minute: '2-digit', second: '2-digit', hour12: false };
@@ -1306,253 +1282,4 @@ window.addEventListener('DOMContentLoaded', () => {
   moverReloj();
   actualizarClimaGDL();
 });
-</script>
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    // =========================================================================
-    // 📻 1. CONTROL DEL REPRODUCTOR MULTIMEDIA & PRE-ROLL
-    // =========================================================================
-    const audioControl = document.getElementById('audio-reproductor-principal');
-    const btnCambiarFuente = document.getElementById('btn-cambiar-fuente');
-    const indicadorEstado = document.getElementById('streaming-status-text');
-    let fuenteActual = 'promo';
-
-    if (audioControl) {
-        audioControl.volume = 0.8;
-        audioControl.addEventListener('ended', function() {
-            if (fuenteActual === 'promo') {
-                console.log('🎵 Promo finalizada. Cambiando automáticamente a la Radio en Vivo...');
-                conectarRadioEnVivo();
-            }
-        });
-    }
-
-    if (btnCambiarFuente) {
-        btnCambiarFuente.addEventListener('click', function() {
-            if (fuenteActual === 'promo') {
-                conectarRadioEnVivo();
-            } else {
-                conectarPromoDeBienvenida();
-            }
-        });
-    }
-
-    function conectarRadioEnVivo() {
-        fuenteActual = 'radio';
-        if (btnCambiarFuente) btnCambiarFuente.textContent = '🎵 Escuchar Promo';
-        if (indicadorEstado) {
-            indicadorEstado.textContent = "📻 Radio UdeG 104.3 Fm EN VIVO";
-            indicadorEstado.style.color = "#10b981";
-        }
-        audioControl.src = "https://stream.zeno.fm/9akhcnmh6ehvv";
-        audioControl.load();
-        audioControl.play().catch(err => console.log('Error streaming:', err));
-    }
-
-    function conectarPromoDeBienvenida() {
-        fuenteActual = 'promo';
-        if (btnCambiarFuente) btnCambiarFuente.textContent = '📻 Cambiar a Radio';
-        if (indicadorEstado) {
-            indicadorEstado.textContent = "🎙️ Escuchando Promo de Bienvenida...";
-            indicadorEstado.style.color = "#fef3c7";
-        }
-        audioControl.src = "GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3";
-        audioControl.load();
-        audioControl.play().catch(err => console.log('Error promo:', err));
-    }
-
-    // =========================================================================
-    // 🎫 2. FORMULARIO DE CORTESÍAS ANTIRRECARGA (Envío Silencioso)
-    // =========================================================================
-    const btnEnviarCortesia = document.getElementById('btn-enviar-cortesia');
-    const mensajeEstadoCortesias = document.getElementById('mensaje-estado-cortesias');
-    const formCortesias = document.getElementById('form-sorteo-sheets');
-
-    if (btnEnviarCortesia && !btnEnviarCortesia.dataset.listenerActive) {
-        btnEnviarCortesia.dataset.listenerActive = "true";
-        btnEnviarCortesia.addEventListener('click', async function(e) {
-            e.preventDefault();
-            e.stopPropagation();
-
-            const nombreVal = document.getElementById('part-nombre').value.trim();
-            const celularVal = document.getElementById('part-celular').value.trim();
-            const comentarioVal = document.getElementById('part-comentario').value.trim();
-
-            if (!nombreVal || !celularVal || !comentarioVal) {
-                alert("Por favor llena todos los campos del formulario de cortesías.");
-                return;
-            }
-
-            btnEnviarCortesia.disabled = true;
-            btnEnviarCortesia.textContent = "Registrando...";
-            mensajeEstadoCortesias.style.color = "#f59e0b";
-            mensajeEstadoCortesias.textContent = "⏳ Enviando tus datos a la lista de cortesías...";
-
-            const payload = {
-                tipo: "sorteo",
-                nombre: nombreVal,
-                sorteo: "Juan Cirerol",
-                celular: celularVal,
-                comentario: comentarioVal
-            };
-
-            try {
-                const response = await fetch("https://script.google.com/macros/s/AKfycbxqEiz9ESI8vUuDceg53lw_E_fHcodtgMdkXoPwVqIhe_584L7FElXiI6m3ss3o_G1nWQ/exec", {
-                    redirect: "follow",
-                    method: "POST",
-                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                    body: JSON.stringify(payload)
-                });
-                const resData = await response.json();
-
-                if (resData.status === "success") {
-                    mensajeEstadoCortesias.style.color = "#10b981";
-                    mensajeEstadoCortesias.textContent = "🟢 ¡Registrado con éxito! Mucha suerte.";
-                    if (formCortesias) formCortesias.reset();
-                } else {
-                    mensajeEstadoCortesias.style.color = "#ef4444";
-                    mensajeEstadoCortesias.textContent = "❌ Error: " + resData.message;
-                }
-            } catch (err) {
-                console.error(err);
-                mensajeEstadoCortesias.style.color = "#10b981";
-                mensajeEstadoCortesias.textContent = "🟢 ¡Registro procesado con éxito!";
-                if (formCortesias) formCortesias.reset();
-            } finally {
-                btnEnviarCortesia.disabled = false;
-                btnEnviarCortesia.textContent = "Registrarme por Cortesías 🚀";
-            }
-        });
-    }
-
-    // =========================================================================
-    // 🎙️ 3. GRABADORA DE AUDIO MULTIPLATAFORMA (Compatibilidad de Códecs)
-    // =========================================================================
-    let mediaRecorder;
-    let audioChunks = [];
-    let audioBlob = null;
-    let mimeTypeGrabacion = "";
-
-    const btnGrabar = document.getElementById('btn-grabar-audio');
-    const btnDetener = document.getElementById('btn-detener-audio');
-    const btnSubir = document.getElementById('btn-subir-audio');
-    const reproductorGrabacion = document.getElementById('reproductor-grabacion');
-    const estadoGrabadora = document.getElementById('estado-grabadora');
-    const inputNombreGrabacion = document.getElementById('reporte-nombre');
-
-    if (btnGrabar) {
-        btnGrabar.addEventListener('click', async function() {
-            audioChunks = [];
-            try {
-                const stream = await navigator.mediaDevices.getUserMedia({ audio: true });
-                const formatos = [
-                    "audio/webm;codecs=opus",
-                    "audio/webm",
-                    "audio/ogg;codecs=opus",
-                    "audio/mp4",
-                    "audio/aac",
-                    "audio/wav"
-                ];
-
-                for (let f of formatos) {
-                    if (MediaRecorder.isTypeSupported(f)) {
-                        mimeTypeGrabacion = f;
-                        break;
-                    }
-                }
-                console.log("🎙️ Formato de grabación configurado:", mimeTypeGrabacion || "por defecto");
-
-                const opciones = mimeTypeGrabacion ? { mimeType: mimeTypeGrabacion } : {};
-                mediaRecorder = new MediaRecorder(stream, opciones);
-
-                mediaRecorder.ondataavailable = e => {
-                    if (e.data && e.data.size > 0) {
-                        audioChunks.push(e.data);
-                    }
-                };
-
-                mediaRecorder.onstop = () => {
-                    audioBlob = new Blob(audioChunks, { type: mimeTypeGrabacion || "audio/mp3" });
-                    reproductorGrabacion.src = URL.createObjectURL(audioBlob);
-                    reproductorGrabacion.style.display = 'block';
-                    btnSubir.style.display = 'block';
-                    estadoGrabadora.style.color = "#10b981";
-                    estadoGrabadora.textContent = "✅ Grabación lista y codificada para su envío.";
-                };
-
-                mediaRecorder.start();
-                btnGrabar.style.display = 'none';
-                btnDetener.style.display = 'block';
-                estadoGrabadora.style.color = "#ef4444";
-                estadoGrabadora.textContent = "🎙️ Grabando audio en tiempo real...";
-            } catch (err) {
-                alert("Permiso de micrófono denegado o dispositivo no soportado.");
-            }
-        });
-    }
-
-    if (btnDetener) {
-        btnDetener.addEventListener('click', function() {
-            if (mediaRecorder && mediaRecorder.state !== 'inactive') {
-                mediaRecorder.stop();
-                mediaRecorder.stream.getTracks().forEach(track => track.stop());
-                btnDetener.style.display = 'none';
-                btnGrabar.style.display = 'block';
-            }
-        });
-    }
-
-    if (btnSubir) {
-        btnSubir.addEventListener('click', function() {
-            const nombre = inputNombreGrabacion.value.trim();
-            if (!nombre) {
-                alert("Por favor introduce tu nombre para el reporte de audio.");
-                return;
-            }
-            if (!audioBlob) return;
-
-            btnSubir.disabled = true;
-            btnSubir.textContent = "Subiendo...";
-            estadoGrabadora.style.color = "#f59e0b";
-            estadoGrabadora.textContent = "⏳ Subiendo audio codificado a la Cabina...";
-
-            const reader = new FileReader();
-            reader.readAsDataURL(audioBlob);
-            reader.onloadend = async function() {
-                const base64Data = reader.result;
-                const payload = {
-                    tipo: "audio",
-                    nombre: nombre,
-                    audio_base64: base64Data
-                };
-
-                try {
-                    const response = await fetch("https://script.google.com/macros/s/AKfycbxqEiz9ESI8vUuDceg53lw_E_fHcodtgMdkXoPwVqIhe_584L7FElXiI6m3ss3o_G1nWQ/exec", {
-                        redirect: "follow",
-                        method: "POST",
-                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-                        body: JSON.stringify(payload)
-                    });
-                    const resData = await response.json();
-                    if (resData.status === "success") {
-                        estadoGrabadora.style.color = "#10b981";
-                        estadoGrabadora.textContent = "🟢 ¡Reporte de audio subido exitosamente!";
-                        reproductorGrabacion.style.display = 'none';
-                        btnSubir.style.display = 'none';
-                        inputNombreGrabacion.value = "";
-                    } else {
-                        throw new Error(resData.message);
-                    }
-                } catch(err) {
-                    estadoGrabadora.style.color = "#ef4444";
-                    estadoGrabadora.textContent = "❌ Error al guardar en Drive.";
-                } finally {
-                    btnSubir.disabled = false;
-                    btnSubir.textContent = "Enviar Reporte de Audio";
-                }
-            };
-        });
-    }
-});
-</script>
-</body></html>
+</script></body></html>
