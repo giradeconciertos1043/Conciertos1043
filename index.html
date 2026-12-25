@@ -22,6 +22,22 @@
         color: #ffffff !important;
         border-color: #d97706;
       }
+      .btn-podcast-header {
+        background-color: var(--accent-secondary) !important;
+        color: #ffffff !important;
+        font-weight: bold;
+        font-size: 0.8em;
+        text-decoration: none;
+        padding: 4px 10px;
+        border-radius: 6px;
+        border: 1px solid var(--accent-secondary);
+        display: inline-flex; align-items: center;
+        transition: background-color 0.2s, opacity 0.2s;
+      }
+      .btn-podcast-header:hover {
+        opacity: 0.9;
+        box-shadow: 0 0 8px var(--accent-secondary);
+      }
       .layout-interaccion-galeria {
         display: grid !important;
         grid-template-columns: 1fr !important;
@@ -140,7 +156,7 @@
           transform: translateY(0);
         }
       }
-    </style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🦾 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://forms.gle/jWctHSFL7z2zHSTG8" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a></div></div><div class="logos-cabecera-flex">  <img src="Gira%20de%20Conciertos%205.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
+    </style><div class="wrapper"><div class="header-container"><div class="header-titles"><h1>🎵 Gira de Conciertos 104.3Fm 🎵</h1><div class="header-meta-flex">  <div class="header-meta">🦾 Agenda Automatizada Activa 🎙️</div>  <div class="header-clima-mini">  <span>📍 Guadalajara</span> |   <span>🌤️ <span id="clima-temp-gdl" class="destacado">--°C</span> (<span id="clima-estado-gdl">Cargando...</span>)</span> |   <span>🕒 <span id="reloj-dinamico-gdl" class="destacado">--:--:--</span></span></div>  <a href="https://forms.gle/jWctHSFL7z2zHSTG8" target="_blank" rel="noopener noreferrer" class="btn-contacto-header">📩 Contacto</a>  <a href="https://udgtv.com/podcast/guadalajara" target="_blank" rel="noopener noreferrer" class="btn-podcast-header">🎙️ Podcast</a></div></div><div class="logos-cabecera-flex">  <img src="Gira%20de%20Conciertos%205.png" class="logo-programa" alt="Gira de Conciertos" loading="eager" /></div></div>
 <div id="banner-al-aire-dinamico" class="banner-al-aire-sistema" style="padding: 10px 15px; border-radius: 8px; margin-bottom: 15px; display: flex; align-items: center; justify-content: space-between; transition: all 0.5s ease;">
   <div style="display: flex; align-items: center; gap: 10px;">
     <span id="indicador-punto-estado" style="height: 12px; width: 12px; border-radius: 50%; display: inline-block; transition: all 0.5s ease;"></span>
@@ -203,7 +219,7 @@
           <span id="streaming-status-text">🎙️ Promo de Bienvenida 🎙️</span>
           <div class="control-reproductor-pro" style="width: 100%; display: flex; flex-direction: column; align-items: center; gap: 10px;">
             <audio id="audio-reproductor-principal" class="reproductor-nativo" controls style="width: 100%;"><source src="GDC%20-%20PROMO%20-%20PREVENTIVO%202027%20.mp3" type="audio/mpeg"></audio>
-            <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100px;">📻 Cambiar a Radio</button>
+            <button id="btn-cambiar-fuente" class="selector-fuente" style="width: 100px;">└─┐ Cambiar a Radio</button>
           </div>
         </div>
       </div>
@@ -237,7 +253,7 @@
     </div>
     <div style="background: rgba(71, 240, 82, 0.1); border: 1px solid var(--accent-primary); padding: 8px 12px; border-radius: 8px; margin-bottom: 12px; text-align: center;">
       <span style="font-size: 0.75em; text-transform: uppercase; letter-spacing: 1px; color: var(--accent-primary); font-weight: bold; display: block; margin-bottom: 2px;">Sorteo Activo para:</span>
-      <strong style="color: #ffffff; font-size: 1.1em; font-family: 'Space Grotesk', sans-serif;">✨ Juan Cirerol ✨</strong>
+      <strong style="color: #ffffff; font-size: 1.1em; font-family: 'Space Grotesk', sans-serif;">✨ Dragon Ball Sinfónico ✨</strong>
     </div>
     <p class="sorteo-subtitulo">Regístrate para participar en la asignación de pases especiales.</p>
     <form id="form-sorteo-sheets" class="sorteo-formulario">
@@ -843,12 +859,12 @@
             </div>
             
             <div class="evento-tarjeta ">
-              <img src="https://teatrodiana.com/assets/eventos/1797322414_787a14044d60.webp" onerror="this.onerror=null; this.src='https://teatrodiana.com/assets/eventos/1797322414_787a14044d60.webp';" class="evento-imagen" alt="Spazio Ballet Presenta Romeo Y Julieta Con Orquesta En Vivo" loading="lazy">
+              <img src="https://teatrodiana.com/assets/eventos/1797322414_787a14044d60.webp" onerror="this.onerror=null; this.src='https://teatrodiana.com/assets/eventos/1797322414_787a14044d60.webp';" class="evento-imagen" alt="Romeo Y Julieta Con Orquesta En Vivo" loading="lazy">
               <div class="evento-cuerpo">
                 <div>
                   <span class="badge">Teatro Diana</span>
                   <span class="fecha-tag">📅 13/02/2027 | 🕒 20:00</span>
-                  <h4 class="evento-nombre">Spazio Ballet Presenta Romeo Y Julieta Con Orquesta En Vivo</h4>
+                  <h4 class="evento-nombre">Romeo Y Julieta Con Orquesta En Vivo</h4>
                   
                 </div>
                 <a href="http://www.ticketmaster.com.mx/event/3D006584D75B93A6" target="_blank" class="btn-ticket">Boletos y +info 🎫</a>
@@ -904,6 +920,19 @@
                   
                 </div>
                 <a href="https://www.ticketmaster.com.mx/despechadas-zapopan-14-02-2027/event/3D006547E5CE8038" target="_blank" class="btn-ticket">Boletos y +info 🎫</a>
+              </div>
+            </div>
+            
+            <div class="evento-tarjeta ">
+              <img src="https://www.ticketnowmexico.com/storage/imagenes/049db674-cbab-411d-8fdb-308af91877b4.jpeg" onerror="this.onerror=null; this.src='https://www.ticketnowmexico.com/storage/imagenes/049db674-cbab-411d-8fdb-308af91877b4.jpeg';" class="evento-imagen" alt="Muerdo" loading="lazy">
+              <div class="evento-cuerpo">
+                <div>
+                  <span class="badge">C3 Stage</span>
+                  <span class="fecha-tag">📅 14/02/2027 | 🕒 19:00</span>
+                  <h4 class="evento-nombre">Muerdo</h4>
+                  
+                </div>
+                <a href="https://www.ticketnowmexico.com/evento/presentacion/muerdo-en-c3-stage/1441" target="_blank" class="btn-ticket">Boletos y +info 🎫</a>
               </div>
             </div>
             
@@ -1485,7 +1514,7 @@ document.addEventListener('DOMContentLoaded', function() {
             const payload = {
                 tipo: "sorteo",
                 nombre: nombreVal,
-                sorteo: "Juan Cirerol",
+                sorteo: "Dragon Ball Sinfónico",
                 celular: celularVal,
                 comentario: comentarioVal
             };
